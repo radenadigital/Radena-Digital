@@ -61,6 +61,9 @@ import {
 import promoBannerImg from '../assets/promo/promo-mesin-digital-banner-16x9.jpg';
 import promoFeedImg from '../assets/promo/promo-mesin-digital-feed-1x1.jpg';
 import promoStoryImg from '../assets/promo/promo-mesin-digital-story-9x16.jpg';
+import promoRadenaBannerImg from '../assets/promo/promo-radena-digital-banner-16x9.jpg';
+import promoRadenaFeedImg from '../assets/promo/promo-radena-digital-feed-1x1.jpg';
+import promoRadenaStoryImg from '../assets/promo/promo-radena-digital-story-9x16.jpg';
 import { downloadImageSafely } from '../utils/downloadImage';
 import { getSafeHref } from '../utils/url';
 
@@ -1229,7 +1232,7 @@ export function AdminView({
           }`}
         >
           <ImageIcon className="h-4 w-4" />
-          Promo Medsos (3)
+          Promo Medsos (6)
         </button>
       </div>
 
@@ -2734,8 +2737,38 @@ export function AdminView({
         (() => {
           const promoAssets = [
             {
+              id: 'radena-feed-1x1',
+              label: 'Radena Feed Kotak (1:1)',
+              channels: 'Instagram Feed · Facebook · LinkedIn · Threads',
+              fileName: 'promo-radena-digital-feed-1x1.jpg',
+              src: promoRadenaFeedImg,
+              aspectClass: 'aspect-square',
+              caption:
+                'Usaha UMKM Anda butuh website profil, katalog produk, atau belajar AI praktis tanpa pusing teknis?\n\nDi Radena Digital, semuanya dimulai pelan tapi pasti:\n✅ Pembuatan Website UMKM, Profil Usaha & Katalog\n✅ Akses Portal Mesin Digital (1.420+ Tools, eBook & eCourse)\n✅ Gratis Konsultasi Kebutuhan Bisnis Digital\n\nKunjungi https://mesindigital.web.id atau konsultasi via WA 0858-1139-1953.',
+            },
+            {
+              id: 'radena-story-9x16',
+              label: 'Radena Story & Reels (9:16)',
+              channels: 'IG Story · TikTok · Status WhatsApp · YouTube Shorts',
+              fileName: 'promo-radena-digital-story-9x16.jpg',
+              src: promoRadenaStoryImg,
+              aspectClass: 'aspect-[9/16] max-h-[420px] mx-auto',
+              caption:
+                'Bangun Bisnis Digital, Pelan Tapi Pasti bersama Radena Digital & Mesin Digital!\n\n1. Jasa Website & Branding UMKM\n2. Belajar AI & Editing Praktis\n3. 1.420+ Tools, eBook & Aset Digital Siap Pakai\n\nCoba gratis sekarang di https://mesindigital.web.id atau chat WA 0858-1139-1953.',
+            },
+            {
+              id: 'radena-banner-16x9',
+              label: 'Radena Banner Lebar (16:9)',
+              channels: 'Header Facebook · X/Twitter · YouTube · Website Blog',
+              fileName: 'promo-radena-digital-banner-16x9.jpg',
+              src: promoRadenaBannerImg,
+              aspectClass: 'aspect-video',
+              caption:
+                'Radena Digital (Bogor) — Solusi Website UMKM & 1.420+ Aset Digital Siap Pakai dalam 1 Portal.\n\nLengkap dengan Tools Bisnis, eCourse Video, Direktori AI, serta Affiliate & Referensi.\nMulai gratis di https://mesindigital.web.id · Konsultasi WA: 0858-1139-1953.',
+            },
+            {
               id: 'feed-1x1',
-              label: 'Feed Kotak (1:1)',
+              label: 'Portal Klasik Feed (1:1)',
               channels: 'Instagram Feed · Facebook · Threads',
               fileName: 'promo-mesin-digital-feed-1x1.jpg',
               src: promoFeedImg,
@@ -2745,7 +2778,7 @@ export function AdminView({
             },
             {
               id: 'story-9x16',
-              label: 'Story & Reels (9:16)',
+              label: 'Portal Klasik Story (9:16)',
               channels: 'IG Story · TikTok · Status WhatsApp',
               fileName: 'promo-mesin-digital-story-9x16.jpg',
               src: promoStoryImg,
@@ -2755,7 +2788,7 @@ export function AdminView({
             },
             {
               id: 'banner-16x9',
-              label: 'Banner Lebar (16:9)',
+              label: 'Portal Klasik Banner (16:9)',
               channels: 'Header Facebook · X/Twitter · YouTube · Blog',
               fileName: 'promo-mesin-digital-banner-16x9.jpg',
               src: promoBannerImg,
