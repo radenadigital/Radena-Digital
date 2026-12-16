@@ -179,12 +179,237 @@ function resolveServerPort(isProduction: boolean): number {
   return 3000;
 }
 
+const FALLBACK_SITE_ORIGIN = 'https://mesindigital.web.id';
+const SITEMAP_LASTMOD = '2026-12-16';
+
+function resolveOriginFromRequest(req: Request): string {
+  const host = (req.get('x-forwarded-host') || req.get('host') || '').split(',')[0].trim();
+  if (host) {
+    const rawProto = (req.get('x-forwarded-proto') || req.protocol || 'https')
+      .split(',')[0]
+      .trim()
+      .toLowerCase();
+    const proto = rawProto === 'http' || rawProto === 'https' ? rawProto : 'https';
+    return `${proto}://${host}`;
+  }
+  const envUrl = process.env.APP_URL?.trim();
+  if (envUrl && envUrl !== 'MY_APP_URL') {
+    try {
+      return new URL(envUrl).origin;
+    } catch {
+      // Fallback below
+    }
+  }
+  return FALLBACK_SITE_ORIGIN;
+}
+
+function escapeHtmlAttr(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function resolveRouteSeoMeta(req: Request): {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  noIndex: boolean;
+} {
+  const cleanPath = (req.path || '/').replace(/\/+$/, '') || '/';
+  const rawCat = typeof req.query.kategori === 'string' ? req.query.kategori.trim() : '';
+
+  if (cleanPath === '/produk-digital' || (cleanPath === '/' && rawCat)) {
+    const sec = rawCat ? CATALOG_SECTIONS.find((s) => s.id === rawCat) : undefined;
+    if (sec) {
+      return {
+        title: `${sec.name} — Mesin Digital`,
+        description: sec.desc,
+        canonicalPath: `/produk-digital?kategori=${encodeURIComponent(sec.id)}`,
+        noIndex: false,
+      };
+    }
+    return {
+      title: 'Katalog Produk Digital — Mesin Digital',
+      description:
+        'Jelajahi 1.420+ koleksi Mesin Aset Digital siap pakai: tools web, eBook, eCourse, aset desain, direktori AI, dan portofolio.',
+      canonicalPath: '/produk-digital',
+      noIndex: false,
+    };
+  }
+
+  if (cleanPath === '/jelajahi-kelas') {
+    return {
+      title: 'Jelajahi Kelas Video & Materi — Mesin Digital',
+      description:
+        'Belajar desain visual, editing video, dan produktivitas digital lewat kelas terstruktur di portal Mesin Digital.',
+      canonicalPath: '/jelajahi-kelas',
+      noIndex: false,
+    };
+  }
+
+  if (cleanPath === '/bantuan') {
+    return {
+      title: 'Pusat Bantuan & FAQ — Mesin Digital',
+      description:
+        'Panduan lengkap akses gratis, aktivasi member Full Akses, kelas video, dan penggunaan katalog Mesin Aset Digital.',
+      canonicalPath: '/bantuan',
+      noIndex: false,
+    };
+  }
+
+  if (cleanPath === '/disclaimer') {
+    return {
+      title: 'Disclaimer & Ketentuan — Mesin Digital',
+      description:
+        'Ketentuan penggunaan katalog aset digital, tautan eksternal, dan hak cipta di portal Mesin Digital.',
+      canonicalPath: '/disclaimer',
+      noIndex: false,
+    };
+  }
+
+  if (
+    cleanPath === '/admin' ||
+    cleanPath === '/akun-saya' ||
+    cleanPath === '/pembelajaran-saya'
+  ) {
+    return {
+      title: 'Portal Anggota — Mesin Digital',
+      description: 'Halaman pengelolaan akun dan pembelajaran anggota Mesin Digital.',
+      canonicalPath: cleanPath,
+      noIndex: true,
+    };
+  }
+
+  return {
+    title: 'Radena Digital — Jasa Digital UMKM & Portal Mesin Digital',
+    description:
+      'Radena Digital menyediakan jasa website UMKM, edukasi digital & AI, serta portal Mesin Aset Digital berisi 1.420+ tools, eBook, dan eCourse. Jelajahi!',
+    canonicalPath: '/',
+    noIndex: false,
+  };
+}
+
+function injectRouteSeoIntoHtml(html: string, origin: string, req: Request): string {
+  const seo = resolveRouteSeoMeta(req);
+  const canonicalUrl = `${origin}${seo.canonicalPath}`;
+  const ogImageUrl = `${origin}/assets/promo/promo-mesin-digital-banner-16x9.jpg`;
+  const robotsValue = seo.noIndex
+    ? 'noindex, nofollow'
+    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+  const safeTitle = escapeHtmlAttr(seo.title);
+  const safeDesc = escapeHtmlAttr(seo.description);
+  const safeCanonical = escapeHtmlAttr(canonicalUrl);
+  const safeOgImage = escapeHtmlAttr(ogImageUrl);
+
+  return html
+    .replace(/https:\/\/mesindigital\.web\.id/g, origin)
+    .replace(/<title>[\s\S]*?<\/title>/, `<title>${safeTitle}</title>`)
+    .replace(
+      /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
+      `<meta name="description" content="${safeDesc}" />`
+    )
+    .replace(
+      /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/,
+      `<meta name="robots" content="${robotsValue}" />`
+    )
+    .replace(
+      /<meta\s+name="googlebot"\s+content="[^"]*"\s*\/?>/,
+      `<meta name="googlebot" content="${seo.noIndex ? 'noindex, nofollow' : 'index, follow'}" />`
+    )
+    .replace(
+      /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
+      `<link rel="canonical" href="${safeCanonical}" />`
+    )
+    .replace(
+      /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
+      `<meta property="og:url" content="${safeCanonical}" />`
+    )
+    .replace(
+      /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
+      `<meta property="og:title" content="${safeTitle}" />`
+    )
+    .replace(
+      /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
+      `<meta property="og:description" content="${safeDesc}" />`
+    )
+    .replace(
+      /<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/,
+      `<meta property="og:image" content="${safeOgImage}" />`
+    )
+    .replace(
+      /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/,
+      `<meta name="twitter:title" content="${safeTitle}" />`
+    )
+    .replace(
+      /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/,
+      `<meta name="twitter:description" content="${safeDesc}" />`
+    )
+    .replace(
+      /<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/,
+      `<meta name="twitter:image" content="${safeOgImage}" />`
+    );
+}
+
 async function startServer() {
   const app = express();
+  app.set('trust proxy', 1);
   const isProduction = process.env.NODE_ENV === 'production';
   const port = resolveServerPort(isProduction);
 
   app.use(express.json({ limit: '1mb' }));
+
+  // Dynamic robots.txt & sitemap.xml matched to active host
+  app.get('/robots.txt', (req, res) => {
+    const origin = resolveOriginFromRequest(req);
+    res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.send(
+      [
+        'User-agent: *',
+        'Allow: /',
+        'Allow: /produk-digital',
+        'Allow: /jelajahi-kelas',
+        'Allow: /bantuan',
+        'Allow: /disclaimer',
+        'Disallow: /admin',
+        'Disallow: /akun-saya',
+        'Disallow: /pembelajaran-saya',
+        '',
+        `Sitemap: ${origin}/sitemap.xml`,
+      ].join('\n')
+    );
+  });
+
+  app.get('/sitemap.xml', (req, res) => {
+    const origin = resolveOriginFromRequest(req);
+    const urls: Array<{ path: string; changefreq: string; priority: string }> = [
+      { path: '/', changefreq: 'weekly', priority: '1.0' },
+      { path: '/produk-digital', changefreq: 'weekly', priority: '0.9' },
+      { path: '/jelajahi-kelas', changefreq: 'weekly', priority: '0.9' },
+      ...CATALOG_SECTIONS.map((sec) => ({
+        path: `/produk-digital?kategori=${encodeURIComponent(sec.id)}`,
+        changefreq: 'weekly',
+        priority: '0.8',
+      })),
+      { path: '/bantuan', changefreq: 'monthly', priority: '0.7' },
+      { path: '/disclaimer', changefreq: 'yearly', priority: '0.5' },
+    ];
+
+    const body = urls
+      .map(
+        (u) =>
+          `  <url>\n    <loc>${escapeHtmlAttr(`${origin}${u.path}`)}</loc>\n    <lastmod>${SITEMAP_LASTMOD}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`
+      )
+      .join('\n');
+
+    res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.send(
+      `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`
+    );
+  });
 
   // Public custom additions (merged cleanly on client)
   app.get('/api/custom-content', (_req, res) => {
@@ -560,9 +785,29 @@ async function startServer() {
     app.use(vite.middlewares);
   } else {
     const distDir = path.resolve(__dirname, 'dist');
-    app.use(express.static(distDir));
-    app.get('*', (_req, res) => {
-      res.sendFile(path.join(distDir, 'index.html'));
+    const indexHtmlPath = path.join(distDir, 'index.html');
+    const cachedIndexHtml = fs.existsSync(indexHtmlPath)
+      ? fs.readFileSync(indexHtmlPath, 'utf8')
+      : null;
+
+    app.use(express.static(distDir, { index: false }));
+    app.get('*', (req, res) => {
+      const htmlTemplate =
+        cachedIndexHtml ??
+        (fs.existsSync(indexHtmlPath) ? fs.readFileSync(indexHtmlPath, 'utf8') : null);
+      if (!htmlTemplate) {
+        res.status(404).send('Not found');
+        return;
+      }
+      const seo = resolveRouteSeoMeta(req);
+      const origin = resolveOriginFromRequest(req);
+      if (seo.noIndex) {
+        res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+      } else {
+        res.setHeader('X-Robots-Tag', 'index, follow');
+      }
+      res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.send(injectRouteSeoIntoHtml(htmlTemplate, origin, req));
     });
   }
 

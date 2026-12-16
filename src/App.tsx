@@ -124,6 +124,14 @@ function getInitialSubIndex(sectionId: SelectedProductSection): number {
   return Number.isInteger(parsed) && parsed >= 0 && parsed < sec.subs.length ? parsed : -1;
 }
 
+function getInitialProductQuery(): string {
+  try {
+    return new URLSearchParams(window.location.search).get('q')?.trim() ?? '';
+  } catch {
+    return '';
+  }
+}
+
 export default function App() {
   const [activeTab, setActiveTab] = useState<NavTab>(getInitialTab);
   const [selectedSection, setSelectedSection] =
@@ -267,7 +275,7 @@ export default function App() {
   const [traktirOpen, setTraktirOpen] = useState(false);
   const [notice, setNotice] = useState<string>('');
 
-  const [productQuery, setProductQuery] = useState('');
+  const [productQuery, setProductQuery] = useState(getInitialProductQuery);
   const [courseQuery, setCourseQuery] = useState('');
 
   const [selectedCourseId, setSelectedCourseId] = useState<string | null>(null);
@@ -345,6 +353,7 @@ export default function App() {
       setSelectedSection(nextSection);
       setSelectedSubIndex(getInitialSubIndex(nextSection));
       setExpandedSidebarSection(nextSection !== 'all' ? nextSection : null);
+      setProductQuery(getInitialProductQuery());
       setSelectedCourseId(null);
       setSelectedLessonId(null);
     }
@@ -674,9 +683,10 @@ export default function App() {
 
     if (activeTab === 'intro') {
       applyPageSeo({
-        title: 'Mesin Digital — Mesin Aset Digital & Kelas Kreatif',
-        description: `Portal Mesin Aset Digital & Kelas Kreatif dari Radena Digital: ${formattedTotal}+ tools bisnis, eBook, eCourse, aset desain, AI & portofolio.`,
+        title: 'Radena Digital — Jasa Digital UMKM & Portal Mesin Digital',
+        description: `Radena Digital menyediakan jasa website UMKM, edukasi digital & AI, serta portal Mesin Aset Digital berisi ${formattedTotal}+ tools, eBook, dan eCourse. Jelajahi!`,
         canonicalPath: '/',
+        breadcrumbs: [{ name: 'Beranda', path: '/' }],
       });
       return;
     }
@@ -687,6 +697,10 @@ export default function App() {
           title: 'Katalog Produk Digital — Mesin Digital',
           description: `Jelajahi ${formattedTotal}+ koleksi Mesin Aset Digital siap pakai: tools web, eBook, eCourse, aset desain, direktori AI, dan portofolio.`,
           canonicalPath: '/produk-digital',
+          breadcrumbs: [
+            { name: 'Beranda', path: '/' },
+            { name: 'Produk Digital', path: '/produk-digital' },
+          ],
         });
       } else {
         const sectionTitle = activeSubLabel
@@ -694,12 +708,18 @@ export default function App() {
           : `${activeCategoryLabel} — Mesin Digital`;
         const canonicalParams = new URLSearchParams({ kategori: selectedSection });
         if (selectedSubIndex >= 0) canonicalParams.set('sub', String(selectedSubIndex));
+        const sectionPath = `/produk-digital?${canonicalParams.toString()}`;
         applyPageSeo({
           title: sectionTitle,
           description:
             activeSectionObj?.desc ||
             `Koleksi ${activeCategoryLabel} terkurasi di portal Mesin Aset Digital Radena Digital.`,
-          canonicalPath: `/produk-digital?${canonicalParams.toString()}`,
+          canonicalPath: sectionPath,
+          breadcrumbs: [
+            { name: 'Beranda', path: '/' },
+            { name: 'Produk Digital', path: '/produk-digital' },
+            { name: activeCategoryLabel, path: sectionPath },
+          ],
         });
       }
       return;
@@ -714,6 +734,10 @@ export default function App() {
           activeCourse?.description ||
           'Belajar desain visual, editing video, dan produktivitas digital lewat kelas terstruktur di portal Mesin Digital.',
         canonicalPath: '/jelajahi-kelas',
+        breadcrumbs: [
+          { name: 'Beranda', path: '/' },
+          { name: 'Jelajahi Kelas', path: '/jelajahi-kelas' },
+        ],
       });
       return;
     }
@@ -724,6 +748,10 @@ export default function App() {
         description:
           'Panduan lengkap akses gratis, aktivasi member Full Akses, kelas video, dan penggunaan katalog Mesin Aset Digital.',
         canonicalPath: '/bantuan',
+        breadcrumbs: [
+          { name: 'Beranda', path: '/' },
+          { name: 'Bantuan', path: '/bantuan' },
+        ],
       });
       return;
     }
@@ -734,6 +762,10 @@ export default function App() {
         description:
           'Ketentuan penggunaan katalog aset digital, tautan eksternal, dan hak cipta di portal Mesin Digital.',
         canonicalPath: '/disclaimer',
+        breadcrumbs: [
+          { name: 'Beranda', path: '/' },
+          { name: 'Disclaimer', path: '/disclaimer' },
+        ],
       });
       return;
     }
