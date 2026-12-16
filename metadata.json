@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mesin Aset Digital — Produk Digital \u0026 Kelas Kreatif",
+  "description": "Platform keanggotaan dan koleksi produk digital siap pakai dari Ruang Belajar untuk praktik desain, menulis, dan produktivitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
