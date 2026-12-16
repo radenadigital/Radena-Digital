@@ -39,6 +39,11 @@ import {
 } from 'lucide-react';
 import heroStudioImg from '../assets/radena-profil/hero-radena-studio.jpg';
 import serviceWebImg from '../assets/radena-profil/service-pembuatan-website.jpg';
+import serviceToolsAplikasiImg from '../assets/images/service_tools_aplikasi_1797437943374.jpg';
+import serviceDesainGrafisImg from '../assets/images/service_desain_grafis_1797437944542.jpg';
+import serviceDigitalMarketingImg from '../assets/images/service_digital_marketing_1797437944850.jpg';
+import serviceContentWriterImg from '../assets/images/service_content_writer_1797437945104.jpg';
+import serviceKontenKreatifImg from '../assets/images/service_konten_kreatif_1797437945627.jpg';
 import serviceProdukDigitalImg from '../assets/radena-profil/service-produk-digital.jpg';
 import serviceUmkmAiImg from '../assets/radena-profil/service-digitalisasi-umkm-ai.jpg';
 import logoHeaderImg from '../assets/radena-profil/logo-radena-header.png';
@@ -340,6 +345,9 @@ const SERVICES: ServiceItem[] = [
       'Pembuatan aplikasi web praktis dengan metode Vibe Coding: kalkulator HPP, pencatatan kasir/tabungan, generator form, hingga sistem kerja khusus usahamu.',
     fullDesc:
       'Solusi perangkat lunak web tepat guna yang dibangun cepat melalui pendekatan Vibe Coding—tanpa biaya sistem raksasa, langsung menjawab kebutuhan operasional harian usaha Anda.',
+    image: serviceToolsAplikasiImg,
+    imageAlt:
+      'Aplikasi web kalkulator bisnis dan dashboard kasir UMKM pada layar laptop dan tablet',
     featured: true,
     highlightTag: 'Vibe Coding',
     ctaLabel: 'Konsultasi Ide Aplikasi',
@@ -363,6 +371,9 @@ const SERVICES: ServiceItem[] = [
       'Logo, company profile, template bisnis, konten media sosial, dan berbagai kebutuhan visual agar brand kamu terlihat makin terpercaya.',
     fullDesc:
       'Identitas visual yang rapi membuat calon pelanggan lebih yakin sebelum bertransaksi. Kami membantu merancang materi visual yang konsisten untuk keperluan digital maupun cetak.',
+    image: serviceDesainGrafisImg,
+    imageAlt:
+      'Desain identitas visual merek, company profile, kemasan produk, dan palet warna',
     ctaLabel: 'Tanya Layanan Ini',
     deliverables: [
       'Desain logo profesional beserta palet warna dan arahan identitas visual merek',
@@ -384,6 +395,9 @@ const SERVICES: ServiceItem[] = [
       'Strategi pemasaran digital, pengelolaan media sosial, dan perencanaan konten yang membantu bisnismu menjangkau lebih banyak pelanggan baru.',
     fullDesc:
       'Pendampingan strategi pemasaran terukur yang membumi agar kanal media sosial dan profil digital usaha Anda aktif terarah serta mendatangkan calon pembeli yang relevan.',
+    image: serviceDigitalMarketingImg,
+    imageAlt:
+      'Layar analitik pertumbuhan pemasaran digital dan kalender konten media sosial',
     ctaLabel: 'Tanya Layanan Ini',
     deliverables: [
       'Perencanaan strategi pemasaran digital dan kalender konten bulanan',
@@ -405,6 +419,9 @@ const SERVICES: ServiceItem[] = [
       'Penulisan artikel SEO, konten website, eBook, dan copywriting yang engaging serta mudah dipahami untuk menarik minat beli calon pelanggan.',
     fullDesc:
       'Kata-kata yang tepat menjelaskan nilai produk Anda tanpa bertele-tele. Kami menulis naskah artikel SEO, halaman website, hingga materi eBook yang nyaman dibaca audiens Indonesia.',
+    image: serviceContentWriterImg,
+    imageAlt:
+      'Meja kerja penulis konten artikel SEO, copywriting website, dan naskah eBook',
     ctaLabel: 'Tanya Layanan Ini',
     deliverables: [
       'Penulisan artikel blog ramah mesin pencari (SEO) berbasis riset kata kunci lokal',
@@ -426,6 +443,9 @@ const SERVICES: ServiceItem[] = [
       'Produksi foto produk, video cinematic, dan konten media sosial kreatif yang bikin bisnismu tampil menonjol (standout) di mata audiens.',
     fullDesc:
       'Visual produk yang menarik membuat calon pembeli berhenti menggulir layar. Kami membantu produksi foto dan video pendek yang menonjolkan keunggulan nyata produk Anda.',
+    image: serviceKontenKreatifImg,
+    imageAlt:
+      'Produksi foto produk UMKM dan pengambilan video kreatif dengan kamera studio',
     ctaLabel: 'Tanya Layanan Ini',
     deliverables: [
       'Sesi foto produk dengan pencahayaan bersih untuk katalog website & marketplace',
@@ -2670,6 +2690,18 @@ export function IntroView({
             </div>
 
             <div className="mt-5 space-y-5">
+              {inspectedService.image && (
+                <div className="aspect-[16/10] w-full overflow-hidden rounded-xl border border-[#e6dbc8] bg-stone-100 dark:border-[#3b2328] dark:bg-[#231519]">
+                  <SafeProfileImage
+                    src={inspectedService.image}
+                    alt={inspectedService.imageAlt ?? inspectedService.title}
+                    className="h-full w-full object-cover"
+                    fallbackTitle={inspectedService.title}
+                    fallbackSubtitle={inspectedService.categoryLabel}
+                  />
+                </div>
+              )}
+
               <p className="text-sm leading-relaxed text-[#4d2c31] sm:text-base dark:text-[#dfd1c6]">
                 {inspectedService.fullDesc}
               </p>
