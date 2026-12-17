@@ -2764,7 +2764,7 @@ export function AdminView({
               src: promoRadenaBannerImg,
               aspectClass: 'aspect-video',
               caption:
-                'Radena Digital (Bogor) — Solusi Website UMKM & 1.420+ Aset Digital Siap Pakai dalam 1 Portal.\n\nLengkap dengan Tools Bisnis, eCourse Video, Direktori AI, serta Affiliate & Referensi.\nMulai gratis di https://mesindigital.web.id · Konsultasi WA: 0858-1139-1953.',
+                'Radena Digital (Bogor) — Solusi Website UMKM & 3.420+ Aset Digital Siap Pakai dalam 1 Portal.\n\nLengkap dengan Tools Bisnis, eCourse Video, Direktori AI, serta Affiliate & Referensi.\nMulai gratis di https://mesindigital.web.id · Konsultasi WA: 0858-1139-1953.',
             },
             {
               id: 'feed-1x1',
@@ -2774,7 +2774,7 @@ export function AdminView({
               src: promoFeedImg,
               aspectClass: 'aspect-square',
               caption:
-                'Masih cari tools, eCourse, dan aset digital secara terpisah? Sekarang semua sudah rapi di 1 portal: Mesin Digital!\n\n✅ Daftar GRATIS (aktivasi email): langsung dapat akses E-Course Editing TikTok + 3 kategori (Direktori AI, Portofolio, Affiliate & Referensi).\n👑 Upgrade FULL AKSES: buka 1.422+ koleksi (14 Tools Web, 13 eBook, 123 eCourse, 371 Aset Digital & Bonus).\n\nCoba gratis sekarang di: https://mesindigital.web.id',
+                'Masih cari tools, eCourse, dan aset digital secara terpisah? Sekarang semua sudah rapi di 1 portal: Mesin Digital!\n\n✅ Daftar GRATIS (aktivasi email): langsung dapat akses E-Course Editing TikTok + 3 kategori (Direktori AI, Portofolio, Affiliate & Referensi).\n👑 Upgrade FULL AKSES: buka 3.423+ koleksi (14 Tools Web, 24 eBook, 660 eCourse, 1.576 Aset Digital & Bonus).\n\nCoba gratis sekarang di: https://mesindigital.web.id',
             },
             {
               id: 'story-9x16',
@@ -2784,7 +2784,7 @@ export function AdminView({
               src: promoStoryImg,
               aspectClass: 'aspect-[9/16] max-h-[420px] mx-auto',
               caption:
-                'Buat kamu yang lagi bangun bisnis atau konten digital, coba dulu paket GRATIS di Mesin Digital (cukup aktivasi email): langsung kebuka E-Course Editing TikTok + Direktori AI & Portofolio!\n\nMau buka semua 1.422+ produk & eCourse? Tinggal upgrade ke Full Akses.\nCek langsung di: https://mesindigital.web.id',
+                'Buat kamu yang lagi bangun bisnis atau konten digital, coba dulu paket GRATIS di Mesin Digital (cukup aktivasi email): langsung kebuka E-Course Editing TikTok + Direktori AI & Portofolio!\n\nMau buka semua 3.423+ produk & eCourse? Tinggal upgrade ke Full Akses.\nCek langsung di: https://mesindigital.web.id',
             },
             {
               id: 'banner-16x9',
@@ -2794,7 +2794,7 @@ export function AdminView({
               src: promoBannerImg,
               aspectClass: 'aspect-video',
               caption:
-                'Satu Portal Lengkap untuk Tools Bisnis, eCourse Video & Aset Digital Siap Pakai. Jelajahi 1.422+ koleksi terkurasi di https://mesindigital.web.id — daftar gratis sekarang!',
+                'Satu Portal Lengkap untuk Tools Bisnis, eCourse Video & Aset Digital Siap Pakai. Jelajahi 3.423+ koleksi terkurasi di https://mesindigital.web.id — daftar gratis sekarang!',
             },
           ];
 

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>DigitalNest • Koleksi Produk Kreator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #F7F9FC; color: #0A0C10; scroll-behavior: smooth; }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes spin { 100% { transform: rotate(360deg); } }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #E4E7EC; border-radius: 10px; }
+    ::-webkit-scrollbar-thumb { background: #0F766E; border-radius: 10px; }
+    
+    .hero { background: radial-gradient(ellipse at 30% 40%, #0F172A 0%, #0B2B26 70%, #0F766E 100%); position: relative; overflow: hidden; padding: 3rem 1.5rem 4rem; border-bottom-left-radius: 2rem; border-bottom-right-radius: 2rem; margin-bottom: 1.5rem; }
+    .hero-content { max-width: 1280px; margin: 0 auto; position: relative; z-index: 2; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.12); backdrop-filter: blur(12px); padding: 0.4rem 1rem; border-radius: 40px; font-size: 0.7rem; font-weight: 600; color: #CCFBF1; margin-bottom: 1.5rem; border: 1px solid rgba(255,255,255,0.2); }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 7vw, 4rem); line-height: 1.1; font-weight: 700; color: white; letter-spacing: -0.01em; margin-bottom: 1rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
+    .hero-gradient-text { background: linear-gradient(135deg, #FCD34D, #F59E0B); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero p { font-size: 1rem; color: #CBD5E1; max-width: 500px; margin-bottom: 2rem; }
+    .stats-grid { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .stat-card { background: rgba(255,255,255,0.06); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.12); border-radius: 1rem; padding: 0.7rem 1.2rem; min-width: 100px; transition: all 0.2s; }
+    .stat-number { font-family: 'Space Grotesk', monospace; font-size: 1.6rem; font-weight: 700; color: #FCD34D; line-height: 1; }
+    .stat-label { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 1px; color: #94A3B8; margin-top: 0.25rem; }
+    
+    .toolbar { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.96); backdrop-filter: blur(16px); border-bottom: 1px solid #E8EDF2; padding: 0.8rem 0; transition: all 0.2s; }
+    .toolbar.scrolled { box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+    .toolbar-flex { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+    .search-wrapper { flex: 2; min-width: 220px; position: relative; }
+    .search-icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: #94A3B8; width: 18px; height: 18px; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="%2394A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>'); background-size: contain; }
+    .search-wrapper input { width: 100%; padding: 0.7rem 1rem 0.7rem 2.5rem; border: 1.5px solid #E8EDF2; border-radius: 1rem; font-family: 'Inter', sans-serif; font-size: 0.85rem; background: white; transition: all 0.2s; }
+    .search-wrapper input:focus { outline: none; border-color: #0F766E; box-shadow: 0 0 0 3px rgba(15,118,110,0.1); }
+    .filter-wrapper { flex: 1; min-width: 170px; }
+    .filter-wrapper select { width: 100%; padding: 0.7rem 1rem; border-radius: 1rem; border: 1.5px solid #E8EDF2; background: white; font-weight: 500; font-size: 0.85rem; cursor: pointer; }
+    .btn-primary { background: linear-gradient(135deg, #0F766E 0%, #0D5C56 100%); color: white; border: none; padding: 0.7rem 1.5rem; border-radius: 1rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem; cursor: pointer; transition: all 0.2s; font-size: 0.85rem; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(15,118,110,0.3); }
+    
+    .summary { margin: 1.2rem 0; padding: 0.6rem 1rem; background: white; border-radius: 0.75rem; font-size: 0.8rem; color: #475569; border: 1px solid #E8EDF2; display: inline-block; }
+    .section-group { background: white; border-radius: 1rem; margin-bottom: 1.2rem; border: 1px solid #E8EDF2; overflow: hidden; animation: fadeInUp 0.3s ease; }
+    .section-header { padding: 0.9rem 1.2rem; display: flex; align-items: center; gap: 0.75rem; cursor: pointer; background: #FAFCFE; border-bottom: 1px solid #E8EDF2; }
+    .section-header h2 { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; margin: 0; flex: 1; letter-spacing: -0.3px; }
+    .chevron { transition: transform 0.2s ease; width: 18px; height: 18px; display: inline-block; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="%2394A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>'); background-size: contain; }
+    .collapsed .chevron { transform: rotate(-90deg); }
+    .collapsed .section-body { display: none; }
+    .section-count { background: #E8EDF2; padding: 0.2rem 0.6rem; border-radius: 20px; font-size: 0.65rem; font-weight: 600; color: #475569; }
+    .grid-produk { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 1rem; padding: 1.2rem; }
+    .card { background: white; border: 1px solid #E8EDF2; border-radius: 0.9rem; padding: 1rem; transition: all 0.2s; position: relative; }
+    .card:hover { border-color: #0F766E; box-shadow: 0 6px 16px rgba(0,0,0,0.06); transform: translateY(-3px); }
+    .card-badge { font-size: 0.6rem; font-weight: 600; color: #0F766E; background: #E6FFFA; display: inline-flex; align-items: center; gap: 4px; padding: 0.2rem 0.6rem; border-radius: 20px; margin-bottom: 0.7rem; }
+    .card h3 { font-size: 0.9rem; font-weight: 700; margin-bottom: 1rem; line-height: 1.45; min-height: 42px; }
+    .card-actions { display: flex; gap: 0.5rem; margin-top: 1rem; flex-wrap: wrap; }
+    .btn-sm { padding: 0.35rem 0.8rem; font-size: 0.7rem; border-radius: 0.5rem; text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; border: none; }
+    .btn-download { background: #0F766E; color: white; }
+    .btn-copy { background: #F1F5F9; color: #334155; border: 1px solid #E2E8F0; }
+    .btn-edit { background: #FEF3C7; color: #D97706; border: 1px solid #FDE68A; }
+    .btn-edit:hover { background: #FDE68A; }
+    .btn-delete { background: #FEF2F2; color: #EF4444; border: 1px solid #FEE2E2; }
+    
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); backdrop-filter: blur(8px); z-index: 100; align-items: center; justify-content: center; }
+    .modal.active { display: flex; }
+    .modal-content { background: white; border-radius: 1.5rem; max-width: 520px; width: 90%; max-height: 85vh; overflow-y: auto; animation: fadeInUp 0.25s ease; }
+    .modal-header { padding: 1.3rem 1.5rem 0; display: flex; justify-content: space-between; align-items: center; }
+    .modal-header h2 { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; }
+    .modal-close { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #94A3B8; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 50%; }
+    .modal-close:hover { background: #F1F5F9; }
+    .modal-body { padding: 1.2rem 1.5rem; }
+    .form-group { margin-bottom: 1rem; }
+    .form-group label { font-weight: 600; font-size: 0.75rem; display: block; margin-bottom: 0.35rem; color: #334155; }
+    .form-group label span { color: #EF4444; }
+    .form-group input, .form-group select { width: 100%; padding: 0.65rem; border: 1.5px solid #E8EDF2; border-radius: 0.7rem; font-family: 'Inter', sans-serif; font-size: 0.85rem; }
+    .form-group input:focus, .form-group select:focus { outline: none; border-color: #0F766E; }
+    .modal-footer { padding: 0 1.5rem 1.5rem; display: flex; gap: 0.75rem; justify-content: flex-end; }
+    .btn-secondary { background: #F1F5F9; color: #475569; border: none; padding: 0.55rem 1.2rem; border-radius: 0.7rem; cursor: pointer; font-weight: 500; }
+    
+    .toast { position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%) translateY(100px); background: #1E293B; color: white; padding: 0.7rem 1.3rem; border-radius: 2rem; font-size: 0.8rem; z-index: 200; transition: transform 0.25s ease; display: flex; align-items: center; gap: 8px; }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+    .loading-state, .empty-state { text-align: center; padding: 2.5rem; color: #94A3B8; }
+    
+    .footer {
+      margin-top: 3rem;
+      border-top: 1px solid #E8EDF2;
+      padding: 2rem 1.5rem;
+      background: white;
+    }
+    .footer-content {
+      max-width: 1280px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .footer-copyright {
+      font-size: 0.7rem;
+      color: #94A3B8;
+      margin-bottom: 0.75rem;
+    }
+    .footer-disclaimer {
+      font-size: 0.65rem;
+      color: #94A3B8;
+      line-height: 1.5;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0.75rem;
+      background: #F8FAFC;
+      border-radius: 0.75rem;
+      border-left: 3px solid #F59E0B;
+    }
+    .footer-disclaimer span {
+      font-weight: 600;
+      color: #F59E0B;
+    }
+    
+    @media (max-width: 640px) {
+      .toolbar-flex { flex-direction: column; align-items: stretch; }
+      .btn-primary { justify-content: center; }
+      .grid-produk { grid-template-columns: 1fr; padding: 1rem; }
+      .container { padding: 0 1rem; }
+      .footer-disclaimer { font-size: 0.6rem; }
+      .card-actions { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-content container">
+    <div class="badge">
+      <span>✨</span> DIGITALNEST
+    </div>
+    <h1>Akses <span class="hero-gradient-text">Produk Digital</span><br>Tanpa Batas</h1>
+    <p>Koleksi lengkap e-course, template premium, aset desain, dan tools kreator dalam satu dashboard.</p>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-number" id="totalStats">0</div><div class="stat-label">Total Produk</div></div>
+      <div class="stat-card"><div class="stat-number" id="catStats">0</div><div class="stat-label">Kategori</div></div>
+      <div class="stat-card"><div class="stat-number">⚡</div><div class="stat-label">Akses Instan</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="toolbar" id="toolbar">
+  <div class="container toolbar-flex">
+    <div class="search-wrapper">
+      <div class="search-icon"></div>
+      <input type="text" id="searchInput" placeholder="Cari produk...">
+    </div>
+    <div class="filter-wrapper">
+      <select id="categoryFilter">
+        <option value="all">📁 Semua Kategori</option>
+      </select>
+    </div>
+    <button class="btn-primary" id="openModalBtn">
+      <span>➕</span> Tambah Produk
+    </button>
+  </div>
+</div>
+
+<main class="container">
+  <div id="summaryInfo"></div>
+  <div id="catalogContainer">
+    <div class="loading-state">
+      <div style="display: inline-block; width: 28px; height: 28px; border: 3px solid #E2E8F0; border-top-color: #0F766E; border-radius: 50%; animation: spin 1s linear infinite;"></div>
+      <p style="margin-top:12px;">Memuat koleksi...</p>
+    </div>
+  </div>
+</main>
+
+<div class="footer">
+  <div class="footer-content">
+    <div class="footer-copyright">© 2021 - 2026 DigitalNest — RDA Collection</div>
+    <div class="footer-disclaimer">
+      <span>⚠️ Disclaimer:</span> Sebaiknya simpan file penting setelah mengunduh. Beberapa akses menggunakan layanan pihak ketiga sehingga ketersediaan link dapat berubah sewaktu-waktu. Kesuksesan tergantung kepada Individu masing-masing.
+    </div>
+  </div>
+</div>
+
+<!-- Modal Tambah Produk -->
+<div id="productModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 id="modalTitle">✨ Tambah Koleksi Baru</h2>
+      <button class="modal-close" id="closeModalBtn">✕</button>
+    </div>
+    <div class="modal-body">
+      <input type="hidden" id="editProductId" value="">
+      <div class="form-group">
+        <label>Nama Produk <span>*</span></label>
+        <input type="text" id="productName" placeholder="Contoh: Masterclass Content Creator">
+      </div>
+      <div class="form-group">
+        <label>Kategori <span>*</span></label>
+        <select id="productCategory">
+          <option value="">Pilih Kategori</option>
+        </select>
+        <input type="text" id="newCategory" placeholder="Atau buat kategori baru" style="margin-top:8px;">
+      </div>
+      <div class="form-group">
+        <label>Link Akses <span>*</span></label>
+        <input type="url" id="productUrl" placeholder="https://drive.google.com/...">
+      </div>
+      <div class="form-group">
+        <label>Halaman</label>
+        <input type="number" id="productPage" value="1" min="1" style="width:100px;">
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-secondary" id="cancelModalBtn">Batal</button>
+      <button class="btn-primary" id="saveProductBtn">Simpan</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast">
+  <span>✓</span>
+  <span id="toastMessage"></span>
+</div>
+
+<script>
+// ========================
+// KONFIGURASI - GANTI DENGAN URL WEB APP ANDA
+// ========================
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzQLTQVifHRtXEAdLoXfPba9Ivt-YwBbZ63Rh4YAtGQvLDYTHdanP2ATk5j4-w1cGP0/exec';
+
+let allProducts = [];
+let currentFilter = 'all';
+let currentSearch = '';
+let isEditMode = false;
+
+// Fetch semua produk
+async function fetchProducts() {
+  try {
+    console.log('Fetching products...');
+    const response = await fetch(`${SCRIPT_URL}?action=get&t=${Date.now()}`);
+    const data = await response.json();
+    
+    console.log('Raw data received:', data);
+    
+    if (data && data.success === false) {
+      console.error('Error from server:', data.error);
+      showToast(data.error, 'error');
+      allProducts = [];
+    } else if (Array.isArray(data)) {
+      allProducts = data;
+    } else if (data && data.products && Array.isArray(data.products)) {
+      allProducts = data.products;
+    } else {
+      allProducts = [];
+    }
+    
+    console.log('Processed products:', allProducts.length);
+    
+    updateStats();
+    updateCategoryDropdowns();
+    renderProducts();
+  } catch (error) {
+    console.error('Fetch error:', error);
+    document.getElementById('catalogContainer').innerHTML = `<div class="empty-state">
+      <span style="font-size: 40px;">⚠️</span>
+      <p style="margin-top:12px;">Error: ${error.message}</p>
+      <button onclick="fetchProducts()" style="margin-top:16px;padding:8px 16px;background:#0F766E;color:white;border:none;border-radius:8px;cursor:pointer;">Coba Lagi</button>
+    </div>`;
+  }
+}
+
+// Tambah produk
+async function addProductToDB(product) {
+  const params = new URLSearchParams({
+    action: 'add',
+    name: product.name,
+    section: product.section,
+    url: product.url,
+    page: product.page
+  });
+  
+  try {
+    const response = await fetch(`${SCRIPT_URL}?${params.toString()}&t=${Date.now()}`);
+    const result = await response.json();
+    
+    if (result.success) {
+      showToast('Produk berhasil ditambahkan!', 'success');
+      await fetchProducts();
+      return true;
+    } else {
+      showToast(result.error || 'Gagal menambahkan', 'error');
+      return false;
+    }
+  } catch (error) {
+    console.error('Add error:', error);
+    showToast('Error: ' + error.message, 'error');
+    return false;
+  }
+}
+
+// Update produk (Edit)
+async function updateProductInDB(id, product) {
+  // Untuk update, kita hapus yang lama lalu tambah baru dengan ID yang sama
+  // Atau bisa menggunakan action update jika backend mendukung
+  // Karena backend saat ini hanya support add/delete, kita lakukan: delete + add dengan ID lama
+  const deleteParams = new URLSearchParams({ action: 'delete', id: id });
+  const addParams = new URLSearchParams({
+    action: 'add',
+    name: product.name,
+    section: product.section,
+    url: product.url,
+    page: product.page
+  });
+  
+  try {
+    // Hapus produk lama
+    await fetch(`${SCRIPT_URL}?${deleteParams.toString()}&t=${Date.now()}`);
+    // Tambah produk baru
+    const response = await fetch(`${SCRIPT_URL}?${addParams.toString()}&t=${Date.now()}`);
+    const result = await response.json();
+    
+    if (result.success) {
+      showToast('Produk berhasil diperbarui!', 'success');
+      await fetchProducts();
+      return true;
+    } else {
+      showToast(result.error || 'Gagal memperbarui', 'error');
+      return false;
+    }
+  } catch (error) {
+    console.error('Update error:', error);
+    showToast('Error: ' + error.message, 'error');
+    return false;
+  }
+}
+
+// Hapus produk
+async function deleteProductFromDB(id) {
+  if (!confirm('Yakin ingin menghapus produk ini?')) return;
+  
+  try {
+    const response = await fetch(`${SCRIPT_URL}?action=delete&id=${id}&t=${Date.now()}`);
+    const result = await response.json();
+    
+    if (result.success) {
+      showToast('Produk berhasil dihapus', 'success');
+      await fetchProducts();
+    } else {
+      showToast(result.error || 'Gagal menghapus', 'error');
+    }
+  } catch (error) {
+    console.error('Delete error:', error);
+    showToast('Error: ' + error.message, 'error');
+  }
+}
+
+// Update statistik
+function updateStats() {
+  const total = allProducts.length;
+  const uniqueCategories = new Set(allProducts.map(p => p.section)).size;
+  document.getElementById('totalStats').innerText = total;
+  document.getElementById('catStats').innerText = uniqueCategories;
+}
+
+// Update dropdown kategori
+function updateCategoryDropdowns() {
+  const categories = [...new Set(allProducts.map(p => p.section))].sort();
+  
+  const filterSelect = document.getElementById('categoryFilter');
+  filterSelect.innerHTML = '<option value="all">📁 Semua Kategori</option>' + 
+    categories.map(c => `<option value="${escapeHtml(c)}">📂 ${escapeHtml(c)}</option>`).join('');
+  
+  const modalSelect = document.getElementById('productCategory');
+  modalSelect.innerHTML = '<option value="">Pilih Kategori</option>' + 
+    categories.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('') + 
+    '<option value="__new__">✨ + Buat Kategori Baru</option>';
+}
+
+// Render produk ke tampilan
+function renderProducts() {
+  console.log('Rendering products, count:', allProducts.length);
+  
+  if (!allProducts || allProducts.length === 0) {
+    document.getElementById('catalogContainer').innerHTML = `<div class="empty-state">
+      <span style="font-size: 48px;">📦</span>
+      <p style="margin-top:12px;">Belum ada produk. Klik "Tambah Produk" untuk memulai.</p>
+    </div>`;
+    return;
+  }
+  
+  let filtered = allProducts.filter(p => {
+    const matchSearch = !currentSearch || 
+      (p.name && p.name.toLowerCase().includes(currentSearch)) || 
+      (p.section && p.section.toLowerCase().includes(currentSearch));
+    const matchFilter = currentFilter === 'all' || p.section === currentFilter;
+    return matchSearch && matchFilter;
+  });
+  
+  const summaryDiv = document.getElementById('summaryInfo');
+  summaryDiv.innerHTML = `<div class="summary">📊 Menampilkan <strong>${filtered.length}</strong> dari <strong>${allProducts.length}</strong> produk</div>`;
+  
+  if (filtered.length === 0) {
+    document.getElementById('catalogContainer').innerHTML = `<div class="empty-state">
+      <span style="font-size: 48px;">🔍</span>
+      <p style="margin-top:12px;">Tidak ada produk yang sesuai dengan pencarian.</p>
+    </div>`;
+    return;
+  }
+  
+  const grouped = new Map();
+  filtered.forEach(p => {
+    const category = p.section || 'Umum';
+    if (!grouped.has(category)) grouped.set(category, []);
+    grouped.get(category).push(p);
+  });
+  
+  let html = '';
+  for (let [category, products] of grouped.entries()) {
+    const sectionId = 'sec_' + Date.now() + '_' + Math.random().toString(36).substr(2, 6);
+    html += `<div class="section-group" data-section-id="${sectionId}">
+      <div class="section-header" onclick="toggleSection('${sectionId}')">
+        <div class="chevron"></div>
+        <h2>📁 ${escapeHtml(category)}</h2>
+        <span class="section-count">${products.length}</span>
+      </div>
+      <div class="section-body">
+        <div class="grid-produk">
+          ${products.map(p => `
+            <div class="card">
+              <div class="card-badge">
+                📄 Halaman ${p.page || 1}
+              </div>
+              <h3>${escapeHtml(p.name || 'Tanpa Nama')}</h3>
+              <div class="card-actions">
+                <a href="${escapeHtml(p.url || '#')}" target="_blank" class="btn-sm btn-download">⬇️ Akses</a>
+                <button onclick="copyToClipboard('${escapeHtml(p.url || '')}')" class="btn-sm btn-copy">📋 Salin</button>
+                ${p.id && p.id.toString().startsWith('custom_') ? 
+                  `<button onclick="openEditModal('${p.id}')" class="btn-sm btn-edit">✏️ Edit</button>
+                   <button onclick="deleteProduct('${p.id}')" class="btn-sm btn-delete">🗑️</button>` : 
+                  `<button onclick="openEditModal('${p.id}')" class="btn-sm btn-edit">✏️ Edit</button>`}
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    </div>`;
+  }
+  
+  document.getElementById('catalogContainer').innerHTML = html;
+  console.log('Render complete');
+}
+
+// Buka modal untuk edit
+window.openEditModal = (id) => {
+  const product = allProducts.find(p => p.id === id);
+  if (!product) {
+    showToast('Produk tidak ditemukan', 'error');
+    return;
+  }
+  
+  isEditMode = true;
+  document.getElementById('modalTitle').innerHTML = '✏️ Edit Koleksi';
+  document.getElementById('editProductId').value = product.id;
+  document.getElementById('productName').value = product.name;
+  document.getElementById('productCategory').value = product.section;
+  document.getElementById('productUrl').value = product.url;
+  document.getElementById('productPage').value = product.page;
+  document.getElementById('newCategory').value = '';
+  
+  updateCategoryDropdowns();
+  modal.classList.add('active');
+};
+
+// Global functions
+window.toggleSection = (id) => {
+  const el = document.querySelector(`.section-group[data-section-id="${id}"]`);
+  if (el) el.classList.toggle('collapsed');
+};
+
+window.copyToClipboard = (text) => {
+  navigator.clipboard.writeText(text);
+  showToast('Link berhasil disalin!', 'success');
+};
+
+window.deleteProduct = (id) => {
+  deleteProductFromDB(id);
+};
+
+function showToast(msg, type = 'success') {
+  const toast = document.getElementById('toast');
+  const toastMessage = document.getElementById('toastMessage');
+  
+  toastMessage.innerText = msg;
+  toast.style.background = type === 'error' ? '#DC2626' : '#1E293B';
+  
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 2500);
+}
+
+function escapeHtml(str) {
+  if (!str) return '';
+  return str.replace(/[&<>]/g, m => {
+    if (m === '&') return '&amp;';
+    if (m === '<') return '&lt;';
+    if (m === '>') return '&gt;';
+    return m;
+  });
+}
+
+// Event listeners
+document.getElementById('searchInput').addEventListener('input', (e) => {
+  currentSearch = e.target.value.toLowerCase();
+  renderProducts();
+});
+
+document.getElementById('categoryFilter').addEventListener('change', (e) => {
+  currentFilter = e.target.value;
+  renderProducts();
+});
+
+// Modal logic
+const modal = document.getElementById('productModal');
+const openModalBtn = document.getElementById('openModalBtn');
+const closeModalBtn = document.getElementById('closeModalBtn');
+const cancelModalBtn = document.getElementById('cancelModalBtn');
+const saveProductBtn = document.getElementById('saveProductBtn');
+
+openModalBtn.onclick = () => {
+  isEditMode = false;
+  document.getElementById('modalTitle').innerHTML = '✨ Tambah Koleksi Baru';
+  document.getElementById('editProductId').value = '';
+  document.getElementById('productName').value = '';
+  document.getElementById('productCategory').value = '';
+  document.getElementById('newCategory').value = '';
+  document.getElementById('productUrl').value = '';
+  document.getElementById('productPage').value = '1';
+  updateCategoryDropdowns();
+  modal.classList.add('active');
+};
+
+closeModalBtn.onclick = () => modal.classList.remove('active');
+cancelModalBtn.onclick = () => modal.classList.remove('active');
+
+modal.onclick = (e) => {
+  if (e.target === modal) modal.classList.remove('active');
+};
+
+saveProductBtn.onclick = async () => {
+  const name = document.getElementById('productName').value.trim();
+  let category = document.getElementById('productCategory').value;
+  const newCategory = document.getElementById('newCategory').value.trim();
+  const url = document.getElementById('productUrl').value.trim();
+  const page = document.getElementById('productPage').value;
+  const editId = document.getElementById('editProductId').value;
+  
+  if (!name) {
+    showToast('Nama produk wajib diisi', 'error');
+    return;
+  }
+  if (!url) {
+    showToast('Link akses wajib diisi', 'error');
+    return;
+  }
+  if (category === '__new__' && newCategory) {
+    category = newCategory;
+  }
+  if (!category) {
+    showToast('Pilih atau buat kategori', 'error');
+    return;
+  }
+  
+  let success = false;
+  if (isEditMode && editId) {
+    success = await updateProductInDB(editId, {
+      name: name,
+      section: category,
+      url: url,
+      page: parseInt(page) || 1
+    });
+  } else {
+    success = await addProductToDB({
+      name: name,
+      section: category,
+      url: url,
+      page: parseInt(page) || 1
+    });
+  }
+  
+  if (success) modal.classList.remove('active');
+};
+
+// Sticky toolbar
+window.addEventListener('scroll', () => {
+  const toolbar = document.getElementById('toolbar');
+  if (window.scrollY > 10) toolbar.classList.add('scrolled');
+  else toolbar.classList.remove('scrolled');
+});
+
+// Initialize
+fetchProducts();
+</script>
+</body>
+</html>
