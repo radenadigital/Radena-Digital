@@ -30,6 +30,7 @@ import {
 import { getSafeHref } from '../utils/url';
 import type { MemberUser } from './AuthModal';
 import { CourseGrid, lessonKey } from './CoursesView';
+import accountShowcaseImg from '../assets/images/account_member_showcase_1797512594717.jpg';
 
 export function MyLearningView({
   courses = COURSES,
@@ -50,6 +51,7 @@ export function MyLearningView({
   onExploreProducts: () => void;
   onOpenCourse: (courseId: string) => void;
 }) {
+  const [learningImgError, setLearningImgError] = useState(false);
   const activeCourses = courses.filter((course) =>
     course.lessons.some((lesson) => completedLessons.has(lessonKey(course.id, lesson.id)))
   );
@@ -67,21 +69,89 @@ export function MyLearningView({
       </div>
 
       {!member ? (
-        <div className="grid justify-items-center gap-3 rounded-2xl border border-[#eae0d0] bg-white px-6 py-12 text-center dark:border-[#3b2328] dark:bg-[#1b1114]">
-          <Lock className="h-7 w-7 text-[#6b1420] dark:text-[#e5bc5b]" />
-          <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
-            Ruang belajarmu menunggu
-          </h2>
-          <p className="max-w-sm text-sm text-[#6e5357] dark:text-[#cbb7ba]">
-            Masuk untuk melihat progres kelas dan menyimpan riwayat belajarmu.
-          </p>
-          <button
-            type="button"
-            onClick={onLogin}
-            className="mt-2 inline-flex h-10 items-center justify-center rounded-lg bg-[#6b1420] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
-          >
-            Masuk
-          </button>
+        <div
+          className="grid overflow-hidden rounded-[20px] border border-[#e5bc5b]/40 bg-[#570d14] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch"
+          style={{
+            backgroundImage:
+              'radial-gradient(circle at 14% 16%, rgba(229, 188, 91, 0.34) 0%, rgba(114, 22, 29, 0.24) 42%, rgba(54, 7, 11, 0.96) 86%)',
+          }}
+        >
+          <div className="flex flex-col justify-between gap-6 p-7 sm:p-10">
+            <div className="grid gap-3.5">
+              <p className="text-xs font-bold tracking-wide text-[#e5bc5b]">
+                Kelas &amp; Progres Belajar
+              </p>
+              <h2 className="font-display-serif text-2xl font-bold leading-[1.15] text-white sm:text-3xl">
+                Ruang belajarmu{' '}
+                <span className="text-[#e5bc5b]">menunggu.</span>
+              </h2>
+              <p className="max-w-lg text-sm leading-relaxed text-[#f2e5d8]/90">
+                Masuk dengan akun anggota untuk melihat progres kelas interaktif, menandai pelajaran
+                yang sudah selesai, dan menyimpan riwayat belajarmu di Mesin Digital.
+              </p>
+            </div>
+
+            <div className="grid gap-3 border-t border-[#e5bc5b]/20 pt-5 text-xs text-[#f2e5d8]/90 sm:grid-cols-3">
+              <div className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <span>Pantau progres kelas &amp; pelajaran selesai</span>
+              </div>
+              <div className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <span>Lanjutkan materi video kapan saja</span>
+              </div>
+              <div className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <span>Terhubung dengan produk digital &amp; prompt AI</span>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                type="button"
+                onClick={onLogin}
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#e5bc5b] px-6 text-xs font-extrabold text-[#2d0a10] shadow-xs transition-colors duration-150 hover:bg-[#d8ab43] whitespace-nowrap shrink-0"
+              >
+                <Lock className="h-4 w-4" />
+                Masuk ke Akun
+              </button>
+              <button
+                type="button"
+                onClick={onExploreCourses}
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-[#e5bc5b]/45 bg-white/10 px-5 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
+              >
+                Jelajahi Kelas
+                <ArrowRight className="h-3.5 w-3.5 text-[#e5bc5b]" />
+              </button>
+            </div>
+          </div>
+
+          <div className="relative min-h-[240px] bg-gradient-to-br from-[#570d14] via-[#3d080e] to-[#230408] lg:min-h-full">
+            {!learningImgError ? (
+              <>
+                <img
+                  src={accountShowcaseImg}
+                  alt="Meja kerja ruang belajar digital bernuansa maroon dan emas"
+                  referrerPolicy="no-referrer"
+                  onError={() => setLearningImgError(true)}
+                  className="h-full w-full object-cover"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#2a060a]/70 via-transparent to-transparent lg:bg-gradient-to-r lg:from-[#430910]/60 lg:via-transparent lg:to-transparent"
+                />
+              </>
+            ) : (
+              <div className="grid h-full w-full place-items-center p-8 text-center">
+                <div className="grid justify-items-center gap-3">
+                  <GraduationCap className="h-10 w-10 text-[#e5bc5b]" />
+                  <p className="font-display-serif text-base font-bold text-white">
+                    Ruang Belajar Mesin Digital
+                  </p>
+                </div>
+              </div>
+            )}
+          </div>
         </div>
       ) : (
         <div className="grid gap-8">
@@ -192,6 +262,7 @@ export function AccountView({
   const [error, setError] = useState('');
   const [savedBanner, setSavedBanner] = useState('');
   const [uploadingPhoto, setUploadingPhoto] = useState(false);
+  const [showcaseImgError, setShowcaseImgError] = useState(false);
 
   useEffect(() => {
     setName(member?.name ?? '');
@@ -325,10 +396,16 @@ export function AccountView({
 
       {member ? (
         <div className="grid gap-6">
-          {/* Identity Header Card */}
-          <div className="flex flex-col gap-5 rounded-2xl border border-[#eae0d0] bg-white p-6 sm:flex-row sm:items-center dark:border-[#3b2328] dark:bg-[#1b1114]">
+          {/* Identity Header Card — Maroon & Gold */}
+          <div
+            className="flex flex-col gap-5 rounded-2xl border border-[#e5bc5b]/35 bg-[#570d14] p-6 text-white shadow-sm sm:flex-row sm:items-center"
+            style={{
+              backgroundImage:
+                'radial-gradient(circle at 88% 18%, rgba(229, 188, 91, 0.34) 0%, rgba(114, 22, 29, 0.32) 44%, rgba(56, 7, 12, 0.96) 88%)',
+            }}
+          >
             <div className="flex items-center gap-4">
-              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-[#e5ced2] bg-[#f8ecee] dark:border-[#4b272e] dark:bg-[#2b151a]">
+              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-[#e5bc5b]/50 bg-[#3a070c]">
                 {avatarPreview ? (
                   <img
                     src={avatarPreview}
@@ -337,21 +414,21 @@ export function AccountView({
                     className="h-full w-full object-cover"
                   />
                 ) : (
-                  <div className="grid h-full w-full place-items-center text-lg font-extrabold text-[#6b1420] dark:text-[#e5bc5b]">
+                  <div className="grid h-full w-full place-items-center text-lg font-extrabold text-[#e5bc5b]">
                     {initials || 'MD'}
                   </div>
                 )}
               </div>
 
               <div className="min-w-0">
-                <h2 className="truncate text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                <h2 className="truncate text-lg font-extrabold text-white">
                   {name.trim() || member.name}
                   {draft.nickname.trim() ? ` (${draft.nickname.trim()})` : ''}
                 </h2>
-                <p className="mt-0.5 text-sm text-[#6e5357] break-all dark:text-[#cbb7ba]">
+                <p className="mt-0.5 text-sm text-[#f2e5d8]/85 break-all">
                   {email.trim() || member.email}
                 </p>
-                <p className="mt-1.5 text-xs font-semibold text-[#9a7414] dark:text-[#e5bc5b]">
+                <p className="mt-1.5 text-xs font-semibold text-[#e5bc5b]">
                   {summaryMetaParts.join(' · ')}
                 </p>
               </div>
@@ -369,9 +446,9 @@ export function AccountView({
                 type="button"
                 onClick={() => fileInputRef.current?.click()}
                 disabled={uploadingPhoto}
-                className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3.5 text-xs font-bold text-[#2d0a10] transition-colors hover:border-[#d5c3a7] hover:bg-[#f6eedf] whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#5b4322] dark:hover:bg-[#2b151a]"
+                className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#e5bc5b]/40 bg-white/10 px-3.5 text-xs font-bold text-white transition-colors hover:bg-white/15 whitespace-nowrap shrink-0"
               >
-                <Camera className="h-3.5 w-3.5 text-[#6b1420] dark:text-[#e5bc5b]" />
+                <Camera className="h-3.5 w-3.5 text-[#e5bc5b]" />
                 {uploadingPhoto ? 'Memproses...' : avatarPreview ? 'Ganti Foto' : 'Unggah Foto'}
               </button>
 
@@ -379,7 +456,7 @@ export function AccountView({
                 <button
                   type="button"
                   onClick={() => updateDraft('avatarDataUrl', '')}
-                  className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-[#eae0d0] bg-white px-3 text-xs font-bold text-[#6e5357] transition-colors hover:border-[#f0c7d0] hover:bg-[#fff0f2] hover:text-[#932e4c] whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:border-rose-800 dark:hover:bg-rose-950/50 dark:hover:text-rose-200"
+                  className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-white/20 bg-white/5 px-3 text-xs font-bold text-[#f2e5d8] transition-colors hover:bg-rose-950/60 hover:text-rose-200 whitespace-nowrap shrink-0"
                 >
                   <Trash2 className="h-3.5 w-3.5" />
                   Hapus Foto
@@ -389,7 +466,7 @@ export function AccountView({
               <button
                 type="button"
                 onClick={onLogout}
-                className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#e5ced2] bg-white px-4 text-xs font-bold text-[#6b1420] transition-colors duration-150 hover:bg-[#f8ecee] whitespace-nowrap shrink-0 dark:border-[#4b272e] dark:bg-[#231519] dark:text-[#f0b4bc] dark:hover:bg-[#2b151a]"
+                className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#e5bc5b] px-4 text-xs font-extrabold text-[#2d0a10] transition-colors duration-150 hover:bg-[#d8ab43] whitespace-nowrap shrink-0"
               >
                 <LogOut className="h-4 w-4" />
                 Keluar
@@ -916,20 +993,89 @@ export function AccountView({
           </div>
         </div>
       ) : (
-        <div className="grid justify-items-center gap-3 rounded-2xl border border-[#eae0d0] bg-white px-6 py-12 text-center dark:border-[#3b2328] dark:bg-[#1b1114]">
-          <User className="h-7 w-7 text-[#6b1420] dark:text-[#e5bc5b]" />
-          <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">Kamu belum masuk</h2>
-          <p className="max-w-sm text-sm text-[#6e5357] dark:text-[#cbb7ba]">
-            Masuk dengan akun anggota untuk mengisi dan mengelola profil, mengunduh produk digital,
-            dan menyimpan progres kelas.
-          </p>
-          <button
-            type="button"
-            onClick={onLogin}
-            className="mt-2 inline-flex h-10 items-center justify-center rounded-lg bg-[#6b1420] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
-          >
-            Masuk
-          </button>
+        <div
+          className="grid overflow-hidden rounded-[20px] border border-[#e5bc5b]/40 bg-[#570d14] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch"
+          style={{
+            backgroundImage:
+              'radial-gradient(circle at 14% 16%, rgba(229, 188, 91, 0.34) 0%, rgba(114, 22, 29, 0.24) 42%, rgba(54, 7, 11, 0.96) 86%)',
+          }}
+        >
+          <div className="flex flex-col justify-between gap-6 p-7 sm:p-10">
+            <div className="grid gap-3.5">
+              <p className="text-xs font-bold tracking-wide text-[#e5bc5b]">
+                Ruang Anggota Mesin Digital
+              </p>
+              <h2 className="font-display-serif text-2xl font-bold leading-[1.15] text-white sm:text-3xl">
+                Kamu belum masuk ke{' '}
+                <span className="text-[#e5bc5b]">Akun Anggota.</span>
+              </h2>
+              <p className="max-w-lg text-sm leading-relaxed text-[#f2e5d8]/90">
+                Masuk dengan akun anggota untuk mengisi profil pribadi, mengelola portofolio bisnis,
+                mengunduh aset produk digital, serta menyimpan progres kelas belajarmu.
+              </p>
+            </div>
+
+            <div className="grid gap-3 border-t border-[#e5bc5b]/20 pt-5 text-xs text-[#f2e5d8]/90 sm:grid-cols-3">
+              <div className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <span>Simpan profil usaha, profesi &amp; portofolio</span>
+              </div>
+              <div className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <span>Akses katalog produk digital &amp; prompt AI</span>
+              </div>
+              <div className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <span>Sinkronkan progres materi kelas interaktif</span>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                type="button"
+                onClick={onLogin}
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#e5bc5b] px-6 text-xs font-extrabold text-[#2d0a10] shadow-xs transition-colors duration-150 hover:bg-[#d8ab43] whitespace-nowrap shrink-0"
+              >
+                <User className="h-4 w-4" />
+                Masuk ke Akun
+              </button>
+              <button
+                type="button"
+                onClick={onNavigateProducts}
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-[#e5bc5b]/45 bg-white/10 px-5 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
+              >
+                Jelajahi Produk Digital
+                <ArrowRight className="h-3.5 w-3.5 text-[#e5bc5b]" />
+              </button>
+            </div>
+          </div>
+
+          <div className="relative min-h-[240px] bg-gradient-to-br from-[#570d14] via-[#3d080e] to-[#230408] lg:min-h-full">
+            {!showcaseImgError ? (
+              <>
+                <img
+                  src={accountShowcaseImg}
+                  alt="Meja kerja kreator digital dengan nuansa maroon dan emas"
+                  referrerPolicy="no-referrer"
+                  onError={() => setShowcaseImgError(true)}
+                  className="h-full w-full object-cover"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#2a060a]/70 via-transparent to-transparent lg:bg-gradient-to-r lg:from-[#430910]/60 lg:via-transparent lg:to-transparent"
+                />
+              </>
+            ) : (
+              <div className="grid h-full w-full place-items-center p-8 text-center">
+                <div className="grid justify-items-center gap-3">
+                  <User className="h-10 w-10 text-[#e5bc5b]" />
+                  <p className="font-display-serif text-base font-bold text-white">
+                    Portal Anggota Mesin Digital
+                  </p>
+                </div>
+              </div>
+            )}
+          </div>
         </div>
       )}
     </section>

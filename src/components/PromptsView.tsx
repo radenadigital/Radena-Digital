@@ -13,6 +13,7 @@ import {
   X,
 } from 'lucide-react';
 import rawPrompts from '../data/curatedPrompts.json';
+import { CURATED_HOOKS, HookBankSection } from './HookBankSection';
 
 export interface CuratedPromptItem {
   id: string;
@@ -86,6 +87,16 @@ export function PromptsView({
   onQueryChange,
   onNavigateProducts,
 }: PromptsViewProps) {
+  const [activeMode, setActiveMode] = useState<'prompts' | 'hooks'>('prompts');
+  const [hookFavoritesCount, setHookFavoritesCount] = useState<number>(() => {
+    try {
+      const raw = localStorage.getItem('rb_hook_favorites');
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed.length : 0;
+    } catch {
+      return 0;
+    }
+  });
   const [selectedCategory, setSelectedCategory] = useState<string>('Semua');
   const [lang, setLang] = useState<'id' | 'en'>('id');
   const [favoritesOnly, setFavoritesOnly] = useState(false);
@@ -230,45 +241,108 @@ export function PromptsView({
         }}
       >
         <div className="relative z-10 max-w-4xl">
-          <p className="text-[11px] font-bold tracking-[0.14em] text-[#e5bc5b] uppercase">
-            Kurasi Role-Prompt Siap Pakai
-          </p>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="text-[11px] font-bold tracking-[0.14em] text-[#e5bc5b] uppercase">
+              {activeMode === 'prompts'
+                ? 'Kurasi Role-Prompt Siap Pakai'
+                : 'Kurasi Hook, Headline & Script Konten'}
+            </p>
+
+            {/* Segmented Mode Switcher: Prompt AI vs Bank Hook & Script */}
+            <div
+              role="tablist"
+              aria-label="Pilih mode pustaka"
+              className="inline-flex items-center rounded-full border border-[#e5bc5b]/35 bg-[#38070c]/85 p-1"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeMode === 'prompts'}
+                onClick={() => setActiveMode('prompts')}
+                className={`inline-flex h-8 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold transition-colors whitespace-nowrap shrink-0 ${
+                  activeMode === 'prompts'
+                    ? 'bg-[#e5bc5b] text-[#2d0a10]'
+                    : 'text-[#f2e5d8]/85 hover:text-white'
+                }`}
+              >
+                <span>Prompt AI</span>
+                <span className="font-mono-code text-[11px] tabular-nums opacity-80">
+                  {CURATED_PROMPTS.length}
+                </span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeMode === 'hooks'}
+                onClick={() => setActiveMode('hooks')}
+                className={`inline-flex h-8 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold transition-colors whitespace-nowrap shrink-0 ${
+                  activeMode === 'hooks'
+                    ? 'bg-[#e5bc5b] text-[#2d0a10]'
+                    : 'text-[#f2e5d8]/85 hover:text-white'
+                }`}
+              >
+                <span>Bank Hook &amp; Script</span>
+                <span className="font-mono-code text-[11px] tabular-nums opacity-80">
+                  {CURATED_HOOKS.length}
+                </span>
+              </button>
+            </div>
+          </div>
 
           <h1
             id="prompt-hero-title"
             className="font-display-serif mt-2 text-2xl font-bold leading-[1.12] tracking-tight text-white sm:text-3xl lg:text-[36px]"
           >
-            Pustaka Prompt <span className="text-[#e5bc5b]">UMKM &amp; Kreator.</span>
+            {activeMode === 'prompts' ? (
+              <>
+                Pustaka Prompt <span className="text-[#e5bc5b]">UMKM &amp; Kreator.</span>
+              </>
+            ) : (
+              <>
+                Bank Hook &amp; Script <span className="text-[#e5bc5b]">Konten &amp; Iklan.</span>
+              </>
+            )}
           </h1>
 
           <p className="mt-2 max-w-2xl text-xs leading-relaxed text-[#f2e5d8]/90 sm:text-[13px]">
-            <span className="font-bold text-white tabular-nums">
-              {CURATED_PROMPTS.length}
-            </span>{' '}
-            prompt pilihan yang sudah dibersihkan, dilokalisasi ke konteks Indonesia, dan siap disalin dalam Bahasa Indonesia maupun Inggris untuk ChatGPT, Gemini, atau Claude.
+            {activeMode === 'prompts' ? (
+              <>
+                <span className="font-bold text-white tabular-nums">
+                  {CURATED_PROMPTS.length}
+                </span>{' '}
+                prompt pilihan yang sudah dibersihkan, dilokalisasi ke konteks Indonesia, dan siap disalin dalam Bahasa Indonesia maupun Inggris untuk ChatGPT, Gemini, atau Claude.
+              </>
+            ) : (
+              <>
+                <span className="font-bold text-white tabular-nums">
+                  {CURATED_HOOKS.length}
+                </span>{' '}
+                template hook pembuka, mini-script 30 detik, dan arahan visual dalam 8 formula copywriting terkurasi—aman iklan dan tinggal isi profil bisnismu sekali untuk semua kartu.
+              </>
+            )}
           </p>
 
           <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
             <div className="flex flex-wrap items-center gap-6 sm:gap-9">
               <div>
                 <p className="font-display-serif text-xl font-bold leading-none text-[#e5bc5b] tabular-nums sm:text-[24px]">
-                  {CURATED_PROMPTS.length}
+                  {activeMode === 'prompts' ? CURATED_PROMPTS.length : CURATED_HOOKS.length}
                 </p>
                 <p className="mt-1 text-[10.5px] font-medium text-[#f2e5d8]/80">
-                  Prompt Pilihan
+                  {activeMode === 'prompts' ? 'Prompt Pilihan' : 'Template Hook & Script'}
                 </p>
               </div>
               <div>
                 <p className="font-display-serif text-xl font-bold leading-none text-[#e5bc5b] tabular-nums sm:text-[24px]">
-                  {PROMPT_CATEGORIES.length - 1}
+                  {activeMode === 'prompts' ? PROMPT_CATEGORIES.length - 1 : 8}
                 </p>
                 <p className="mt-1 text-[10.5px] font-medium text-[#f2e5d8]/80">
-                  Bidang Produktif
+                  {activeMode === 'prompts' ? 'Bidang Produktif' : 'Formula Copywriting'}
                 </p>
               </div>
               <div>
                 <p className="font-display-serif text-xl font-bold leading-none text-[#e5bc5b] tabular-nums sm:text-[24px]">
-                  {favoriteIds.size}
+                  {activeMode === 'prompts' ? favoriteIds.size : hookFavoritesCount}
                 </p>
                 <p className="mt-1 text-[10.5px] font-medium text-[#f2e5d8]/80">
                   Favoritmu
@@ -284,12 +358,20 @@ export function PromptsView({
                 }
                 className="inline-flex h-10 items-center gap-1.5 rounded-full bg-[#e5bc5b] px-4 text-xs font-extrabold text-[#2d0a10] shadow-xs transition-colors duration-150 hover:bg-[#d8ab43] whitespace-nowrap shrink-0"
               >
-                Jelajahi prompt
+                {activeMode === 'prompts' ? 'Jelajahi prompt' : 'Jelajahi hook'}
                 <ArrowDown className="h-3.5 w-3.5" />
               </button>
               <a
-                href="/assets/aistudio/Pustaka_Prompt_UMKM_Lengkap_id.csv"
-                download="Pustaka_Prompt_UMKM_Lengkap_id.csv"
+                href={
+                  activeMode === 'prompts'
+                    ? '/assets/aistudio/Pustaka_Prompt_UMKM_Lengkap_id.csv'
+                    : '/assets/aistudio/Bank_Hook_Script_UMKM_id.csv'
+                }
+                download={
+                  activeMode === 'prompts'
+                    ? 'Pustaka_Prompt_UMKM_Lengkap_id.csv'
+                    : 'Bank_Hook_Script_UMKM_id.csv'
+                }
                 className="inline-flex h-10 items-center gap-1.5 rounded-full border border-[#e5bc5b]/45 bg-white/10 px-4 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
               >
                 <Download className="h-3.5 w-3.5 text-[#e5bc5b]" />
@@ -300,6 +382,16 @@ export function PromptsView({
         </div>
       </section>
 
+      {activeMode === 'hooks' ? (
+        <HookBankSection
+          query={query}
+          onQueryChange={onQueryChange}
+          favoritesCount={hookFavoritesCount}
+          onFavoritesCountChange={setHookFavoritesCount}
+          listRef={listRef}
+        />
+      ) : (
+        <>
       {/* Filter & Controls Toolbar */}
       <section ref={listRef} aria-labelledby="prompt-list-heading" className="scroll-mt-16 grid gap-4">
         <div className="flex flex-col justify-between gap-3 lg:flex-row lg:items-end">
@@ -612,6 +704,8 @@ export function PromptsView({
           </nav>
         )}
       </section>
+        </>
+      )}
 
       {/* Cross-link to AI Tools Directory */}
       <section className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#e3cc98] bg-[#fbf3dc] p-5 sm:flex-row sm:items-center dark:border-[#5b4322] dark:bg-[#261b12]">

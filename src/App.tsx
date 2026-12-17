@@ -735,9 +735,9 @@ export default function App() {
 
     if (activeTab === 'prompts') {
       applyPageSeo({
-        title: 'Pustaka Prompt AI UMKM & Kreator — Mesin Digital',
+        title: 'Pustaka Prompt AI & Bank Hook Konten UMKM — Mesin Digital',
         description:
-          '309 prompt AI terkurasi Bahasa Indonesia & Inggris siap salin untuk bisnis UMKM, SEO praktis, akuntansi, penjualan high-ticket, pemasaran, penulisan kreatif, edukasi, dan web development.',
+          '309 prompt AI terkurasi dan 68 template hook, headline & mini-script konten siap pakai dalam Bahasa Indonesia & Inggris untuk bisnis UMKM, TikTok, IG, Ads, dan kreator.',
         canonicalPath: '/pustaka-prompt',
         breadcrumbs: [
           { name: 'Beranda', path: '/' },
@@ -821,7 +821,7 @@ export default function App() {
   const searchPlaceholder = isProductsContext
     ? 'Cari produk, tools, eCourse Download...'
     : isPromptsContext
-      ? 'Cari prompt AI, peran, topik...'
+      ? 'Cari prompt AI, hook, topik...'
       : 'Cari kelas...';
 
   function handleSearchChange(value: string) {
