@@ -1,0 +1,602 @@
+[
+  {
+    "id": "career-1",
+    "sourceRow": 9,
+    "titleId": "Riset Keyword Long-Tail",
+    "titleEn": "Long-Tail Keyword Research",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mendapatkan daftar keyword long-tail spesifik untuk topik bisnis Anda guna meningkatkan trafik tertarget.",
+    "promptId": "Bertindaklah sebagai praktisi SEO profesional. Kompilasi daftar 10 keyword long-tail yang relevan dengan {topik_bisnis} untuk target audiens di {kota_target}. Output harus disajikan dalam format tabel yang mencakup kolom: Keyword, Perkiraan Volume Pencarian, Tingkat Kesulitan, dan Niat Pencarian (Search Intent).",
+    "promptEn": "Act as a professional SEO practitioner. Compile a list of 10 long-tail keywords related to {business_topic} targeting audiences in {target_city}. The output must be presented in a table format including columns: Keyword, Estimated Search Volume, Difficulty Level, and Search Intent."
+  },
+  {
+    "id": "career-2",
+    "sourceRow": 11,
+    "titleId": "Kesalahan Umum SEO",
+    "titleEn": "Common SEO Mistakes",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mengetahui 5 kesalahan SEO fatal pada usaha Anda dan cara efektif untuk menghindarinya.",
+    "promptId": "Bertindaklah sebagai spesialis SEO. Buatlah daftar 5 kesalahan SEO paling umum yang sering dilakukan oleh {jenis_usaha} beserta penjelasan mendalam tentang cara menghindari dan memperbaikinya. Output harus berupa daftar poin langkah demi langkah dengan metrik keberhasilan pencegahan.",
+    "promptEn": "Act as an SEO specialist. Make a list of the top 5 most common SEO mistakes made by {business_type} along with detailed explanations on how to avoid and fix them. The output must be a step-by-step bulleted list with prevention success metrics."
+  },
+  {
+    "id": "career-3",
+    "sourceRow": 16,
+    "titleId": "Generator Keyword Terkait",
+    "titleEn": "Related Keyword Generator",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menghasilkan variasi keyword terkait untuk topik bisnis Anda guna memperluas jangkauan konten.",
+    "promptId": "Bertindaklah sebagai pakar optimasi mesin pencari. Hasilkan daftar komprehensif keyword terkait untuk {topik_bisnis} yang dikelompokkan berdasarkan kategori informasi, komersial, dan transaksional untuk {target_audiens}. Sajikan output dalam format daftar poin terstruktur.",
+    "promptEn": "Act as a search engine optimization expert. Generate a comprehensive list of related keywords for {business_topic} grouped by informational, commercial, and transactional categories for {target_audience}. Present the output in a structured bullet-point format."
+  },
+  {
+    "id": "career-4",
+    "sourceRow": 18,
+    "titleId": "Keyword Performa Tinggi",
+    "titleEn": "Top-Performing Keywords",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menemukan keyword dengan performa terbaik untuk mendominasi peringkat pencarian topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai analis strategi SEO. Temukan dan analisis keyword dengan performa tinggi untuk {topik_bisnis} di pasar {kota_target}. Output wajib berupa tabel yang berisi rekomendasi keyword, potensi konversi, dan tingkat prioritas eksekusi.",
+    "promptEn": "Act as an SEO strategy analyst. Find and analyze top-performing keywords for {business_topic} in the {target_city} market. The output must be a table containing keyword recommendations, conversion potential, and execution priority levels."
+  },
+  {
+    "id": "career-5",
+    "sourceRow": 19,
+    "titleId": "Meta Deskripsi dan Title Tag",
+    "titleEn": "Meta Descriptions and Title Tags",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Membuat tag judul dan meta deskripsi yang memikat untuk meningkatkan rasio klik (CTR) topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai copywriter SEO berpengalaman. Buatlah opsi meta deskripsi dan title tag yang dioptimalkan untuk halaman web dengan {topik_bisnis} yang menyasar {target_audiens}. Sediakan template siap pakai dalam format tabel dengan batas karakter yang sesuai standar mesin pencari.",
+    "promptEn": "Act as an experienced SEO copywriter. Create optimized meta descriptions and title tags options for web pages featuring {business_topic} targeting {target_audience}. Provide ready-to-use templates in a table format with character limits complying with search engine standards."
+  },
+  {
+    "id": "career-6",
+    "sourceRow": 20,
+    "titleId": "Peluang Internal Linking",
+    "titleEn": "Internal Linking Opportunities",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mengidentifikasi peluang tautan internal strategis untuk memperkuat struktur website topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai arsitek informasi website. Temukan peluang untuk internal linking yang berkaitan dengan {topik_bisnis} pada struktur situs {jenis_usaha}. Sajikan output berupa daftar poin langkah demi langkah mengenai halaman sumber, halaman tujuan, dan teks jangkar (anchor text) yang disarankan.",
+    "promptEn": "Act as a website information architect. Find opportunities for internal linking related to {business_topic} within the site structure of {business_type}. Present the output as a step-by-step bulleted list regarding source pages, destination pages, and suggested anchor texts."
+  },
+  {
+    "id": "career-7",
+    "sourceRow": 21,
+    "titleId": "Ide Topik Artikel Blog",
+    "titleEn": "Blog Post Topic Ideas",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menghasilkan ide konten artikel blog menarik yang relevan dengan kebutuhan audiens topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai content marketing strategist. Hasilkan ide-ide cemerlang untuk postingan blog dan topik artikel tentang {topik_bisnis} yang dirancang khusus untuk menarik minat {target_audiens} di {kota_target}. Output harus berupa daftar poin yang mencakup judul menarik, ringkasan isi, dan target keyword.",
+    "promptEn": "Act as a content marketing strategist. Generate brilliant ideas for blog posts and article topics on {business_topic} specifically designed to attract the interest of {target_audience} in {target_city}. The output must be a bulleted list including catchy titles, content summaries, and target keywords."
+  },
+  {
+    "id": "career-8",
+    "sourceRow": 22,
+    "titleId": "Riset Istilah Industri",
+    "titleEn": "Industry Terminology Research",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mengumpulkan terminologi khusus industri untuk meningkatkan otoritas konten topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai peneliti konten profesional. Lakukan riset terminologi khusus industri untuk digunakan dalam pembuatan konten {topik_bisnis} agar sesuai dengan standar keahlian {jenis_usaha}. Sajikan output dalam bentuk tabel glosarium beserta definisi dan cara penggunaannya dalam kalimat.",
+    "promptEn": "Act as a professional content researcher. Research industry-specific terminology for use in {business_topic} content to match the expertise standards of {business_type}. Present the output in a glossary table along with definitions and usage examples in sentences."
+  },
+  {
+    "id": "career-9",
+    "sourceRow": 23,
+    "titleId": "Pencarian Website Otoritatif",
+    "titleEn": "Authoritative Website Prospecting",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menemukan daftar situs web otoritatif untuk mendapatkan backlink berkualitas pada konten topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai spesialis link building. Temukan situs web otoritatif di Indonesia untuk mengakuisisi backlink berkualitas tinggi bagi konten {topik_bisnis} dari {jenis_usaha}. Output harus berupa tabel berisi nama situs, perkiraan Domain Authority, dan strategi pendekatan outreach.",
+    "promptEn": "Act as a link building specialist. Find authoritative websites in Indonesia to acquire high-quality backlinks for {business_topic} content from {business_type}. The output must be a table containing site names, estimated Domain Authority, and outreach approach strategies."
+  },
+  {
+    "id": "career-10",
+    "sourceRow": 24,
+    "titleId": "Generator Keyword LSI",
+    "titleEn": "LSI Keyword Generator",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Membuat daftar keyword LSI pendukung konteks mesin pencari untuk topik topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai ahli SEO semantik. Hasilkan daftar komprehensif keyword LSI (Latent Semantic Indexing) untuk {topik_bisnis} guna memperkuat relevansi konten bagi {target_audiens}. Sajikan output dalam format daftar poin terkelompok.",
+    "promptEn": "Act as a semantic SEO expert. Generate a comprehensive list of LSI (Latent Semantic Indexing) keywords for {business_topic} to strengthen content relevance for {target_audience}. Present the output in a grouped bullet-point format."
+  },
+  {
+    "id": "career-11",
+    "sourceRow": 25,
+    "titleId": "Contoh Sitemap XML",
+    "titleEn": "XML Sitemap Example",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Membuat contoh struktur XML sitemap yang tepat untuk optimalisasi teknis situs topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai developer web teknis SEO. Buatlah contoh kode XML sitemap yang terkait dengan {topik_bisnis} untuk struktur website {jenis_usaha}. Output wajib menyertakan potongan kode siap pakai beserta penjelasan tag penting di dalamnya.",
+    "promptEn": "Act as a technical SEO web developer. Create an XML sitemap code example related to {business_topic} for the website structure of {business_type}. The output must include a ready-to-use code snippet along with explanations of essential tags within it."
+  },
+  {
+    "id": "career-12",
+    "sourceRow": 27,
+    "titleId": "Riset Keyword Kompetisi Rendah",
+    "titleEn": "Low Competition Keywords",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mendapatkan peluang keyword pencarian dengan tingkat persaingan rendah untuk topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai analis riset pasar digital. Temukan keyword dengan kompetisi rendah namun memiliki potensi trafik tinggi untuk {topik_bisnis} di wilayah {kota_target}. Output harus disajikan dalam tabel yang memuat keyword, tingkat kesulitan rendah, dan estimasi potensi trafik.",
+    "promptEn": "Act as a digital market research analyst. Find keywords with low competition but high traffic potential for {business_topic} in the {target_city} region. The output must be presented in a table containing the keyword, low difficulty level, and estimated traffic potential."
+  },
+  {
+    "id": "career-13",
+    "sourceRow": 30,
+    "titleId": "Pertanyaan Umum Audiens",
+    "titleEn": "Audience Question Research",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mengumpulkan daftar pertanyaan populer yang sering diajukan audiens tentang topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai spesialis riset audiens. Hasilkan daftar pertanyaan yang sering ditanyakan orang (People Also Ask) tentang {topik_bisnis} oleh {target_audiens}. Sajikan output dalam format daftar poin lengkap dengan rekomendasi jawaban singkat yang ramah fitur snippet Google.",
+    "promptEn": "Act as an audience research specialist. Generate a list of questions people frequently ask about {business_topic} by {target_audience}. Present the output in a bulleted list complete with recommended short answers friendly to Google featured snippets."
+  },
+  {
+    "id": "career-14",
+    "sourceRow": 31,
+    "titleId": "Tag Alt Gambar Optimal",
+    "titleEn": "Optimal Image Alt Tags",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Membuat teks alternatif (alt tag) gambar yang ramah SEO dan aksesibilitas untuk topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai praktisi optimasi SEO on-page. Buatlah daftar alt tags terbaik untuk gambar-gambar yang berkaitan dengan {topik_bisnis} pada situs {jenis_usaha}. Output harus berupa tabel yang memuat deskripsi gambar, usulan alt tag yang dioptimalkan, dan target keyword.",
+    "promptEn": "Act as an on-page SEO optimization practitioner. Create a list of the best alt tags for images related to {business_topic} on the {business_type} website. The output must be a table containing image descriptions, proposed optimized alt tags, and target keywords."
+  },
+  {
+    "id": "career-15",
+    "sourceRow": 34,
+    "titleId": "Strategi External Linking",
+    "titleEn": "External Linking Strategies",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mempelajari strategi tautan keluar terbaik untuk meningkatkan kredibilitas artikel topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai konsultan konten otoritas web. Lakukan riset mengenai strategi external linking terbaik untuk {topik_bisnis} guna meningkatkan kredibilitas situs di mata {target_audiens}. Sajikan output dalam bentuk langkah-langkah implementasi praktis dan panduan pemilihan sumber eksternal terpercaya.",
+    "promptEn": "Act as a web authority content consultant. Research the best external linking strategies for {business_topic} to enhance site credibility in the eyes of {target_audience}. Present the output in practical implementation steps and guidelines for selecting trusted external sources."
+  },
+  {
+    "id": "career-16",
+    "sourceRow": 37,
+    "titleId": "Riset Skema Markup SEO",
+    "titleEn": "SEO Schema Markup Research",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mendapatkan kode skema markup terbaik untuk meningkatkan visibilitas mesin pencari pada topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai praktisi SEO profesional. Lakukan riset dan berikan rekomendasi skema markup JSON-LD terbaik untuk {topik_bisnis}. Output harus berupa contoh kode JSON-LD siap pakai, panduan penerapan langkah demi langkah, serta daftar metrik validasi untuk memastikan data terstruktur terbaca optimal oleh mesin pencari.",
+    "promptEn": "Act as a professional SEO practitioner. Research and provide the best JSON-LD schema markup recommendations for {business_topic}. The output must include a ready-to-use JSON-LD code snippet, step-by-step implementation guide, and validation metrics to ensure structured data is optimally read by search engines."
+  },
+  {
+    "id": "career-17",
+    "sourceRow": 38,
+    "titleId": "Strategi Tag Header Konten",
+    "titleEn": "Content Header Tag Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menyusun struktur tag header H1 hingga H3 yang optimal untuk artikel atau halaman topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai praktisi SEO profesional. Temukan dan rancang hierarki tag header (H1, H2, H3) terbaik untuk konten bertema {topik_bisnis} yang menargetkan {target_audiens}. Output harus berupa daftar poin langkah demi langkah yang menyajikan struktur heading lengkap beserta saran optimasi kata kunci di setiap bagian.",
+    "promptEn": "Act as a professional SEO practitioner. Find and design the best header tag hierarchy (H1, H2, H3) for content about {business_topic} targeting {target_audience}. The output must be a step-by-step bulleted list presenting the complete heading structure along with keyword optimization tips for each section."
+  },
+  {
+    "id": "career-18",
+    "sourceRow": 40,
+    "titleId": "Riset Anchor Text Tepat",
+    "titleEn": "Accurate Anchor Text Research",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menentukan variasi anchor text berkualitas tinggi dan aman untuk strategi backlink topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai praktisi SEO profesional. Lakukan riset dan tentukan jenis anchor text terbaik untuk profil backlink {topik_bisnis}. Output harus berupa tabel komprehensif yang memuat kategori anchor text (exact match, partial match, branded, naked URL), persentase distribusi ideal, dan contoh penggunaannya.",
+    "promptEn": "Act as a professional SEO practitioner. Research and determine the best anchor text types for the backlink profile of {business_topic}. The output must be a comprehensive table containing anchor text categories (exact match, partial match, branded, naked URL), ideal distribution percentages, and usage examples."
+  },
+  {
+    "id": "career-19",
+    "sourceRow": 41,
+    "titleId": "Riset Keyword Kampanye PPC",
+    "titleEn": "PPC Campaign Keyword Research",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mengidentifikasi kata kunci berkonversi tinggi untuk efisiensi biaya iklan kampanye PPC topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai praktisi SEO dan SEM profesional. Temukan kata kunci terbaik untuk kampanye PPC yang mempromosikan {topik_bisnis} di {kota_target}. Output harus berupa tabel yang mencakup kelompok kata kunci, perkiraan niat pencarian (search intent), jenis match type, dan estimasi tingkat persaingan.",
+    "promptEn": "Act as a professional SEO and SEM practitioner. Find the best keywords for PPC campaigns promoting {business_topic} in {target_city}. The output must be a table including keyword clusters, search intent, match types, and estimated competition levels."
+  },
+  {
+    "id": "career-20",
+    "sourceRow": 43,
+    "titleId": "Strategi SEO Lokal Optimal",
+    "titleEn": "Optimal Local SEO Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Meningkatkan visibilitas bisnis lokal di area wilayah target Anda melalui taktik SEO lokal yang teruji.",
+    "promptId": "Bertindaklah sebagai praktisi SEO lokal profesional. Lakukan riset strategi SEO lokal terbaik untuk bisnis {jenis_usaha} di {kota_target}. Output harus berupa daftar poin langkah demi langkah mulai dari optimasi profil bisnis, riset kata kunci lokal, hingga strategi perolehan ulasan pelanggan.",
+    "promptEn": "Act as a professional local SEO practitioner. Research the best local SEO strategies for a {business_type} business in {target_city}. The output must be a step-by-step bulleted list ranging from business profile optimization, local keyword research, to customer review acquisition strategies."
+  },
+  {
+    "id": "career-21",
+    "sourceRow": 50,
+    "titleId": "Optimasi E-Commerce & Keyword",
+    "titleEn": "E-Commerce Optimization & Keywords",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Meningkatkan konversi toko online topik bisnis Anda melalui riset taktik e-commerce dan klaster kata kunci.",
+    "promptId": "Bertindaklah sebagai praktisi SEO e-commerce profesional. Teliti taktik optimasi toko online untuk {topik_bisnis} dan buat klaster kata kunci relevan. Output harus berupa tabel klaster kata kunci terstruktur yang mencakup halaman kategori, halaman produk, serta langkah teknis peningkatan konversi.",
+    "promptEn": "Act as a professional e-commerce SEO practitioner. Research online store optimization tactics for {business_topic} and create relevant keyword clusters. The output must be a structured keyword cluster table covering category pages, product pages, and technical conversion rate improvement steps."
+  },
+  {
+    "id": "career-22",
+    "sourceRow": 57,
+    "titleId": "Optimasi Profil Bisnis Google",
+    "titleEn": "Google Business Profile Optimization",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Memaksimalkan visibilitas lokal bisnis Anda di Google Maps melalui strategi optimasi profil yang efektif.",
+    "promptId": "Bertindaklah sebagai praktisi SEO lokal profesional. Riset taktik terbaik untuk optimasi profil bisnis Google pada {jenis_usaha} di {kota_target}. Output harus berupa daftar poin langkah demi langkah mengenai pemilihan kategori utama, pengisian deskripsi kaya kata kunci, dan jadwal unggah postingan.",
+    "promptEn": "Act as a professional local SEO practitioner. Research the best tactics for Google Business Profile optimization for a {business_type} in {target_city}. The output must be a step-by-step bulleted list regarding primary category selection, keyword-rich description writing, and posting schedules."
+  },
+  {
+    "id": "career-23",
+    "sourceRow": 62,
+    "titleId": "Analisis Strategi Pesaing SEO",
+    "titleEn": "Competitor SEO Strategy Analysis",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mengupas tuntas strategi kompetitor terkait topik bisnis Anda untuk menemukan celah peluang peringkat.",
+    "promptId": "Bertindaklah sebagai praktisi SEO profesional. Analisis dan teliti strategi kompetitor utama yang berkaitan dengan {topik_bisnis}. Output harus berupa tabel perbandingan strategi konten, profil backlink, dan celah kata kunci yang dapat dimanfaatkan untuk mengungguli pesaing di {kota_target}.",
+    "promptEn": "Act as a professional SEO practitioner. Analyze and research major competitor strategies related to {business_topic}. The output must be a comparison table of content strategies, backlink profiles, and keyword gaps that can be leveraged to outperform competitors in {target_city}."
+  },
+  {
+    "id": "career-24",
+    "sourceRow": 65,
+    "titleId": "Riset Keyword Corong Penjualan",
+    "titleEn": "Sales Funnel Keyword Research",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menghasilkan ide kata kunci terarah di setiap tahapan corong pembelian untuk topik bisnis Anda.",
+    "promptId": "Bertindaklah sebagai praktisi SEO dan pemasar digital profesional. Hasilkan ide kata kunci yang menargetkan berbagai tahapan corong pembelian (awareness, consideration, decision) untuk {topik_bisnis}. Output harus berupa tabel terstruktur yang membagi kata kunci berdasarkan tahapan funnel beserta rekomendasi format kontennya.",
+    "promptEn": "Act as a professional SEO and digital marketer. Generate keyword ideas targeting different stages of the customer purchase funnel (awareness, consideration, decision) for {business_topic}. The output must be a structured table dividing keywords by funnel stages along with recommended content formats."
+  },
+  {
+    "id": "career-25",
+    "sourceRow": 164,
+    "titleId": "Akuntansi Keuangan vs Manajerial",
+    "titleEn": "Financial vs Managerial Accounting",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Memahami perbedaan mendasar antara akuntansi keuangan dan manajerial dalam konteks operasional UMKM.",
+    "promptId": "Bertindaklah sebagai akuntan profesional dan konsultan keuangan UMKM di Indonesia. Jelaskan perbedaan antara akuntansi keuangan dan akuntansi manajerial. Output harus berupa tabel komparasi yang memuat aspek tujuan pelaporan, standar acuan (seperti SAK EMKM), pengguna laporan, dan frekuensi penyusunan untuk {jenis_usaha}.",
+    "promptEn": "Act as a professional accountant and SME financial consultant in Indonesia. Explain the difference between financial accounting and managerial accounting. The output must be a comparison table covering reporting objectives, reference standards (such as SAK EMKM), report users, and preparation frequency for a {business_type}."
+  },
+  {
+    "id": "career-26",
+    "sourceRow": 166,
+    "titleId": "Siklus Akuntansi UMKM",
+    "titleEn": "SME Accounting Cycle",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Panduan lengkap tahapan siklus akuntansi dari pencatatan transaksi hingga penutupan pembukuan usaha.",
+    "promptId": "Bertindaklah sebagai akuntan profesional berpengalaman. Jelaskan cara kerja siklus akuntansi untuk {jenis_usaha}, mulai dari pencatatan transaksi ke dalam jurnal hingga penutupan pembukuan pada {periode_laporan}. Output harus berupa daftar poin langkah demi langkah yang merinci setiap tahapan siklus secara praktis.",
+    "promptEn": "Act as an experienced professional accountant. Explain how the accounting cycle works for a {business_type}, starting from recording transactions in journals to closing the books for {reporting_period}. The output must be a step-by-step bulleted list detailing each stage of the cycle practically."
+  },
+  {
+    "id": "career-27",
+    "sourceRow": 167,
+    "titleId": "Jenis Laporan Keuangan Usaha",
+    "titleEn": "Business Financial Statement Types",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mengenal berbagai jenis laporan keuangan utama beserta tujuan pembuatannya bagi pengusaha.",
+    "promptId": "Bertindaklah sebagai akuntan profesional dan konsultan keuangan. Uraikan jenis-jenis laporan keuangan utama (Laporan Posisi Keuangan/Neraca, Laporan Laba Rugi, Laporan Arus Kas) beserta tujuan pembuatannya untuk {jenis_usaha}. Output harus berupa tabel penjelasan yang merinci fungsi, komponen utama, dan manfaat bagi {target_audiens}.",
+    "promptEn": "Act as a professional accountant and financial consultant. Describe the different types of main financial statements (Balance Sheet, Income Statement, Cash Flow Statement) and their purpose for a {business_type}. The output must be an explanatory table detailing functions, main components, and benefits for {target_audience}."
+  },
+  {
+    "id": "career-28",
+    "sourceRow": 168,
+    "titleId": "Audit, Review & Kompilasi Laporan",
+    "titleEn": "Audit, Review & Compilation",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Memahami tujuan audit laporan keuangan serta perbedaannya dengan jasa review dan kompilasi.",
+    "promptId": "Bertindaklah sebagai auditor dan akuntan publik profesional. Jelaskan tujuan dari audit laporan keuangan serta perbedaannya dengan layanan review dan kompilasi untuk {jenis_usaha}. Output harus berupa tabel perbandingan yang mencakup tingkat keyakinan (level of assurance), prosedur pengujian, dan keluaran laporan.",
+    "promptEn": "Act as a professional auditor and public accountant. Explain the purpose of a financial statement audit and how it differs from review and compilation services for a {business_type}. The output must be a comparison table covering the level of assurance, testing procedures, and report deliverables."
+  },
+  {
+    "id": "career-29",
+    "sourceRow": 169,
+    "titleId": "Akuntansi Akrual vs Kas",
+    "titleEn": "Accrual vs Cash Accounting",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Mengetahui perbandingan metode akuntansi akrual dan kas untuk menentukan pilihan terbaik bagi UMKM.",
+    "promptId": "Bertindaklah sebagai akuntan profesional dan konsultan keuangan. Jelaskan perbedaan antara metode akuntansi akrual (accrual basis) dan akuntansi kas (cash basis) yang relevan untuk {jenis_usaha}. Output harus berupa tabel komparasi yang membandingkan kelebihan, kekurangan, dan kesesuaian penerapannya selama {periode_laporan}.",
+    "promptEn": "Act as a professional accountant and financial consultant. Explain the difference between accrual accounting and cash accounting relevant to a {business_type}. The output must be a comparison table comparing pros, cons, and suitability of application during {reporting_period}."
+  },
+  {
+    "id": "career-30",
+    "sourceRow": 171,
+    "titleId": "Akuntansi Biaya vs Keuangan",
+    "titleEn": "Cost vs Financial Accounting",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Memahami fungsi akuntansi biaya dalam perhitungan HPP dan perbedaannya dengan akuntansi keuangan.",
+    "promptId": "Bertindaklah sebagai akuntan biaya profesional. Jelaskan tujuan dari akuntansi biaya dalam menghitung Harga Pokok Penjualan (HPP) dan bagaimana perbedaannya dengan akuntansi keuangan untuk {jenis_usaha}. Output harus berupa daftar poin langkah demi langkah yang menyoroti fokus pengendalian biaya dan analisis profitabilitas produk.",
+    "promptEn": "Act as a professional cost accountant. Explain the purpose of cost accounting in calculating Cost of Goods Sold (COGS) and how it differs from financial accounting for a {business_type}. The output must be a step-by-step bulleted list highlighting cost control focus and product profitability analysis."
+  },
+  {
+    "id": "career-31",
+    "sourceRow": 172,
+    "titleId": "Jenis dan Fungsi Anggaran Usaha",
+    "titleEn": "Types and Purpose of Budgets",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Panduan memahami berbagai jenis anggaran keuangan untuk perencanaan bisnis Anda.",
+    "promptId": "Bertindaklah sebagai akuntan profesional. Jelaskan berbagai jenis anggaran yang digunakan dalam pembukuan {jenis_usaha} beserta tujuannya masing-masing. Berikan output dalam bentuk tabel perbandingan yang mencakup nama anggaran, fungsi utama, dan contoh aplikasinya untuk periode {periode_laporan}.",
+    "promptEn": "Act as a professional accountant. Explain the different types of budgets used in accounting for {business_type} and their respective purposes. Provide the output in a comparison table including budget name, main function, and practical application examples for {reporting_period}."
+  },
+  {
+    "id": "career-32",
+    "sourceRow": 173,
+    "titleId": "Neraca vs Laporan Laba Rugi",
+    "titleEn": "Balance Sheet vs Income Statement",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menjelaskan perbedaan mendasar antara neraca dan laporan laba rugi untuk analisis keuangan UMKM.",
+    "promptId": "Bertindaklah sebagai konsultan keuangan. Jelaskan tujuan pembuatan neraca (balance sheet) dan perbandingannya dengan laporan laba rugi (income statement) untuk bisnis {jenis_usaha}. Sertakan daftar poin langkah demi langkah mengenai komponen utama dan fungsi masing-masing laporan untuk {periode_laporan}.",
+    "promptEn": "Act as a financial consultant. Explain the purpose of a balance sheet and how it differs from an income statement for a {business_type} business. Include a step-by-step bulleted list detailing the core components and functions of each report for {reporting_period}."
+  },
+  {
+    "id": "career-33",
+    "sourceRow": 174,
+    "titleId": "Memahami Debit dan Kredit",
+    "titleEn": "Understanding Debit and Credit",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Panduan praktis membedakan debit dan kredit dalam penjurnalan transaksi usaha.",
+    "promptId": "Bertindaklah sebagai praktisi akuntansi. Jelaskan perbedaan antara debit dan kredit dalam pembukuan {jenis_usaha}. Berikan contoh nyata transaksi kas dan piutang dalam bentuk tabel dan aturan saldo normal untuk setiap akun.",
+    "promptEn": "Act as an accounting practitioner. Explain the difference between a debit and a credit in accounting for {business_type}. Provide real-world examples of cash and receivable transactions in a table format alongside normal balance rules for each account."
+  },
+  {
+    "id": "career-34",
+    "sourceRow": 175,
+    "titleId": "Sistem Pembukuan Berpasangan",
+    "titleEn": "Double-Entry Accounting System",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menjelaskan cara kerja sistem pencatatan ganda untuk memastikan keakuratan data keuangan.",
+    "promptId": "Bertindaklah sebagai auditor keuangan. Jelaskan bagaimana sistem akuntansi berpasangan (double-entry accounting) menjamin keakuratan catatan keuangan {jenis_usaha}. Sajikan penjelasan dalam bentuk daftar poin langkah demi langkah mengenai mekanisme keseimbangan persamaan akuntansi.",
+    "promptEn": "Act as a financial auditor. Explain how double-entry accounting ensures the accuracy of financial records for {business_type}. Present the explanation as a step-by-step bulleted list detailing the balancing mechanism of the accounting equation."
+  },
+  {
+    "id": "career-35",
+    "sourceRow": 176,
+    "titleId": "Fungsi Neraca Saldo UMKM",
+    "titleEn": "Purpose of Trial Balance",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Panduan menyusun dan memahami fungsi neraca saldo dalam siklus akuntansi usaha.",
+    "promptId": "Bertindaklah sebagai akuntan publik. Jelaskan tujuan pembuatan neraca saldo (trial balance) dan bagaimana laporan ini mendukung keakuratan laporan keuangan {jenis_usaha}. Berikan contoh format template siap pakai untuk periode {periode_laporan}.",
+    "promptEn": "Act as a public accountant. Explain the purpose of a trial balance and how it supports the accuracy of financial statements for {business_type}. Provide a ready-to-use template format example for {reporting_period}."
+  },
+  {
+    "id": "career-36",
+    "sourceRow": 177,
+    "titleId": "Metode Penyusutan Aset Tetap",
+    "titleEn": "Depreciation Methods Impact",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Analisis dampak berbagai metode penyusutan aset terhadap laporan keuangan perusahaan.",
+    "promptId": "Bertindaklah sebagai ahli keuangan perusahaan. Jelaskan berbagai metode penyusutan aset tetap (seperti garis lurus dan saldo menurun) serta dampaknya terhadap laporan keuangan {jenis_usaha}. Sajikan dalam bentuk tabel perbandingan perhitungan untuk aset senilai {topik_bisnis}.",
+    "promptEn": "Act as a corporate finance expert. Describe the different methods of depreciation and their impact on the financial statements of {business_type}. Present this in a calculation comparison table for an asset related to {business_topic}."
+  },
+  {
+    "id": "career-37",
+    "sourceRow": 178,
+    "titleId": "Peran Laporan Arus Kas",
+    "titleEn": "Role of Cash Flow Statement",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menjelaskan fungsi laporan arus kas serta korelasinya dengan neraca dan laba rugi.",
+    "promptId": "Bertindaklah sebagai konsultan keuangan UMKM. Jelaskan tujuan laporan arus kas serta bagaimana laporan ini melengkapi neraca dan laporan laba rugi pada {jenis_usaha}. Berikan daftar poin mengenai tiga aktivitas utama arus kas (operasi, investasi, pendanaan) untuk {periode_laporan}.",
+    "promptEn": "Act as an SME financial consultant. Explain the purpose of a cash flow statement and how it complements the balance sheet and income statement for {business_type}. Provide a bulleted list covering the three main cash flow activities (operating, investing, financing) for {reporting_period}."
+  },
+  {
+    "id": "career-38",
+    "sourceRow": 179,
+    "titleId": "Analisis Rasio Keuangan Usaha",
+    "titleEn": "Financial Ratios Analysis",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Panduan membaca rasio keuangan untuk mengukur kesehatan dan kinerja bisnis.",
+    "promptId": "Bertindaklah sebagai analis keuangan. Jelaskan berbagai jenis rasio keuangan (likuiditas, solvabilitas, profitabilitas) yang digunakan dalam analisis {jenis_usaha} beserta tujuannya. Berikan rumus perhitungan dan metrik target ideal dalam bentuk tabel.",
+    "promptEn": "Act as a financial analyst. Explain the different types of financial ratios used in accounting and their purpose for {business_type}. Provide calculation formulas and ideal target metrics in a table format."
+  },
+  {
+    "id": "career-39",
+    "sourceRow": 181,
+    "titleId": "SPT Pajak vs Laporan Internal",
+    "titleEn": "Tax Return vs Internal Reports",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Perbedaan esensial antara pelaporan pajak fiskal dan laporan keuangan manajerial.",
+    "promptId": "Bertindaklah sebagai konsultan pajak dan akuntansi. Jelaskan tujuan pelaporan pajak (SPT) usaha dan perbedaannya dengan laporan keuangan komersial untuk internal {jenis_usaha}. Buat perbandingannya dalam daftar poin terstruktur sesuai regulasi di {kota_target}.",
+    "promptEn": "Act as a tax and accounting consultant. Explain the purpose of a tax return and how it differs from financial statements prepared for internal use in {business_type}. Structure the comparison in a bulleted list aligned with regulations in {target_city}."
+  },
+  {
+    "id": "career-40",
+    "sourceRow": 182,
+    "titleId": "Dampak Inflasi pada Keuangan",
+    "titleEn": "Inflation Impact on Financials",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Cara mengidentifikasi dan mencatat dampak inflasi pada laporan keuangan bisnis.",
+    "promptId": "Bertindaklah sebagai ekonom dan akuntan senior. Jelaskan dampak inflasi terhadap laporan keuangan {jenis_usaha} dan bagaimana penyesuaian akuntansinya dilakukan. Berikan langkah-langkah mitigasi dalam format poin praktis untuk periode {periode_laporan}.",
+    "promptEn": "Act as an economist and senior accountant. Describe the impact of inflation on financial statements for {business_type} and how it is accounted for. Provide mitigation steps in a practical bulleted format for {reporting_period}."
+  },
+  {
+    "id": "career-41",
+    "sourceRow": 326,
+    "titleId": "Arsitektur dan Kode Website JS",
+    "titleEn": "Website Architecture and JS Code",
+    "category": "Coding & Data",
+    "summaryId": "Membuat rancangan arsitektur dan potongan kode awal menggunakan JavaScript untuk website.",
+    "promptId": "Bertindaklah sebagai web developer profesional. Buat rancangan arsitektur dan potongan kode awal menggunakan {bahasa_atau_framework} untuk website {topik_bisnis}. Berikan contoh struktur direktori dan kode fungsional dasar.",
+    "promptEn": "Act as a professional web developer. Develop an architecture and initial code snippet using {tech_stack} for a {business_topic} website. Provide a directory structure example and basic functional code."
+  },
+  {
+    "id": "career-42",
+    "sourceRow": 327,
+    "titleId": "Debugging dan Perbaikan Kode",
+    "titleEn": "Code Debugging and Error Fixing",
+    "category": "Coding & Data",
+    "summaryId": "Menganalisis kesalahan sintaks atau logika pada potongan kode pemrograman yang diberikan.",
+    "promptId": "Bertindaklah sebagai senior web developer. Analisis kesalahan, temukan bug, dan berikan solusi perbaikan untuk potongan kode {bahasa_atau_framework} berikut: {potongan_kode}. Berikan output berupa penjelasan masalah dan kode yang sudah diperbaiki.",
+    "promptEn": "Act as a senior web developer. Analyze, debug, and provide fixes for the following {tech_stack} code snippet: {code_snippet}. Output the explanation of the issue and the corrected code."
+  },
+  {
+    "id": "career-43",
+    "sourceRow": 328,
+    "titleId": "Membuat Sticky Header CSS JS",
+    "titleEn": "Implement Sticky Header CSS JS",
+    "category": "Coding & Data",
+    "summaryId": "Panduan praktis membuat navigasi header lengket menggunakan CSS dan JavaScript.",
+    "promptId": "Bertindaklah sebagai front-end developer. Berikan contoh cara mengimplementasikan sticky header pada website {topik_bisnis} menggunakan HTML, CSS, dan JavaScript. Sertakan contoh kode lengkap dan langkah-langkah penerapannya.",
+    "promptEn": "Act as a front-end developer. Provide an example of how to implement a sticky header on a {business_topic} website using HTML, CSS, and JavaScript. Include complete code examples and implementation steps."
+  },
+  {
+    "id": "career-44",
+    "sourceRow": 334,
+    "titleId": "Desain Responsif vs Adaptif",
+    "titleEn": "Responsive vs Adaptive Design",
+    "category": "Coding & Data",
+    "summaryId": "Perbedaan teknis antara desain web responsif dan adaptif untuk pengembangan frontend.",
+    "promptId": "Bertindaklah sebagai UI/UX web developer. Jelaskan perbedaan antara responsive design dan adaptive design dalam pembuatan website {topik_bisnis}. Sajikan penjelasan dalam bentuk tabel perbandingan kelebihan, kekurangan, dan implementasi teknisnya.",
+    "promptEn": "Act as a UI/UX web developer. Explain the difference between responsive and adaptive design for a {business_topic} website. Present the explanation in a comparison table highlighting pros, cons, and technical implementation."
+  },
+  {
+    "id": "career-45",
+    "sourceRow": 335,
+    "titleId": "Perbedaan GET dan POST HTTP",
+    "titleEn": "HTTP GET vs POST Requests",
+    "category": "Coding & Data",
+    "summaryId": "Memahami fungsi dan perbedaan metode permintaan HTTP GET serta POST dalam web development.",
+    "promptId": "Bertindaklah sebagai backend web developer. Jelaskan perbedaan antara request GET dan POST dalam protokol HTTP pada pengembangan aplikasi {bahasa_atau_framework}. Berikan contoh penggunaan, batasan keamanan, dan studi kasus dalam bentuk daftar poin.",
+    "promptEn": "Act as a backend web developer. Explain the difference between a GET and POST request in HTTP for {tech_stack} applications. Provide use cases, security limitations, and practical scenarios in a bulleted list."
+  },
+  {
+    "id": "career-46",
+    "sourceRow": 336,
+    "titleId": "Optimasi Gambar Web",
+    "titleEn": "Web Image Optimization",
+    "category": "Coding & Data",
+    "summaryId": "Panduan lengkap mengoptimalkan ukuran gambar untuk meningkatkan kecepatan muat situs web menggunakan bahasa_atau_framework.",
+    "promptId": "Bertindaklah sebagai Senior Web Developer. Jelaskan dan berikan contoh langkah demi langkah cara mengoptimalkan gambar untuk meningkatkan performa web menggunakan {bahasa_atau_framework}. Output harus berupa daftar poin implementasi teknis dan perbandingan metrik ukuran file sebelum dan sesudah optimasi.",
+    "promptEn": "Act as a Senior Web Developer. Explain and provide a step-by-step example on how to optimize images for web performance using {tech_stack}. The output must be a bulleted list of technical implementation steps and a metric comparison table of file sizes before and after optimization."
+  },
+  {
+    "id": "career-47",
+    "sourceRow": 337,
+    "titleId": "Analisis Framework Web",
+    "titleEn": "Web Frameworks Analysis",
+    "category": "Coding & Data",
+    "summaryId": "Penjelasan mendalam mengenai fungsi dan perbandingan framework web populer untuk proyek digital Anda.",
+    "promptId": "Bertindaklah sebagai Frontend Architect. Jelaskan tujuan dan perbedaan utama dari framework web seperti React, Angular, dan Vue.js untuk pengembangan {bahasa_atau_framework}. Berikan output dalam bentuk tabel komparasi yang mencakup kurva belajar, performa, dan kasus penggunaan terbaik.",
+    "promptEn": "Act as a Frontend Architect. Explain the purpose and key differences of web development frameworks like React, Angular, and Vue.js for building {tech_stack} applications. Provide the output in a comparison table covering learning curve, performance, and best use cases."
+  },
+  {
+    "id": "career-48",
+    "sourceRow": 338,
+    "titleId": "Pencegahan Serangan XSS",
+    "titleEn": "Preventing XSS Attacks",
+    "category": "Coding & Data",
+    "summaryId": "Strategi keamanan siber untuk mendeteksi dan mencegah kerentanan Cross-Site Scripting pada aplikasi web.",
+    "promptId": "Bertindaklah sebagai Cybersecurity Specialist. Jelaskan cara kerja Cross-Site Scripting (XSS) pada aplikasi {bahasa_atau_framework} dan berikan langkah-langkah pencegahannya secara teknis. Output harus berupa daftar langkah mitigasi keamanan dan potongan kode contoh penangkalan XSS.",
+    "promptEn": "Act as a Cybersecurity Specialist. Explain how cross-site scripting (XSS) works in {tech_stack} applications and how to prevent it. The output must include a numbered list of security mitigation steps and a code snippet demonstrating XSS prevention."
+  },
+  {
+    "id": "career-49",
+    "sourceRow": 339,
+    "titleId": "Situs Statis vs Dinamis",
+    "titleEn": "Static vs Dynamic Sites",
+    "category": "Coding & Data",
+    "summaryId": "Perbandingan mendalam antara website statis dan dinamis untuk pemilihan arsitektur proyek.",
+    "promptId": "Bertindaklah sebagai Web Consultant. Jelaskan perbedaan mendasar antara situs web statis dan dinamis, kelebihan serta kekurangannya untuk proyek {topik_bisnis}. Sajikan output dalam format tabel perbandingan dan rekomendasi pemilihan berdasarkan skala bisnis.",
+    "promptEn": "Act as a Web Consultant. Explain the fundamental differences between a static and dynamic website, including pros and cons for a {business_topic} project. Present the output in a comparison table and provide a selection recommendation based on business scale."
+  },
+  {
+    "id": "career-50",
+    "sourceRow": 342,
+    "titleId": "Cookies vs Local Storage",
+    "titleEn": "Cookies vs Local Storage",
+    "category": "Coding & Data",
+    "summaryId": "Panduan memilih penyimpanan sisi klien yang tepat antara cookies dan local storage.",
+    "promptId": "Bertindaklah sebagai Fullstack Developer. Jelaskan perbedaan teknis antara cookies dan local storage dalam pengembangan web menggunakan {bahasa_atau_framework}. Berikan output berupa tabel perbandingan kapasitas, masa kedaluwarsa, keamanan, dan contoh kasus penggunaan yang tepat.",
+    "promptEn": "Act as a Fullstack Developer. Explain the technical differences between cookies and local storage in web development using {tech_stack}. Provide the output as a comparison table covering capacity, expiration, security, and a list of ideal use cases."
+  },
+  {
+    "id": "career-51",
+    "sourceRow": 343,
+    "titleId": "Implementasi Request AJAX",
+    "titleEn": "AJAX Request Implementation",
+    "category": "Coding & Data",
+    "summaryId": "Cara membuat dan memahami fungsi AJAX request untuk komunikasi data asinkron pada web.",
+    "promptId": "Bertindaklah sebagai JavaScript Expert. Jelaskan cara membuat AJAX request dan tujuannya dalam pengembangan web modern menggunakan {bahasa_atau_framework}. Output harus berupa contoh kode implementasi fungsi asinkron dan penjelasan alur kerjanya dalam bentuk daftar poin langkah demi langkah.",
+    "promptEn": "Act as a JavaScript Expert. Explain how to make an AJAX request and its purpose in web development using {tech_stack}. The output must include an implementation code example and a step-by-step breakdown of the asynchronous execution flow."
+  },
+  {
+    "id": "career-52",
+    "sourceRow": 344,
+    "titleId": "Konsep Progressive Web Apps",
+    "titleEn": "Progressive Web Apps Concept",
+    "category": "Coding & Data",
+    "summaryId": "Memahami arsitektur PWA untuk menghadirkan pengalaman aplikasi native di dalam browser.",
+    "promptId": "Bertindaklah sebagai PWA Specialist. Jelaskan konsep Progressive Web Apps (PWAs) dan manfaat utamanya untuk bisnis {topik_bisnis}. Output harus berupa daftar poin fitur inti PWA seperti service worker dan web manifest beserta contoh implementasi dasarnya.",
+    "promptEn": "Act as a PWA Specialist. Explain the concept of Progressive Web Apps (PWAs) and their key benefits for a {business_topic} venture. The output must include a bulleted list of core PWA features like service workers and web manifests along with basic implementation examples."
+  },
+  {
+    "id": "career-53",
+    "sourceRow": 345,
+    "titleId": "Keamanan Protokol HTTPS",
+    "titleEn": "HTTPS Protocol Security",
+    "category": "Coding & Data",
+    "summaryId": "Penjelasan teknis mengenai fungsi HTTPS dan mekanisme enkripsi data di web.",
+    "promptId": "Bertindaklah sebagai Network Security Engineer. Jelaskan tujuan HTTPS dan cara kerjanya dalam mengamankan komunikasi data untuk situs {topik_bisnis}. Output harus berupa alur proses handshake SSL/TLS secara berurutan dan daftar metrik verifikasi keamanan.",
+    "promptEn": "Act as a Network Security Engineer. Explain the purpose of HTTPS and how it works to secure data communication for a {business_topic} site. The output must include a sequential list of the SSL/TLS handshake process and a checklist of security verification metrics."
+  },
+  {
+    "id": "career-54",
+    "sourceRow": 346,
+    "titleId": "Arsitektur Single Page App",
+    "titleEn": "Single Page Application Architecture",
+    "category": "Coding & Data",
+    "summaryId": "Memahami kelebihan dan arsitektur Single Page Application (SPA) untuk aplikasi web modern.",
+    "promptId": "Bertindaklah sebagai Frontend Engineer. Jelaskan konsep Single Page Application (SPA) dan bagaimana teknologi ini memengaruhi performa situs {topik_bisnis}. Output harus mencakup kelebihan, kekurangan, serta tabel perbandingan arsitektur SPA dengan Multi-Page Application (MPA).",
+    "promptEn": "Act as a Frontend Engineer. Explain the concept of the Single Page Application (SPA) and how this architecture impacts the performance of a {business_topic} site. The output must include pros, cons, and a comparison table between SPA and Multi-Page Application (MPA)."
+  },
+  {
+    "id": "career-55",
+    "sourceRow": 348,
+    "titleId": "Optimasi Kecepatan Muat Web",
+    "titleEn": "Website Load Speed Optimization",
+    "category": "Coding & Data",
+    "summaryId": "Praktik terbaik untuk meningkatkan kecepatan muat halaman web demi pengalaman pengguna yang optimal.",
+    "promptId": "Bertindaklah sebagai Web Performance Optimizer. Sebutkan dan jelaskan praktik terbaik untuk mengoptimalkan kecepatan muat website {topik_bisnis}. Output harus berupa daftar tindakan prioritas tinggi, metrik Core Web Vitals yang harus dicapai, dan alat ukur performa yang direkomendasikan.",
+    "promptEn": "Act as a Web Performance Optimizer. Provide best practices for optimizing website load speed for a {business_topic} site. The output must be a prioritized action list, targeted Core Web Vitals metrics, and a list of recommended performance testing tools."
+  },
+  {
+    "id": "career-56",
+    "sourceRow": 350,
+    "titleId": "Membuat REST API Endpoint",
+    "titleEn": "Creating REST API Endpoints",
+    "category": "Coding & Data",
+    "summaryId": "Panduan praktis membuat endpoint REST API menggunakan Node.js dan Express untuk aplikasi web.",
+    "promptId": "Bertindaklah sebagai Backend Developer. Buatlah contoh kode lengkap untuk membuat REST API endpoint menggunakan Node.js dan Express untuk pengelolaan data {topik_bisnis}. Output harus berupa potongan kode siap pakai, penjelasan setiap rute (route), dan contoh format respons JSON.",
+    "promptEn": "Act as a Backend Developer. Provide a complete code example of how to create a REST API endpoint for managing {business_topic} data using Node.js and Express. The output must include a production-ready code snippet, route explanations, and example JSON response formats."
+  },
+  {
+    "id": "career-57",
+    "sourceRow": 352,
+    "titleId": "Server-Side Rendering Next.js",
+    "titleEn": "Next.js Server-Side Rendering",
+    "category": "Coding & Data",
+    "summaryId": "Implementasi Server-Side Rendering (SSR) pada aplikasi React menggunakan framework Next.js.",
+    "promptId": "Bertindaklah sebagai React Developer. Jelaskan dan berikan contoh cara mengimplementasikan Server-Side Rendering (SSR) untuk aplikasi React menggunakan Next.js pada proyek {topik_bisnis}. Output harus berupa potongan kode komponen halaman, konfigurasi data fetching, dan penjelasan keunggulannya untuk SEO.",
+    "promptEn": "Act as a React Developer. Provide an example of how to implement server-side rendering for a React application using Next.js for a {business_topic} project. The output must include page component code snippets, data fetching configuration, and an explanation of its SEO benefits."
+  },
+  {
+    "id": "career-58",
+    "sourceRow": 355,
+    "titleId": "Analisis Pola Regular Expression",
+    "titleEn": "Regex Pattern Analysis",
+    "category": "Coding & Data",
+    "summaryId": "Penjelasan terperinci mengenai fungsi dan cara kerja pola Regular Expression tertentu.",
+    "promptId": "Bertindaklah sebagai Senior Programmer. Analisis dan jelaskan secara rinci apa yang dilakukan oleh regular expression berikut: {potongan_kode}. Output harus berupa rincian bagian pola regex, contoh string yang cocok (match), dan contoh string yang gagal (non-match) dalam format daftar poin.",
+    "promptEn": "Act as a Senior Programmer. Analyze and explain in detail what this regex does: {code_snippet}. The output must be a bulleted list breaking down each part of the regex pattern, along with matching string examples and non-matching string examples."
+  },
+  {
+    "id": "career-59",
+    "sourceRow": 356,
+    "titleId": "Pembuatan Docstring Fungsi",
+    "titleEn": "Function Docstring Generation",
+    "category": "Coding & Data",
+    "summaryId": "Membuat dokumentasi fungsi kode yang rapi dan profesional sesuai standar industri.",
+    "promptId": "Bertindaklah sebagai Software Documentation Expert. Buatlah docstring yang komprehensif dan profesional untuk fungsi {bahasa_atau_framework} berikut: {potongan_kode}. Output harus menyertakan deskripsi fungsi, parameter masukan, tipe data keluaran, serta contoh penggunaan.",
+    "promptEn": "Act as a Software Documentation Expert. Write a comprehensive and professional docstring for the following {tech_stack} function: {code_snippet}. The output must include the function description, input parameters, return data types, and an usage example."
+  },
+  {
+    "id": "career-60",
+    "sourceRow": 357,
+    "titleId": "Struktur Website WordPress UMKM",
+    "titleEn": "WordPress SME Website Structure",
+    "category": "Coding & Data",
+    "summaryId": "Ide dan rancangan struktur website WordPress yang ideal untuk bisnis kecil Anda.",
+    "promptId": "Bertindaklah sebagai WordPress Developer. Berikan ide dan rekomendasi struktur website menggunakan WordPress untuk {jenis_usaha} di {kota_target} dengan deskripsi bisnis: {topik_bisnis}. Output harus berupa daftar halaman utama situs web, rekomendasi plugin esensial, dan panduan tata letak navigasi.",
+    "promptEn": "Act as a WordPress Developer. Provide ideas and recommendations on how to structure a website using WordPress for a {business_type} in {target_city} based on this description: {business_topic}. The output must include a list of essential website pages, recommended plugins, and a navigation layout guide."
+  }
+]

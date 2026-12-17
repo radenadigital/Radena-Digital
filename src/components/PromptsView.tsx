@@ -2,6 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowDown,
   Check,
+  ChevronLeft,
+  ChevronRight,
   Copy,
   Download,
   Heart,
@@ -25,15 +27,29 @@ export interface CuratedPromptItem {
 
 const CURATED_PROMPTS = rawPrompts as CuratedPromptItem[];
 const PROMPT_FAVS_KEY = 'rb_prompt_favorites';
+const PAGE_SIZE = 24;
 
 const PROMPT_CATEGORIES = [
   'Semua',
   'Bisnis & Pemasaran',
+  'Penjualan & High-Ticket',
   'Konten & Kreatif',
+  'Karier & Produktivitas',
   'Coding & Data',
   'Edukasi & Riset',
-  'Karier & Produktivitas',
 ] as const;
+
+function getPageNumbers(current: number, total: number): Array<number | 'ellipsis'> {
+  if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+  const pages: Array<number | 'ellipsis'> = [1];
+  const start = Math.max(2, current - 1);
+  const end = Math.min(total - 1, current + 1);
+  if (start > 2) pages.push('ellipsis');
+  for (let i = start; i <= end; i++) pages.push(i);
+  if (end < total - 1) pages.push('ellipsis');
+  pages.push(total);
+  return pages;
+}
 
 interface PromptsViewProps {
   query: string;
@@ -77,6 +93,7 @@ export function PromptsView({
     loadPromptFavorites()
   );
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [page, setPage] = useState(1);
   const [activePrompt, setActivePrompt] = useState<CuratedPromptItem | null>(null);
   const [modalLang, setModalLang] = useState<'id' | 'en'>('id');
   const [placeholderValues, setPlaceholderValues] = useState<Record<string, string>>({});
@@ -84,6 +101,10 @@ export function PromptsView({
   const [modalCopied, setModalCopied] = useState(false);
 
   const listRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    setPage(1);
+  }, [selectedCategory, query, favoritesOnly]);
 
   useEffect(() => {
     if (!activePrompt) return;
@@ -136,6 +157,13 @@ export function PromptsView({
         .includes(normalizedQuery);
     });
   }, [favoritesOnly, favoriteIds, selectedCategory, normalizedQuery]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredPrompts.length / PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const paginatedPrompts = filteredPrompts.slice(
+    (safePage - 1) * PAGE_SIZE,
+    safePage * PAGE_SIZE
+  );
 
   async function handleCopyText(id: string, text: string) {
     try {
@@ -260,8 +288,8 @@ export function PromptsView({
                 <ArrowDown className="h-3.5 w-3.5" />
               </button>
               <a
-                href="/assets/aistudio/Act_As_Prompts_UMKM_id.csv"
-                download="Act_As_Prompts_UMKM_id.csv"
+                href="/assets/aistudio/Pustaka_Prompt_UMKM_Lengkap_id.csv"
+                download="Pustaka_Prompt_UMKM_Lengkap_id.csv"
                 className="inline-flex h-10 items-center gap-1.5 rounded-full border border-[#e5bc5b]/45 bg-white/10 px-4 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
               >
                 <Download className="h-3.5 w-3.5 text-[#e5bc5b]" />
@@ -407,9 +435,9 @@ export function PromptsView({
         </div>
 
         {/* Prompts Grid */}
-        {filteredPrompts.length > 0 ? (
+        {paginatedPrompts.length > 0 ? (
           <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2 xl:grid-cols-3">
-            {filteredPrompts.map((item) => {
+            {paginatedPrompts.map((item) => {
               const isFav = favoriteIds.has(item.id);
               const isCopied = copiedId === item.id;
               const displayTitle = lang === 'id' ? item.titleId : item.titleEn;
@@ -521,6 +549,67 @@ export function PromptsView({
               Reset filter
             </button>
           </div>
+        )}
+
+        {totalPages > 1 && (
+          <nav
+            aria-label="Navigasi halaman pustaka prompt"
+            className="mt-2 flex flex-wrap items-center justify-center gap-1.5"
+          >
+            <button
+              type="button"
+              disabled={safePage <= 1}
+              onClick={() => {
+                setPage((p) => Math.max(1, p - 1));
+                listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }}
+              aria-label="Halaman sebelumnya"
+              className="inline-grid h-10 w-10 place-items-center rounded-full border border-[#e6dbc8] bg-white text-[#2d0a10] transition-colors hover:border-[#d4be96] disabled:opacity-40 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:hover:border-[#5b4322]"
+            >
+              <ChevronLeft className="h-4 w-4" />
+            </button>
+
+            {getPageNumbers(safePage, totalPages).map((num, idx) =>
+              num === 'ellipsis' ? (
+                <span
+                  key={`pe-${idx}`}
+                  className="px-2 text-xs font-semibold text-[#6e5357] dark:text-[#cbb7ba]"
+                >
+                  …
+                </span>
+              ) : (
+                <button
+                  key={num}
+                  type="button"
+                  aria-current={num === safePage ? 'page' : undefined}
+                  onClick={() => {
+                    setPage(num);
+                    listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  }}
+                  className={`inline-grid h-10 min-w-[40px] place-items-center rounded-full border px-2 text-xs font-bold tabular-nums transition-colors ${
+                    num === safePage
+                      ? 'border-[#570d14] bg-[#570d14] text-[#e5bc5b] dark:border-[#e5bc5b]/40'
+                      : 'border-[#e6dbc8] bg-white text-[#2d0a10] hover:border-[#d4be96] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:hover:border-[#5b4322]'
+                  }`}
+                >
+                  {num}
+                </button>
+              )
+            )}
+
+            <button
+              type="button"
+              disabled={safePage >= totalPages}
+              onClick={() => {
+                setPage((p) => Math.min(totalPages, p + 1));
+                listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }}
+              aria-label="Halaman berikutnya"
+              className="inline-grid h-10 w-10 place-items-center rounded-full border border-[#e6dbc8] bg-white text-[#2d0a10] transition-colors hover:border-[#d4be96] disabled:opacity-40 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:hover:border-[#5b4322]"
+            >
+              <ChevronRight className="h-4 w-4" />
+            </button>
+          </nav>
         )}
       </section>
 

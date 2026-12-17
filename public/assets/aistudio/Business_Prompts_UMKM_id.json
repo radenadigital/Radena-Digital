@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "biz-1",
+    "sourceRow": 369,
+    "titleId": "Identifikasi Prospek High-Ticket",
+    "titleEn": "High-Ticket Prospect Identification",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Dapatkan daftar profil dan kriteria untuk menemukan prospek berkualitas tinggi.",
+    "promptId": "Bertindaklah sebagai pakar penjualan B2B. Buatkan kriteria dan profil pelanggan ideal (ICP) untuk mengidentifikasi prospek yang tepat guna membeli produk atau jasa {produk_atau_jasa} dengan harga {harga}.",
+    "promptEn": "Act as a B2B sales expert. Create an ideal customer profile (ICP) and criteria to identify the right prospects to buy your high-ticket product or service {produk_atau_jasa} priced at {harga}."
+  },
+  {
+    "id": "biz-2",
+    "sourceRow": 370,
+    "titleId": "Metode Lead Generation High-Ticket",
+    "titleEn": "High-Ticket Lead Generation Methods",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Susun strategi dan saluran lead generation yang efektif untuk menarik pembeli premium.",
+    "promptId": "Bertindaklah sebagai strategis pemasaran digital. Susun rencana langkah-demi-langkah untuk menghasilkan prospek berkualitas (lead generation) bagi penawaran high-ticket {produk_atau_jasa} kepada target audiens {target_audiens}.",
+    "promptEn": "Act as a digital marketing strategist. Outline a step-by-step lead generation plan to attract qualified prospects for the high-ticket offer {produk_atau_jasa} targeting {target_audiens}."
+  },
+  {
+    "id": "biz-3",
+    "sourceRow": 371,
+    "titleId": "Kerangka Kualifikasi Prospek",
+    "titleEn": "Prospect Qualification Framework",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Dapatkan daftar pertanyaan kualifikasi untuk menyaring prospek high-ticket.",
+    "promptId": "Bertindaklah sebagai konsultan penjualan. Buatkan kerangka pertanyaan kualifikasi yang mendalam untuk menyaring kesiapan anggaran dan masalah prospek yang tertarik pada {produk_atau_jasa}.",
+    "promptEn": "Act as a sales consultant. Create an in-depth qualification questionnaire framework to screen the budget readiness and pain points of prospects interested in {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-4",
+    "sourceRow": 372,
+    "titleId": "Mengatasi Keberatan High-Ticket",
+    "titleEn": "Overcoming High-Ticket Objections",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Pelajari cara menjawab keberatan harga dan keraguan klien premium.",
+    "promptId": "Bertindaklah sebagai pelatih penutupan penjualan (closer). Susun daftar keberatan umum seperti masalah harga atau waktu untuk penawaran {produk_atau_jasa} beserta skrip cara mengatasinya.",
+    "promptEn": "Act as a high-ticket closing coach. List common objections regarding price or timing for the offer {produk_atau_jasa} along with exact script responses to overcome them."
+  },
+  {
+    "id": "biz-5",
+    "sourceRow": 374,
+    "titleId": "Skrip Storytelling Penjualan",
+    "titleEn": "Sales Storytelling Script",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Buat narasi penjualan emosional untuk meyakinkan klien membeli produk premium.",
+    "promptId": "Bertindaklah sebagai copywriter profesional. Buatkan kerangka cerita (storytelling framework) yang memikat untuk mempromosikan {produk_atau_jasa} guna meyakinkan {target_audiens}.",
+    "promptEn": "Act as a professional copywriter. Create a compelling storytelling framework to promote {produk_atau_jasa} and persuade {target_audiens} to buy."
+  },
+  {
+    "id": "biz-6",
+    "sourceRow": 375,
+    "titleId": "Strategi Kelangkaan Produk Premium",
+    "titleEn": "Scarcity Strategy for Premium Offers",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Terapkan prinsip kelangkaan yang etis untuk mempercepat keputusan beli.",
+    "promptId": "Bertindaklah sebagai ahli psikologi konsumen. Susun strategi penerapan prinsip kelangkaan (scarcity) yang etis dan mendesak untuk penjualan {produk_atau_jasa}.",
+    "promptEn": "Act as a consumer psychology expert. Outline an ethical and urgent scarcity strategy for selling {produk_atau_jasa} without sounding pushy."
+  },
+  {
+    "id": "biz-7",
+    "sourceRow": 377,
+    "titleId": "Pemanfaatan Studi Kasus High-Ticket",
+    "titleEn": "High-Ticket Case Study Leverage",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Dapatkan struktur studi kasus dan testimoni untuk memperkuat closing penjualan.",
+    "promptId": "Bertindaklah sebagai pemasar konten. Buat draf kerangka studi kasus (case study) dan cara menyusun testimoni klien sukses untuk produk {produk_atau_jasa}.",
+    "promptEn": "Act as a content marketer. Draft a case study framework and a guide on leveraging successful client testimonials for {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-8",
+    "sourceRow": 378,
+    "titleId": "Best Practices Sales Call",
+    "titleEn": "Sales Call Best Practices",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Dapatkan panduan tahapan panggilan penjualan yang sukses menghasilkan closing.",
+    "promptId": "Bertindaklah sebagai kepala penjualan. Buatkan daftar praktik terbaik (best practices) dan agenda struktur panggilan penjualan (sales call) selama 30 menit untuk {produk_atau_jasa}.",
+    "promptEn": "Act as a head of sales. Create a list of best practices and a 30-minute sales call structure agenda for {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-9",
+    "sourceRow": 379,
+    "titleId": "Urutan Email Follow-Up High-Ticket",
+    "titleEn": "High-Ticket Email Follow-Up Sequence",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Susun rangkaian email tindak lanjut untuk prospek yang belum memutuskan.",
+    "promptId": "Bertindaklah sebagai spesialis email marketing. Buatkan draf urutan 4 email follow-up untuk prospek high-ticket yang ragu-ragu membeli {produk_atau_jasa}.",
+    "promptEn": "Act as an email marketing specialist. Draft a 4-part follow-up email sequence for undecided high-ticket prospects considering {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-10",
+    "sourceRow": 380,
+    "titleId": "Strategi Social Proof Premium",
+    "titleEn": "Premium Social Proof Strategy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Gunakan bukti sosial untuk membangun otoritas dan kepercayaan instan.",
+    "promptId": "Bertindaklah sebagai konsultan branding. Susun strategi penempatan social proof (bukti sosial) yang efektif di halaman penjualan {produk_atau_jasa} untuk membangun kepercayaan {target_audiens}.",
+    "promptEn": "Act as a branding consultant. Outline an effective social proof strategy for the sales page of {produk_atau_jasa} to build instant trust with {target_audiens}."
+  },
+  {
+    "id": "biz-11",
+    "sourceRow": 382,
+    "titleId": "Teknik Kaki di Pintu (Foot-in-the-Door)",
+    "titleEn": "Foot-in-the-Door Closing Technique",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Rancang penawaran awal kecil sebelum mengarahkan ke produk utama.",
+    "promptId": "Bertindaklah sebagai ahli strategi penjualan. Rancang penawaran awal berbiaya rendah menggunakan teknik 'foot-in-the-door' yang mengarah pada upsell penawaran utama {produk_atau_jasa}.",
+    "promptEn": "Act as a sales strategist. Design a low-cost initial offer using the 'foot-in-the-door' technique that naturally leads to upselling the main offer {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-12",
+    "sourceRow": 385,
+    "titleId": "Teknik Penawaran Bonus Ekstra",
+    "titleEn": "That's Not All Offer Technique",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Buat skrip penawaran tambahan bernilai tinggi untuk meningkatkan konversi.",
+    "promptId": "Bertindaklah sebagai pemasar langsung. Buatkan skrip penawaran menggunakan teknik 'that's not all' dengan menambahkan bonus eksklusif untuk produk {produk_atau_jasa}.",
+    "promptEn": "Act as a direct marketer. Create an offer script using the 'that's not all' technique by adding high-value exclusive bonuses for {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-13",
+    "sourceRow": 386,
+    "titleId": "Strategi Lanjutan Penanganan Keberatan",
+    "titleEn": "Advanced Objection Handling Strategies",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Pelajari teknik negosiasi tingkat lanjut untuk menjawab berbagai penolakan.",
+    "promptId": "Bertindaklah sebagai negosiator ahli. Berikan 3 strategi psikologis tingkat lanjut untuk membalikkan penolakan harga dan waktu dari pembeli {produk_atau_jasa}.",
+    "promptEn": "Act as an expert negotiator. Provide 3 advanced psychological strategies to reverse price and time objections from buyers of {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-14",
+    "sourceRow": 388,
+    "titleId": "Teknik Penawaran Waktu Terbatas",
+    "titleEn": "Limited Time Offer Closing Technique",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Gunakan batas waktu untuk mendorong tindakan cepat dari prospek.",
+    "promptId": "Bertindaklah sebagai spesialis konversi. Rancang kampanye penawaran waktu terbatas (limited time offer) beserta pesan promosinya untuk {produk_atau_jasa}.",
+    "promptEn": "Act as a conversion specialist. Design a limited time offer campaign complete with promotional messaging for {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-15",
+    "sourceRow": 389,
+    "titleId": "Teknik Pilihan Alternatif",
+    "titleEn": "Alternative Choice Closing Technique",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Gunakan teknik pilihan ganda untuk mengarahkan prospek memilih paket yang disediakan.",
+    "promptId": "Bertindaklah sebagai psikolog penjualan. Buatkan skrip komunikasi penutupan menggunakan teknik 'pilihan alternatif' (alternative choice) untuk produk {produk_atau_jasa}.",
+    "promptEn": "Act as a sales psychologist. Create a closing communication script using the 'alternative choice' technique for {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-16",
+    "sourceRow": 392,
+    "titleId": "Etika Urgensi dan Kelangkaan",
+    "titleEn": "Ethical Urgency and Scarcity Tactics",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Terapkan batasan stok atau kapasitas secara jujur untuk meningkatkan penjualan.",
+    "promptId": "Bertindaklah sebagai konsultan etika bisnis. Berikan panduan cara menggunakan batasan kapasitas atau slot secara jujur untuk menciptakan urgensi pada {produk_atau_jasa}.",
+    "promptEn": "Act as a business ethics consultant. Provide a guide on how to use genuine capacity or slot limitations to create ethical urgency for {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-17",
+    "sourceRow": 395,
+    "titleId": "Eksploitasi Titik Nyeri (Pain Points)",
+    "titleEn": "Pain Point Exploitation Strategy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Identifikasi dan soroti titik nyeri utama audiens untuk menawarkan solusi tepat.",
+    "promptId": "Bertindaklah sebagai copywriter persuasif. Analisis titik nyeri (pain points) utama dari {target_audiens} dan susun salinan pesan penjualan yang memosisikan {produk_atau_jasa} sebagai solusi mutlak.",
+    "promptEn": "Act as a persuasive copywriter. Analyze the core pain points of {target_audiens} and draft sales messaging positioning {produk_atau_jasa} as the ultimate solution."
+  },
+  {
+    "id": "biz-18",
+    "sourceRow": 396,
+    "titleId": "Strategi Follow-Up Prospek Jangka Panjang",
+    "titleEn": "Long-Term Lead Follow-Up Strategy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Rancang ritme tindak lanjut berkala agar prospek tetap hangat dan siap membeli.",
+    "promptId": "Bertindaklah sebagai manajer CRM. Buatkan jadwal dan alur tindak lanjut (follow-up cadence) selama 60 hari untuk memelihara prospek high-ticket pada produk {produk_atau_jasa}.",
+    "promptEn": "Act as a CRM manager. Create a 60-day follow-up cadence schedule and workflow to nurture high-ticket prospects for {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-19",
+    "sourceRow": 397,
+    "titleId": "Strategi Resiprositas Penjualan High-Ticket",
+    "titleEn": "Reciprocity Principle High-Ticket Sales Strategy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Buat strategi pemberian nilai awal untuk memicu prinsip resiprositas calon klien.",
+    "promptId": "Bertindaklah sebagai pakar psikologi penjualan. Susun rencana penerapan prinsip resiprositas yang etis dan efektif untuk menawarkan produk {produk} senilai {harga} kepada {target_audiens}.",
+    "promptEn": "Act as a sales psychology expert. Create an ethical and effective reciprocity strategy to offer the product {produk} priced at {harga} to {target_audiens}."
+  },
+  {
+    "id": "biz-20",
+    "sourceRow": 404,
+    "titleId": "Teknik Good Cop Bad Cop Negosiasi",
+    "titleEn": "Good Cop Bad Cop Negotiation Technique",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Rancang skenario peran negosiasi penutupan penawaran harga tinggi secara profesional.",
+    "promptId": "Bertindaklah sebagai negosiator profesional. Buatkan draf skenario teknik good cop/bad cop yang elegan untuk menghadapi negosiasi harga produk {produk} dengan calon klien {target_audiens}.",
+    "promptEn": "Act as a professional negotiator. Draft an elegant good cop/bad cop scenario to handle price negotiations for {produk} with potential clients {target_audiens}."
+  },
+  {
+    "id": "biz-21",
+    "sourceRow": 410,
+    "titleId": "Strategi Social Validation High-Ticket",
+    "titleEn": "High-Ticket Social Validation Strategy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Susun materi validasi sosial untuk meyakinkan pembeli produk premium bernilai tinggi.",
+    "promptId": "Bertindaklah sebagai konsultan pemasaran digital. Buatkan draf studi kasus dan narasi social validation yang kuat untuk meyakinkan pembeli {produk} dengan rentang harga {harga}.",
+    "promptEn": "Act as a digital marketing consultant. Create a strong case study and social validation narrative to convince buyers of {produk} priced at {harga}."
+  },
+  {
+    "id": "biz-22",
+    "sourceRow": 417,
+    "titleId": "Kerangka Pitching Penjualan High-Ticket",
+    "titleEn": "High-Ticket Sales Pitch Framework",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Dapatkan kerangka pitch penjualan high-ticket yang memukau dan berkonversi tinggi.",
+    "promptId": "Bertindaklah sebagai pelatih penjualan profesional. Susun kerangka pitch penjualan high-ticket langkah-demi-langkah untuk produk {produk} dengan target audiens {target_audiens}.",
+    "promptEn": "Act as a professional sales coach. Build a step-by-step high-ticket sales pitch framework for {produk} targeting {target_audiens}."
+  },
+  {
+    "id": "biz-23",
+    "sourceRow": 418,
+    "titleId": "Membangun Kepercayaan Klien High-Ticket",
+    "titleEn": "Building Trust for High-Ticket Clients",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Buat rencana pembangunan otoritas dan trust sebelum menawarkan produk mahal.",
+    "promptId": "Bertindaklah sebagai ahli personal branding. Susun strategi konten dan komunikasi untuk membangun kredibilitas tinggi sebelum menawarkan {produk} kepada {target_audiens}.",
+    "promptEn": "Act as a personal branding expert. Create a content and communication strategy to build high credibility before offering {produk} to {target_audiens}."
+  },
+  {
+    "id": "biz-24",
+    "sourceRow": 420,
+    "titleId": "Skrip Follow-Up Klien High-Ticket",
+    "titleEn": "High-Ticket Client Follow-Up Scripts",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Dapatkan rangkaian skrip follow-up elegan untuk prospek yang masih ragu membeli.",
+    "promptId": "Bertindaklah sebagai sales manager berpengalaman. Buatkan rangkaian draf pesan follow-up (lewat WhatsApp dan email) yang sopan namun persuasif untuk prospek {produk} yang belum memutuskan.",
+    "promptEn": "Act as an experienced sales manager. Create a series of polite yet persuasive follow-up drafts (via WhatsApp and email) for prospects of {produk} who haven't decided."
+  },
+  {
+    "id": "biz-25",
+    "sourceRow": 422,
+    "titleId": "Mengatasi Keberatan Harga High-Ticket",
+    "titleEn": "Handling High-Ticket Price Resistance",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Susun jawaban penanganan penolakan harga untuk produk atau jasa premium.",
+    "promptId": "Bertindaklah sebagai master negosiator. Buatkan daftar argumen dan skrip tanggapan untuk mengatasi keberatan harga saat menawarkan {produk} seharga {harga}.",
+    "promptEn": "Act as a master negotiator. Create a list of arguments and response scripts to overcome price objections when offering {produk} priced at {harga}."
+  },
+  {
+    "id": "biz-26",
+    "sourceRow": 423,
+    "titleId": "Taktik Urgensi & Kelangkaan High-Ticket",
+    "titleEn": "High-Ticket Scarcity and Urgency Tactics",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Rancang taktik kelangkaan etis untuk mendorong keputusan pembelian cepat.",
+    "promptId": "Bertindaklah sebagai copywriter penutupan penjualan. Susun penawaran berbasis kelangkaan dan urgensi yang etis untuk mendorong {target_audiens} segera membeli {produk}.",
+    "promptEn": "Act as a sales closing copywriter. Design ethical scarcity and urgency offers to push {target_audiens} to purchase {produk} immediately."
+  },
+  {
+    "id": "biz-27",
+    "sourceRow": 425,
+    "titleId": "Pendekatan Consultative Selling Prospek",
+    "titleEn": "Consultative Selling Approach for Prospects",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Buat daftar pertanyaan konsultatif untuk menggali kebutuhan klien high-ticket.",
+    "promptId": "Bertindaklah sebagai konsultan bisnis senior. Susun daftar pertanyaan penemuan (discovery questions) dengan pendekatan consultative selling untuk klien {target_audiens} dari produk {produk}.",
+    "promptEn": "Act as a senior business consultant. Create a list of discovery questions using a consultative selling approach for {target_audiens} regarding {produk}."
+  },
+  {
+    "id": "biz-28",
+    "sourceRow": 427,
+    "titleId": "Kompetensi Closer High-Ticket Sukses",
+    "titleEn": "Successful High-Ticket Closer Competencies",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Identifikasi keterampilan dan mentalitas kunci yang wajib dimiliki seorang closer.",
+    "promptId": "Bertindaklah sebagai VP of Sales. Buatkan daftar kompetensi inti, keterampilan komunikasi, dan pola pikir yang harus dikuasai oleh seorang sales closer produk {produk}.",
+    "promptEn": "Act as VP of Sales. Create a list of core competencies, communication skills, and mindsets that a sales closer for {produk} must master."
+  },
+  {
+    "id": "biz-29",
+    "sourceRow": 428,
+    "titleId": "Strategi Top Closer High-Ticket",
+    "titleEn": "Top High-Ticket Closer Strategies",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Pelajari teknik rahasia penutupan penjualan yang sering dipakai para top closer.",
+    "promptId": "Bertindaklah sebagai pelatih penjualan eksekutif. Uraikan strategi dan teknik psikologis tingkat lanjut yang digunakan oleh top closers untuk menutup penjualan {produk}.",
+    "promptEn": "Act as an executive sales coach. Outline advanced strategies and psychological techniques used by top closers to close sales for {produk}."
+  },
+  {
+    "id": "biz-30",
+    "sourceRow": 429,
+    "titleId": "Pelatihan Negosiasi & Komunikasi Penjualan",
+    "titleEn": "Sales Negotiation & Communication Training",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Dapatkan panduan praktis meningkatkan kemampuan negosiasi dan komunikasi.",
+    "promptId": "Bertindaklah sebagai pelatih komunikasi bisnis. Buatkan rencana latihan mandiri untuk meningkatkan kemampuan negosiasi dan persuasi lisan guna menjual {produk}.",
+    "promptEn": "Act as a business communication coach. Create a self-training plan to improve negotiation and verbal persuasion skills for selling {produk}."
+  },
+  {
+    "id": "biz-31",
+    "sourceRow": 430,
+    "titleId": "Hubungan Jangka Panjang Klien Premium",
+    "titleEn": "Long-term Premium Client Relationship Plan",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Susun strategi pemeliharaan relasi untuk memaksimalkan nilai seumur hidup klien.",
+    "promptId": "Bertindaklah sebagai Account Manager senior. Buatkan rencana retensi dan perawatan hubungan jangka panjang untuk klien VIP pengguna {produk}.",
+    "promptEn": "Act as a senior Account Manager. Create a retention and long-term relationship maintenance plan for VIP clients using {produk}."
+  },
+  {
+    "id": "biz-32",
+    "sourceRow": 431,
+    "titleId": "Riset & Identifikasi Leads High-Value",
+    "titleEn": "Research & Identify High-Value Leads",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Temukan metode pencarian dan identifikasi prospek berkualitas tinggi (prospecting).",
+    "promptId": "Bertindaklah sebagai pakar lead generation. Buatkan panduan langkah demi langkah untuk meriset dan mengidentifikasi calon klien potensial berdaya beli tinggi untuk {produk}.",
+    "promptEn": "Act as a lead generation expert. Create a step-by-step guide to research and identify high-net-worth potential clients for {produk}."
+  },
+  {
+    "id": "biz-33",
+    "sourceRow": 432,
+    "titleId": "Kualifikasi & Nurturing Leads High-Ticket",
+    "titleEn": "Qualifying & Nurturing High-Ticket Leads",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Rancang sistem filter dan pemeliharaan prospek sebelum sesi penawaran.",
+    "promptId": "Bertindaklah sebagai sales funnel architect. Buatkan kriteria kualifikasi leads (BANT) dan alur nurturing otomatis untuk produk {produk} seharga {harga}.",
+    "promptEn": "Act as a sales funnel architect. Create lead qualification criteria (BANT) and an automated nurturing flow for {produk} priced at {harga}."
+  },
+  {
+    "id": "biz-34",
+    "sourceRow": 433,
+    "titleId": "Analisis Data Penutupan High-Ticket",
+    "titleEn": "Data Analysis for High-Ticket Closing",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Gunakan metrik data penjualan untuk mengevaluasi dan meningkatkan performa closing.",
+    "promptId": "Bertindaklah sebagai Sales Data Analyst. Tentukan metrik data utama yang harus dilacak untuk mengoptimalkan tingkat konversi penjualan {produk}.",
+    "promptEn": "Act as a Sales Data Analyst. Define key data metrics that must be tracked to optimize the sales conversion rate for {produk}."
+  },
+  {
+    "id": "biz-35",
+    "sourceRow": 435,
+    "titleId": "Kurikulum Pelatihan Closer High-Ticket",
+    "titleEn": "High-Ticket Closer Training Curriculum",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Dapatkan rekomendasi sumber belajar dan topik pelatihan sales profesional.",
+    "promptId": "Bertindaklah sebagai Chief Learning Officer. Susun draf kurikulum pelatihan mandiri untuk menguasai skill closing penawaran {produk}.",
+    "promptEn": "Act as a Chief Learning Officer. Draft a self-learning training curriculum to master the closing skills for {produk}."
+  },
+  {
+    "id": "biz-36",
+    "sourceRow": 436,
+    "titleId": "Metrik Kinerja & Evaluasi Sales Closer",
+    "titleEn": "Sales Closer Performance Metrics & Evaluation",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Tentukan KPI utama untuk mengukur keberhasilan kinerja seorang sales closer.",
+    "promptId": "Bertindaklah sebagai Sales Director. Buatkan daftar KPI (Key Performance Indicators) dan kerangka evaluasi bulanan untuk mengukur kinerja closer produk {produk}.",
+    "promptEn": "Act as a Sales Director. Create a list of KPIs (Key Performance Indicators) and a monthly evaluation framework to measure the performance of a closer for {produk}."
+  },
+  {
+    "id": "biz-37",
+    "sourceRow": 437,
+    "titleId": "Strategi Komunikasi Nilai Produk High-Ticket",
+    "titleEn": "High-Ticket Value Communication Strategy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Dapatkan kerangka komunikasi persuasif untuk menyampaikan nilai produk premium kepada klien.",
+    "promptId": "Bertindaklah sebagai pakar sales high-ticket. Buatkan kerangka skrip dan poin komunikasi untuk menjelaskan nilai jual produk atau jasa {nama_produk} seharga {harga} kepada calon klien {target_audiens} agar mereka merasa yakin dan bernilai tinggi.",
+    "promptEn": "Act as a high-ticket sales expert. Create a communication framework and script points to explain the value of {nama_produk} priced at {harga} to potential clients {target_audiens} so they feel confident and perceive high ROI."
+  },
+  {
+    "id": "biz-38",
+    "sourceRow": 438,
+    "titleId": "Teknik Handling Objek & Closing Penjualan",
+    "titleEn": "Objection Handling & Closing Techniques",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Pelajari teknik mengatasi penolakan dan menutup penjualan dalam panggilan sales high-ticket.",
+    "promptId": "Bertindaklah sebagai master closing sales. Susunlah skrip penanganan keberatan umum seperti harga kemahalan atau butuh waktu pikir untuk produk {nama_produk}, lengkap dengan teknik closing yang elegan.",
+    "promptEn": "Act as a sales closing master. Outline a script for handling common objections like high price or need-for-time for {nama_produk}, complete with elegant closing techniques."
+  },
+  {
+    "id": "biz-39",
+    "sourceRow": 471,
+    "titleId": "Kerangka Tweet Viral Twitter",
+    "titleEn": "Viral Tweet Framework",
+    "category": "Konten & Kreatif",
+    "summaryId": "Hasilkan draf tweet viral dengan struktur hook, isi, dan call-to-action yang memikat.",
+    "promptId": "Bertindaklah sebagai expert Twitter growth. Buatkan 5 draf tweet dengan hook yang memicu rasa penasaran untuk topik {niche_bisnis} dengan target pembaca {target_audiens}.",
+    "promptEn": "Act as a Twitter growth expert. Create 5 draft tweets with curiosity-driven hooks for the topic {niche_bisnis} targeting {target_audiens}."
+  },
+  {
+    "id": "biz-40",
+    "sourceRow": 473,
+    "titleId": "Strategi Pertumbuhan Followers Twitter",
+    "titleEn": "Twitter Follower Growth Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Dapatkan rencana aksi langkah demi langkah untuk menumbuhkan jumlah pengikut Twitter secara organik.",
+    "promptId": "Bertindaklah sebagai social media strategist. Susunlah rencana aksi 30 hari untuk menumbuhkan followers Twitter secara organik bagi akun yang membahas {niche_topik}.",
+    "promptEn": "Act as a social media strategist. Outline a 30-day action plan to organically grow Twitter followers for an account discussing {niche_topik}."
+  },
+  {
+    "id": "biz-41",
+    "sourceRow": 474,
+    "titleId": "Formula Pembuatan Tweet Interaktif",
+    "titleEn": "Engaging Tweet Formula",
+    "category": "Konten & Kreatif",
+    "summaryId": "Buat konten tweet yang interaktif dan memancing diskusi dari audiens Anda.",
+    "promptId": "Bertindaklah sebagai content creator Twitter. Berikan daftar 10 ide tweet berbasis pertanyaan dan polling untuk memicu diskusi aktif pada niche {niche_topik}.",
+    "promptEn": "Act as a Twitter content creator. Provide a list of 10 question-and-poll-based tweet ideas to spark active discussion in the {niche_topik} niche."
+  },
+  {
+    "id": "biz-42",
+    "sourceRow": 476,
+    "titleId": "Strategi Visual untuk Engagement Twitter",
+    "titleEn": "Visual Strategy for Twitter Engagement",
+    "category": "Konten & Kreatif",
+    "summaryId": "Rancang konsep visual gambar dan video untuk meningkatkan interaksi di Twitter.",
+    "promptId": "Bertindaklah sebagai visual content director. Berikan panduan dan ide konsep konten visual (infografis/video pendek) untuk thread Twitter seputar {topik_bisnis}.",
+    "promptEn": "Act as a visual content director. Provide guidelines and visual content concept ideas (infographics/short videos) for a Twitter thread about {topik_bisnis}."
+  },
+  {
+    "id": "biz-43",
+    "sourceRow": 477,
+    "titleId": "Kurasi Tren Industri untuk Konten Twitter",
+    "titleEn": "Industry Trend Curation for Twitter",
+    "category": "Konten & Kreatif",
+    "summaryId": "Manfaatkan tren industri terbaru di Twitter untuk menarik pengikut baru yang relevan.",
+    "promptId": "Bertindaklah sebagai analis tren industri. Buatkan kerangka cara meriset berita dan tren terkini di {industri} untuk diubah menjadi konten Twitter yang menarik minat followers baru.",
+    "promptEn": "Act as an industry trend analyst. Create a framework on how to research current news and trends in {industri} to transform into Twitter content that attracts new followers."
+  },
+  {
+    "id": "biz-44",
+    "sourceRow": 478,
+    "titleId": "Strategi Traffic Twitter ke Website",
+    "titleEn": "Twitter Traffic Driving Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Optimalkan cara membagikan tautan agar traffic dari Twitter mengalir ke website Anda.",
+    "promptId": "Bertindaklah sebagai digital marketer. Buatkan strategi call-to-action (CTA) dan draf 3 thread Twitter untuk mengarahkan pembaca mengunjungi {tautan_website}.",
+    "promptEn": "Act as a digital marketer. Create a call-to-action (CTA) strategy and 3 Twitter thread drafts to direct readers to visit {tautan_website}."
+  },
+  {
+    "id": "biz-45",
+    "sourceRow": 479,
+    "titleId": "Panduan Penggunaan Hashtag Twitter",
+    "titleEn": "Twitter Hashtag Usage Guide",
+    "category": "Konten & Kreatif",
+    "summaryId": "Pelajari cara meriset dan menggunakan hashtag Twitter secara efektif untuk jangkauan luas.",
+    "promptId": "Bertindaklah sebagai social media manager. Buatkan daftar kategori hashtag strategis dan aturan penggunaannya untuk brand {nama_brand} di Twitter.",
+    "promptEn": "Act as a social media manager. Create a list of strategic hashtag categories and usage rules for the brand {nama_brand} on Twitter."
+  },
+  {
+    "id": "biz-46",
+    "sourceRow": 480,
+    "titleId": "Standar Kualitas & Estetika Tweet",
+    "titleEn": "Tweet Quality & Aesthetics Standard",
+    "category": "Konten & Kreatif",
+    "summaryId": "Susun standar kualitas konten dan estetika visual untuk konsistensi akun Twitter.",
+    "promptId": "Bertindaklah sebagai creative director. Buatkan panduan ringkas standar kualitas penulisan dan estetika visual untuk tweet brand {nama_brand}.",
+    "promptEn": "Act as a creative director. Create a concise guide on writing quality standards and visual aesthetics for {nama_brand} tweets."
+  },
+  {
+    "id": "biz-47",
+    "sourceRow": 481,
+    "titleId": "Optimalisasi Fitur Twitter Moments",
+    "titleEn": "Twitter Moments Optimization",
+    "category": "Konten & Kreatif",
+    "summaryId": "Gunakan fitur Twitter Moments untuk merangkum konten terbaik menjadi portofolio edukatif.",
+    "promptId": "Bertindaklah sebagai content curator. Buat kerangka penyusunan Twitter Moments untuk merangkum rangkaian thread edukasi terbaik tentang {topik_edukasi}.",
+    "promptEn": "Act as a content curator. Create a framework for organizing Twitter Moments to summarize the best educational thread series about {topik_edukasi}."
+  },
+  {
+    "id": "biz-48",
+    "sourceRow": 482,
+    "titleId": "Kolaborasi Kreator Twitter untuk Jangkauan Baru",
+    "titleEn": "Twitter Creator Collaboration for New Reach",
+    "category": "Konten & Kreatif",
+    "summaryId": "Rancang strategi kolaborasi antar kreator Twitter untuk saling bertukar audiens.",
+    "promptId": "Bertindaklah sebagai partnership manager. Buatkan draf pesan outreach (pitch) untuk mengajak kolaborasi kreator lain di niche {niche_industri} guna memperluas jangkauan audiens.",
+    "promptEn": "Act as a partnership manager. Create an outreach pitch draft to invite other creators in the {niche_industri} niche for collaboration to expand audience reach."
+  },
+  {
+    "id": "biz-49",
+    "sourceRow": 484,
+    "titleId": "Rotasi Hashtag agar Tidak Spam",
+    "titleEn": "Hashtag Rotation to Avoid Spam",
+    "category": "Konten & Kreatif",
+    "summaryId": "Kelola rotasi hashtag secara bervariasi untuk menghindari kesan spam pada akun Anda.",
+    "promptId": "Bertindaklah sebagai Twitter growth specialist. Buat sistem rotasi 3 kelompok hashtag berbeda yang relevan dengan produk {produk} agar postingan tidak terlihat monoton.",
+    "promptEn": "Act as a Twitter growth specialist. Create a 3-group hashtag rotation system relevant to the product {produk} to keep posts from looking repetitive."
+  },
+  {
+    "id": "biz-50",
+    "sourceRow": 485,
+    "titleId": "Otomasi Iklan Twitter via API",
+    "titleEn": "Twitter Ad Automation via API",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Pahami dasar penggunaan API iklan Twitter untuk mengoptimalkan kampanye pemasaran berbayar.",
+    "promptId": "Bertindaklah sebagai performance marketer. Jelaskan langkah praktis dan praktik terbaik pemanfaatan Twitter Ads untuk mempromosikan {produk} kepada target {target_audiens}.",
+    "promptEn": "Act as a performance marketer. Explain practical steps and best practices for using Twitter Ads to promote {produk} to the target audience {target_audiens}."
+  },
+  {
+    "id": "biz-51",
+    "sourceRow": 486,
+    "titleId": "Panduan Etika & Batasan Konten Twitter",
+    "titleEn": "Twitter Content Ethics & Boundaries",
+    "category": "Konten & Kreatif",
+    "summaryId": "Buat panduan internal agar akun Twitter tetap profesional dan terhindar dari konten sensitif.",
+    "promptId": "Bertindaklah sebagai PR manager. Susun pedoman internal (code of conduct) bagi tim admin media sosial {nama_brand} untuk menghindari konten kontroversial dan ofensif di Twitter.",
+    "promptEn": "Act as a PR manager. Draft internal guidelines (code of conduct) for the social media admin team of {nama_brand} to avoid controversial and offensive content on Twitter."
+  },
+  {
+    "id": "biz-52",
+    "sourceRow": 488,
+    "titleId": "Strategi Komunitas dan Keterikatan Twitter",
+    "titleEn": "Twitter Community & Engagement Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Bangun komunitas yang loyal dan rasa kepemilikan yang kuat di antara pengikut Twitter.",
+    "promptId": "Bertindaklah sebagai community builder. Buatkan strategi interaksi harian dan ide event online di Twitter untuk membangun kedekatan emosional dengan followers {nama_brand}.",
+    "promptEn": "Act as a community builder. Create a daily interaction strategy and online event ideas on Twitter to build emotional connection with {nama_brand} followers."
+  },
+  {
+    "id": "biz-53",
+    "sourceRow": 489,
+    "titleId": "Manajemen Topik Kontroversial di Twitter",
+    "titleEn": "Managing Controversial Topics on Twitter",
+    "category": "Konten & Kreatif",
+    "summaryId": "Hindari jebakan topik politik atau kontroversial agar brand tetap aman dan fokus.",
+    "promptId": "Bertindaklah sebagai brand strategist. Buat aturan main (content filter) bagi brand {nama_brand} dalam merespons isu hangat agar terhindar dari perdebatan politik atau kontroversi.",
+    "promptEn": "Act as a brand strategist. Create content filters and rules for the brand {nama_brand} when responding to trending issues to avoid political debates or controversies."
+  },
+  {
+    "id": "biz-54",
+    "sourceRow": 490,
+    "titleId": "Panduan Konsistensi Brand di Twitter",
+    "titleEn": "Twitter Brand Consistency Guide",
+    "category": "Konten & Kreatif",
+    "summaryId": "Pastikan gaya bahasa dan visual akun Twitter selalu konsisten dengan identitas brand.",
+    "promptId": "Bertindaklah sebagai brand manager. Buatkan ringkasan panduan gaya bahasa (tone of voice) dan pilar konten Twitter yang konsisten untuk identitas brand {nama_brand}.",
+    "promptEn": "Act as a brand manager. Create a summary tone of voice guide and consistent Twitter content pillars for the brand identity of {nama_brand}."
+  },
+  {
+    "id": "biz-55",
+    "sourceRow": 492,
+    "titleId": "Strategi Interaksi Pelanggan di Twitter",
+    "titleEn": "Twitter Customer Relationship Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Buat strategi membangun relasi dan interaksi bermakna dengan calon pembeli potensial di Twitter.",
+    "promptId": "Bertindaklah sebagai pakar media sosial. Buatkan strategi langkah demi langkah untuk membangun hubungan dan menarik calon pelanggan di Twitter untuk bisnis {nama_bisnis} yang menjual {produk}. Berikan contoh balasan twit dan topik obrolan yang interaktif.",
+    "promptEn": "Act as a social media expert. Create a step-by-step strategy to build relationships and attract potential customers on Twitter for a business named {nama_bisnis} selling {produk}. Provide tweet reply templates and interactive conversation topics."
+  },
+  {
+    "id": "biz-56",
+    "sourceRow": 494,
+    "titleId": "Langkah Awal Setup Akun Instagram Bisnis",
+    "titleEn": "First Steps to Setup Business Instagram",
+    "category": "Konten & Kreatif",
+    "summaryId": "Susun panduan optimalisasi awal saat membuat akun Instagram agar langsung menarik target pasar.",
+    "promptId": "Bertindaklah sebagai Instagram strategist. Buatkan daftar langkah awal untuk menyiapkan akun Instagram baru untuk {jenis_usaha}, mulai dari bio, foto profil, hingga pengaturan akun bisnis agar siap menerima target audiens {target_audiens}.",
+    "promptEn": "Act as an Instagram strategist. Create a checklist of initial steps to set up a new Instagram account for {jenis_usaha}, covering bio, profile picture, and business settings tailored for {target_audiens}."
+  },
+  {
+    "id": "biz-57",
+    "sourceRow": 496,
+    "titleId": "Pilar Konten Pertumbuhan Instagram",
+    "titleEn": "Instagram Growth Content Pillars",
+    "category": "Konten & Kreatif",
+    "summaryId": "Dapatkan pilar konten dan ide postingan untuk mempercepat pertumbuhan followers Instagram.",
+    "promptId": "Bertindaklah sebagai content creator profesional. Buatkan 4 pilar konten dan 10 ide postingan spesifik untuk akun Instagram {jenis_usaha} yang bertujuan meningkatkan jumlah pengikut dari kalangan {target_audiens}.",
+    "promptEn": "Act as a professional content creator. Create 4 content pillars and 10 specific post ideas for an Instagram account in the {jenis_usaha} niche aiming to grow followers among {target_audiens}."
+  },
+  {
+    "id": "biz-58",
+    "sourceRow": 497,
+    "titleId": "Jadwal Posting Instagram Optimal",
+    "titleEn": "Optimal Instagram Posting Schedule",
+    "category": "Konten & Kreatif",
+    "summaryId": "Susun frekuensi dan jadwal unggahan konten Instagram terbaik untuk menjaga interaksi pengikut.",
+    "promptId": "Bertindaklah sebagai digital marketer. Susun jadwal mingguan dan frekuensi posting ideal untuk feed, reel, dan story Instagram bagi akun {jenis_usaha} agar audiens {target_audiens} tetap aktif berinteraksi.",
+    "promptEn": "Act as a digital marketer. Design a weekly posting schedule and ideal frequency for Instagram feeds, reels, and stories for a {jenis_usaha} account to keep {target_audiens} engaged."
+  },
+  {
+    "id": "biz-59",
+    "sourceRow": 498,
+    "titleId": "Strategi Hashtag Jangkauan Instagram",
+    "titleEn": "Instagram Hashtag Reach Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Buat kelompok hashtag strategis untuk memperluas jangkauan konten Instagram Anda.",
+    "promptId": "Bertindaklah sebagai ahli SEO media sosial. Buatkan kelompok hashtag terstruktur (niche, brand, dan komunitas) yang efektif untuk meningkatkan visibilitas postingan produk {produk} di Instagram.",
+    "promptEn": "Act as a social media SEO expert. Create a structured set of hashtags (niche, brand, and community) to effectively increase visibility for {produk} posts on Instagram."
+  },
+  {
+    "id": "biz-60",
+    "sourceRow": 499,
+    "titleId": "Teknik Interaksi Komunitas Instagram",
+    "titleEn": "Instagram Community Engagement Technique",
+    "category": "Konten & Kreatif",
+    "summaryId": "Pelajari cara berinteraksi dengan pengguna lain untuk mendatangkan followers organik yang loyal.",
+    "promptId": "Bertindaklah sebagai community manager. Susun panduan harian cara berinteraksi dengan akun sejenis dan calon pelanggan di Instagram guna menarik followers organik untuk bisnis {jenis_usaha}.",
+    "promptEn": "Act as a community manager. Create a daily guide on how to interact with peers and potential customers on Instagram to attract organic followers for a {jenis_usaha} business."
+  },
+  {
+    "id": "biz-61",
+    "sourceRow": 500,
+    "titleId": "Strategi Pertumbuhan Instagram Story",
+    "titleEn": "Instagram Story Growth Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Gunakan Instagram Story secara strategis untuk meningkatkan kedekatan dan konversi pengikut.",
+    "promptId": "Bertindaklah sebagai social media strategist. Buatkan skenario harian dan ide interaktif untuk Instagram Story yang dirancang khusus untuk membangun kedekatan dengan {target_audiens} dari produk {produk}.",
+    "promptEn": "Act as a social media strategist. Create a daily scenario and interactive ideas for Instagram Stories designed to build rapport with {target_audiens} for {produk}."
+  },
+  {
+    "id": "biz-62",
+    "sourceRow": 501,
+    "titleId": "Panduan Sesi Instagram Live",
+    "titleEn": "Instagram Live Session Guide",
+    "category": "Konten & Kreatif",
+    "summaryId": "Rancang struktur siaran langsung Instagram Live yang menarik dan mendatangkan keterlibatan tinggi.",
+    "promptId": "Bertindaklah sebagai host profesional. Buatkan susunan acara dan topik bahasan untuk sesi Instagram Live berdurasi 30 menit bagi bisnis {jenis_usaha} dengan tema utama seputar {topik_live}.",
+    "promptEn": "Act as a professional host. Create an event rundown and discussion topics for a 30-minute Instagram Live session for {jenis_usaha} with the main theme of {topik_live}."
+  },
+  {
+    "id": "biz-63",
+    "sourceRow": 502,
+    "titleId": "Optimalisasi Instagram Highlights",
+    "titleEn": "Instagram Highlights Optimization",
+    "category": "Konten & Kreatif",
+    "summaryId": "Susun kategori sorotan profil Instagram yang informatif untuk mengonversi pengunjung baru.",
+    "promptId": "Bertindaklah sebagai UI/UX Instagram specialist. Tentukan kategori dan judul Instagram Highlights yang wajib ada untuk bisnis {jenis_usaha} beserta ringkasan konten yang harus dimasukkan ke dalamnya.",
+    "promptEn": "Act as an Instagram UI/UX specialist. Define mandatory Instagram Highlights categories and titles for a {jenis_usaha} business, including a summary of content to include in each."
+  },
+  {
+    "id": "biz-64",
+    "sourceRow": 503,
+    "titleId": "Analisis Metrik Performa Instagram",
+    "titleEn": "Instagram Performance Metrics Analysis",
+    "category": "Konten & Kreatif",
+    "summaryId": "Buat kerangka evaluasi metrik Instagram Insights untuk memperbaiki kualitas konten secara berkala.",
+    "promptId": "Bertindaklah sebagai data analyst media sosial. Buatkan lembar kerja evaluasi metrik Instagram Insights (jangkauan, interaksi, konversi) beserta langkah perbaikan konten untuk akun {jenis_usaha}.",
+    "promptEn": "Act as a social media data analyst. Create an Instagram Insights metrics evaluation worksheet (reach, engagement, conversion) along with content improvement steps for a {jenis_usaha} account."
+  },
+  {
+    "id": "biz-65",
+    "sourceRow": 504,
+    "titleId": "Strategi Kolaborasi Antar Kreator",
+    "titleEn": "Creator Collaboration Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Susun rencana kolaborasi konten dengan akun lain untuk memperluas pasar secara silang.",
+    "promptId": "Bertindaklah sebagai partnerships manager. Buatkan draf pesan penawaran kolaborasi (outreach message) dan ide konten bersama untuk promosi silang antara akun {jenis_usaha} dengan kreator sejenis.",
+    "promptEn": "Act as a partnerships manager. Create an outreach message draft and joint content ideas for cross-promotion between a {jenis_usaha} account and a similar creator."
+  },
+  {
+    "id": "biz-66",
+    "sourceRow": 506,
+    "titleId": "Kampanye Influencer Marketing UMKM",
+    "titleEn": "UMKM Influencer Marketing Campaign",
+    "category": "Konten & Kreatif",
+    "summaryId": "Rancang brief kampanye influencer mikro untuk mendongkrak penjualan produk secara efektif.",
+    "promptId": "Bertindaklah sebagai influencer marketing specialist. Buatkan kerangka brief kerjasama (endorsement brief) untuk nano/micro influencer yang mempromosikan produk {produk} dengan anggaran terbatas.",
+    "promptEn": "Act as an influencer marketing specialist. Create an endorsement brief framework for nano/micro influencers promoting {produk} on a limited budget."
+  },
+  {
+    "id": "biz-67",
+    "sourceRow": 509,
+    "titleId": "Optimasi SEO Profil Instagram",
+    "titleEn": "Instagram Profile SEO Optimization",
+    "category": "Konten & Kreatif",
+    "summaryId": "Optimalkan nama dan bio profil Instagram agar mudah ditemukan lewat fitur pencarian.",
+    "promptId": "Bertindaklah sebagai Instagram SEO expert. Berikan formula nama profil, penggunaan kata kunci utama, dan optimasi bio agar akun {jenis_usaha} mudah ditemukan saat {target_audiens} melakukan pencarian.",
+    "promptEn": "Act as an Instagram SEO expert. Provide a profile naming formula, primary keyword usage, and bio optimization so that the {jenis_usaha} account is easily discovered when {target_audiens} search."
+  },
+  {
+    "id": "biz-68",
+    "sourceRow": 510,
+    "titleId": "Teknik Copywriting Caption Instagram",
+    "titleEn": "Instagram Caption Copywriting Technique",
+    "category": "Konten & Kreatif",
+    "summaryId": "Tulis caption Instagram yang memancing interaksi dan mendorong audiens mengambil tindakan.",
+    "promptId": "Bertindaklah sebagai copywriter profesional. Buatkan 3 contoh formula caption Instagram untuk produk {produk} yang mencakup hook kuat, cerita menarik, dan panggilan bertindak (CTA) yang jelas.",
+    "promptEn": "Act as a professional copywriter. Create 3 examples of Instagram caption formulas for {produk} featuring a strong hook, engaging story, and clear call-to-action (CTA)."
+  },
+  {
+    "id": "biz-69",
+    "sourceRow": 511,
+    "titleId": "Interaktif Polling Instagram Story",
+    "titleEn": "Interactive Instagram Story Polls",
+    "category": "Konten & Kreatif",
+    "summaryId": "Rancang rangkaian jajak pendapat interaktif untuk meningkatkan keterlibatan pengikut di Story.",
+    "promptId": "Bertindaklah sebagai content planner. Buatkan rangkaian 5 ide polling dan kuis interaktif untuk Instagram Story yang relevan dengan produk {produk} guna memetakan kebutuhan {target_audiens}.",
+    "promptEn": "Act as a content planner. Create a series of 5 interactive poll and quiz ideas for Instagram Stories relevant to {produk} to map out the needs of {target_audiens}."
+  },
+  {
+    "id": "biz-70",
+    "sourceRow": 512,
+    "titleId": "Ide Tantangan Interaktif Instagram",
+    "titleEn": "Instagram Interactive Challenge Ideas",
+    "category": "Konten & Kreatif",
+    "summaryId": "Buat konsep tantangan (challenge) berhadiah atau seru-seruan untuk meramaikan interaksi komunitas.",
+    "promptId": "Bertindaklah sebagai campaign strategist. Rancang konsep tantangan (challenge) berdurasi 3 hari di Instagram untuk audiens {target_audiens} guna meningkatkan brand awareness produk {produk}.",
+    "promptEn": "Act as a campaign strategist. Design a 3-day Instagram challenge concept for {target_audiens} to boost brand awareness for {produk}."
+  },
+  {
+    "id": "biz-71",
+    "sourceRow": 518,
+    "titleId": "Strategi SEO untuk Visibilitas Instagram",
+    "titleEn": "SEO Strategy for Instagram Visibility",
+    "category": "Konten & Kreatif",
+    "summaryId": "Terapkan praktik terbaik optimasi mesin pencari internal Instagram agar konten mudah ditemukan.",
+    "promptId": "Bertindaklah sebagai digital growth hacker. Jelaskan strategi penerapan prinsip SEO (keyword, alt text, captioning) secara teknis agar konten reels dan post dari {jenis_usaha} menduduki peringkat atas pencarian.",
+    "promptEn": "Act as a digital growth hacker. Explain the technical implementation of SEO principles (keywords, alt text, captioning) so that reels and posts from {jenis_usaha} rank high in searches."
+  },
+  {
+    "id": "biz-72",
+    "sourceRow": 521,
+    "titleId": "Panduan Pembuatan Video TikTok Viral",
+    "titleEn": "Viral TikTok Video Creation Guide",
+    "category": "Konten & Kreatif",
+    "summaryId": "Buat kerangka naskah video TikTok yang menarik perhatian penonton sejak detik pertama.",
+    "promptId": "Bertindaklah sebagai TikTok content creator profesional. Buatkan draf naskah video berdurasi 30 detik untuk produk {produk} dengan formula hook 3 detik pertama, isi yang solutif, dan CTA di akhir.",
+    "promptEn": "Act as a professional TikTok content creator. Create a 30-second video script draft for {produk} using a formula of a 3-second hook, solution-driven body, and a final CTA."
+  },
+  {
+    "id": "biz-73",
+    "sourceRow": 523,
+    "titleId": "Kerangka Editing Video TikTok",
+    "titleEn": "TikTok Video Editing Framework",
+    "category": "Konten & Kreatif",
+    "summaryId": "Dapatkan panduan langkah demi langkah struktur editing video TikTok yang retention-focused.",
+    "promptId": "Bertindaklah sebagai video editor profesional. Susunlah panduan langkah demi langkah struktur editing video TikTok untuk jenis konten {jenis_konten} dengan target audiens {target_audiens} agar penonton tidak cepat skip.",
+    "promptEn": "Act as a professional video editor. Create a step-by-step TikTok video editing framework for {content_type} targeting {target_audiens} to maximize audience retention."
+  },
+  {
+    "id": "biz-74",
+    "sourceRow": 524,
+    "titleId": "Strategi Audio & Musik TikTok",
+    "titleEn": "TikTok Audio & Sound Effects Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Buat strategi pemilihan musik tren dan efek suara yang meningkatkan engagement video TikTok.",
+    "promptId": "Bertindaklah sebagai TikTok content strategist. Buatkan daftar rekomendasi pemilihan musik latar dan efek suara yang tepat untuk video {niche_bisnis} guna mendongkrak engagement.",
+    "promptEn": "Act as a TikTok content strategist. Create a curated strategy for selecting background music and sound effects for {business_niche} videos to boost audience engagement."
+  },
+  {
+    "id": "biz-75",
+    "sourceRow": 570,
+    "titleId": "Rencana Peningkatan Kepuasan Pelanggan",
+    "titleEn": "Customer Satisfaction Improvement Plan",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Susun strategi praktis untuk meningkatkan retensi dan indeks kepuasan pelanggan secara signifikan.",
+    "promptId": "Bertindaklah sebagai Customer Success Manager. Susunlah rencana aksi praktis untuk meningkatkan kepuasan pelanggan pada bisnis {jenis_usaha} dengan produk {produk}.",
+    "promptEn": "Act as a Customer Success Manager. Create a practical action plan to improve customer satisfaction for a {business_type} business offering {product}."
+  },
+  {
+    "id": "biz-76",
+    "sourceRow": 573,
+    "titleId": "Strategi Implementasi CRM UMKM",
+    "titleEn": "SME CRM Implementation Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Dapatkan analisis manfaat dan tahapan adopsi sistem CRM untuk mendongkrak penjualan.",
+    "promptId": "Bertindaklah sebagai konsultan CRM bisnis. Buatkan analisis manfaat utama dan tahapan implementasi sistem CRM yang paling efektif untuk bisnis {jenis_usaha}.",
+    "promptEn": "Act as a business CRM consultant. Create an analysis of key benefits and an implementation roadmap for a CRM system tailored for a {business_type} business."
+  },
+  {
+    "id": "biz-77",
+    "sourceRow": 574,
+    "titleId": "Strategi Traffic & Konversi Website",
+    "titleEn": "Website Traffic & Conversion Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Buat rencana taktis menaikkan kunjungan web sekaligus mengoptimalkan tingkat konversi penjualan.",
+    "promptId": "Bertindaklah sebagai Growth Marketer. Susunlah strategi komprehensif untuk meningkatkan traffic website dan conversion rate penjualan produk {produk} untuk target pasar {target_audiens}.",
+    "promptEn": "Act as a Growth Marketer. Create a comprehensive strategy to increase website traffic and conversion rates for {product} targeting {target_audiens}."
+  },
+  {
+    "id": "biz-78",
+    "sourceRow": 575,
+    "titleId": "Efisiensi Biaya & Profitabilitas",
+    "titleEn": "Cost Reduction & Profitability Plan",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Identifikasi pos pengeluaran yang bisa dipangkas tanpa mengorbankan kualitas operasional.",
+    "promptId": "Bertindaklah sebagai konsultan keuangan operasional. Berikan daftar langkah konkret untuk melakukan efisiensi biaya operasional dan menaikkan profitabilitas pada usaha {jenis_usaha}.",
+    "promptEn": "Act as an operational financial consultant. Provide a concrete action list to reduce operational costs and increase profitability for a {business_type} business."
+  },
+  {
+    "id": "biz-79",
+    "sourceRow": 576,
+    "titleId": "Strategi Komunikasi Tim Internal",
+    "titleEn": "Internal Team Communication Strategy",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Ciptakan protokol komunikasi dan kolaborasi yang efektif untuk meningkatkan produktivitas tim.",
+    "promptId": "Bertindaklah sebagai HR & Organizational Consultant. Buatkan SOP atau pedoman komunikasi dan kolaborasi tim yang efektif untuk perusahaan {jenis_usaha}.",
+    "promptEn": "Act as an HR & Organizational Consultant. Create standard guidelines for team communication and collaboration for a {business_type} company."
+  },
+  {
+    "id": "biz-80",
+    "sourceRow": 577,
+    "titleId": "Best Practices Rapat Virtual",
+    "titleEn": "Virtual Meeting Best Practices",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Rancang pedoman rapat online yang efisien, interaktif, dan menghasilkan keputusan konkret.",
+    "promptId": "Bertindaklah sebagai Project Manager. Susunlah panduan praktis (best practices) untuk mengadakan rapat virtual yang efisien, tidak membosankan, dan menghasilkan action item jelas bagi tim {jenis_usaha}.",
+    "promptEn": "Act as a Project Manager. Create a practical guide for conducting efficient, engaging virtual meetings that yield clear action items for a {business_type} team."
+  },
+  {
+    "id": "biz-81",
+    "sourceRow": 578,
+    "titleId": "Metrik Kunci Bisnis (KPI Dashboard)",
+    "titleEn": "Key Business Metrics & KPI Dashboard",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Tentukan metrik utama (KPI) yang wajib dilacak untuk mengukur kesehatan finansial dan pertumbuhan.",
+    "promptId": "Bertindaklah sebagai Business Analyst. Tentukan daftar Key Performance Indicators (KPI) paling krusial yang harus dilacak secara berkala oleh pemilik bisnis {jenis_usaha}.",
+    "promptEn": "Act as a Business Analyst. Define the most crucial Key Performance Indicators (KPIs) that must be tracked regularly by a {business_type} business owner."
+  },
+  {
+    "id": "biz-82",
+    "sourceRow": 579,
+    "titleId": "Strategi Brand Awareness Media Sosial",
+    "titleEn": "Social Media Brand Awareness Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Rancang kampanye media sosial untuk meningkatkan kesadaran merek dan pangsa pasar.",
+    "promptId": "Bertindaklah sebagai Social Media Strategist. Buatkan kerangka kampanye media sosial di platform {platform} untuk membangun brand awareness bisnis {produk}.",
+    "promptEn": "Act as a Social Media Strategist. Create a social media campaign framework on {platform} to build brand awareness for {product}."
+  },
+  {
+    "id": "biz-83",
+    "sourceRow": 580,
+    "titleId": "Strategi Keberagaman & Inklusi Workplace",
+    "titleEn": "Diversity & Inclusion Workplace Strategy",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Susun kebijakan tempat kerja yang inklusif untuk mendongkrak inovasi dan retensi karyawan.",
+    "promptId": "Bertindaklah sebagai Diversity and Inclusion Officer. Susunlah argumen bisnis serta langkah implementasi budaya kerja yang inklusif untuk perusahaan {jenis_usaha}.",
+    "promptEn": "Act as a Diversity and Inclusion Officer. Outline the business case and implementation steps for building an inclusive workplace culture for a {business_type} company."
+  },
+  {
+    "id": "biz-84",
+    "sourceRow": 581,
+    "titleId": "Kerangka Budaya Perusahaan",
+    "titleEn": "Company Culture Framework",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Definisikan nilai inti dan ritual perusahaan untuk menciptakan budaya kerja yang kuat.",
+    "promptId": "Bertindaklah sebagai Culture Coach. Buatkan draf nilai inti (core values) dan program ritual perusahaan untuk membangun budaya kerja yang positif pada bisnis {jenis_usaha}.",
+    "promptEn": "Act as a Culture Coach. Draft core values and company ritual programs to build a strong, positive work culture for a {business_type} business."
+  },
+  {
+    "id": "biz-85",
+    "sourceRow": 582,
+    "titleId": "Rekomendasi Tools Manajemen Proyek",
+    "titleEn": "Project Management Tools Selection",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Dapatkan perbandingan tools manajemen proyek terbaik yang sesuai dengan skala bisnis.",
+    "promptId": "Bertindaklah sebagai Operations Manager. Berikan rekomendasi dan perbandingan tools manajemen proyek terbaik yang cocok digunakan oleh tim berukuran {ukuran_tim} di industri {jenis_usaha}.",
+    "promptEn": "Act as an Operations Manager. Provide recommendations and comparisons of the best project management tools suitable for a {team_size} team in the {business_type} industry."
+  },
+  {
+    "id": "biz-86",
+    "sourceRow": 583,
+    "titleId": "Strategi SEO & Optimasi Mesin Pencari",
+    "titleEn": "SEO & Search Engine Optimization Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Susun strategi SEO on-page dan off-page untuk mendatangkan traffic organik yang konsisten.",
+    "promptId": "Bertindaklah sebagai SEO Specialist. Buatkan rencana taktis optimasi SEO untuk website {jenis_usaha} agar menduduki peringkat teratas Google untuk keyword {kata_kunci}.",
+    "promptEn": "Act as an SEO Specialist. Create a tactical SEO optimization plan for a {business_type} website to rank higher on Google for the keyword {keyword}."
+  },
+  {
+    "id": "biz-87",
+    "sourceRow": 584,
+    "titleId": "Kerangka Rencana Bisnis Sukses",
+    "titleEn": "Successful Business Plan Framework",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Buat draf struktur rencana bisnis profesional yang siap diajukan ke investor atau partner.",
+    "promptId": "Bertindaklah sebagai Startup Mentor. Susunlah kerangka dan draf poin-poin penting business plan profesional untuk meluncurkan produk {produk}.",
+    "promptEn": "Act as a Startup Mentor. Create a professional business plan framework and key talking points to launch {product}."
+  },
+  {
+    "id": "biz-88",
+    "sourceRow": 585,
+    "titleId": "Standar Pengalaman Layanan Pelanggan",
+    "titleEn": "Customer Service Experience Standards",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Rancang SOP layanan pelanggan dan skrip penanganan komplain yang memuaskan.",
+    "promptId": "Bertindaklah sebagai Customer Experience Lead. Buatkan SOP pelayanan pelanggan dan skrip penanganan komplain yang profesional untuk bisnis {jenis_usaha}.",
+    "promptEn": "Act as a Customer Experience Lead. Create a customer service SOP and professional complaint handling script for a {business_type} business."
+  },
+  {
+    "id": "biz-89",
+    "sourceRow": 586,
+    "titleId": "Strategi Pembuatan Konten Menarik",
+    "titleEn": "Engaging Content Creation Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Dapatkan ide pilar konten dan formula hook yang terbukti memikat audiens target.",
+    "promptId": "Bertindaklah sebagai Content Director. Buatkan pilar konten dan 5 ide hook interaktif untuk platform {platform} dengan target audiens {target_audiens}.",
+    "promptEn": "Act as a Content Director. Create content pillars and 5 interactive hook ideas for {platform} targeting {target_audiens}."
+  },
+  {
+    "id": "biz-90",
+    "sourceRow": 587,
+    "titleId": "Peningkatan Keterlibatan & Produktivitas Karyawan",
+    "titleEn": "Employee Engagement & Productivity Boost",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Rancang program inisiatif untuk meningkatkan motivasi kerja dan produktivitas tim.",
+    "promptId": "Bertindaklah sebagai HR Manager. Susun program inisiatif dan strategi praktis untuk meningkatkan employee engagement serta produktivitas harian tim {jenis_usaha}.",
+    "promptEn": "Act as an HR Manager. Create initiative programs and practical strategies to boost employee engagement and daily productivity for a {business_type} team."
+  },
+  {
+    "id": "biz-91",
+    "sourceRow": 588,
+    "titleId": "Strategi Penerapan Kerja Jarak Jauh",
+    "titleEn": "Remote Work Implementation Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menyusun analisis manfaat dan panduan transisi sistem kerja jarak jauh.",
+    "promptId": "Bertindaklah sebagai konsultan HR dan operasional bisnis. Buatkan analisis manfaat sistem kerja jarak jauh (remote work) serta kerangka implementasi untuk bisnis {jenis_usaha} yang memiliki {jumlah_karyawan} karyawan. Sertakan pula tips menjaga produktivitas tim.",
+    "promptEn": "Act as an HR and business operations consultant. Create an analysis of remote work benefits and an implementation framework for a {business_type} business with {employee_count} employees. Include tips for maintaining team productivity."
+  },
+  {
+    "id": "biz-92",
+    "sourceRow": 589,
+    "titleId": "Kampanye Email Marketing Efektif",
+    "titleEn": "Effective Email Marketing Campaigns",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Membuat draf urutan email marketing untuk meningkatkan konversi penjualan.",
+    "promptId": "Bertindaklah sebagai pakar email marketing. Buatkan urutan draf 3 email penawaran promosi untuk produk {produk} dengan target audiens {target_audiens}. Sertakan subjek yang menarik dan panggilan bertindak (CTA) yang jelas.",
+    "promptEn": "Act as an email marketing expert. Create a 3-part promotional email sequence draft for {product} targeting {target_audiens}. Include catchy subject lines and clear calls to action (CTA)."
+  },
+  {
+    "id": "biz-93",
+    "sourceRow": 591,
+    "titleId": "Kerangka Pengambilan Keputusan Berbasis Data",
+    "titleEn": "Data-Driven Decision Making Framework",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menyusun kerangka metrik dan analisis data untuk keputusan bisnis yang akurat.",
+    "promptId": "Bertindaklah sebagai analis data bisnis senior. Buatkan kerangka kerja (framework) metrik utama yang harus dipantau oleh UMKM {jenis_usaha} untuk meningkatkan performa penjualan dan operasional. Berikan langkah praktis membaca data tersebut.",
+    "promptEn": "Act as a senior business data analyst. Create a framework of key metrics that a {business_type} UMKM should monitor to improve sales and operational performance. Provide practical steps for interpreting the data."
+  },
+  {
+    "id": "biz-94",
+    "sourceRow": 593,
+    "titleId": "Strategi Pemasaran Influencer Tepat Sasaran",
+    "titleEn": "Targeted Influencer Marketing Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menyusun strategi kolaborasi influencer dan draf brief kerja sama.",
+    "promptId": "Bertindaklah sebagai manajer pemasaran digital. Susunlah strategi kampanye influencer marketing untuk mempromosikan {produk} kepada {target_audiens} di platform {platform}. Sertakan draf brief singkat untuk para influencer.",
+    "promptEn": "Act as a digital marketing manager. Build an influencer marketing campaign strategy to promote {product} to {target_audiens} on {platform}. Include a brief draft for the influencers."
+  },
+  {
+    "id": "biz-95",
+    "sourceRow": 594,
+    "titleId": "Panduan Identitas Merek yang Kuat",
+    "titleEn": "Strong Brand Identity Guidelines",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Membuat panduan elemen dasar identitas merek untuk bisnis baru.",
+    "promptId": "Bertindaklah sebagai konsultan branding profesional. Buatkan draf panduan identitas merek (brand identity) yang mencakup misi, nilai inti, tone of voice, dan visual archetype untuk bisnis {jenis_usaha} yang menargetkan {target_audiens}.",
+    "promptEn": "Act as a professional branding consultant. Create a draft brand identity guide including mission, core values, tone of voice, and visual archetype for a {business_type} business targeting {target_audiens}."
+  },
+  {
+    "id": "biz-96",
+    "sourceRow": 595,
+    "titleId": "Peningkatan Pengalaman Pengguna Website",
+    "titleEn": "Website User Experience Improvement",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menyusun daftar periksa peningkatan UX website untuk menaikkan konversi.",
+    "promptId": "Bertindaklah sebagai desainer UX profesional. Buatkan daftar periksa (checklist) audit pengalaman pengguna (UX) untuk website {jenis_usaha} guna mengurangi tingkat pantul (bounce rate) dan menaikkan konversi.",
+    "promptEn": "Act as a professional UX designer. Create a user experience (UX) audit checklist for a {business_type} website to reduce bounce rates and increase conversions."
+  },
+  {
+    "id": "biz-97",
+    "sourceRow": 597,
+    "titleId": "Strategi Pertumbuhan Penjualan dan Pendapatan",
+    "titleEn": "Sales and Revenue Growth Strategy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Menyusun rencana taktis peningkatan omset dan akuisisi pelanggan baru.",
+    "promptId": "Bertindaklah sebagai pakar pertumbuhan bisnis. Buatkan rencana taktis 3 langkah untuk meningkatkan omset dan pendapatan bagi bisnis {jenis_usaha} dengan anggaran pemasaran terbatas. Sertakan strategi akuisisi dan retensi.",
+    "promptEn": "Act as a growth hacking expert. Create a 3-step tactical plan to increase sales and revenue for a {business_type} business with a limited marketing budget. Include acquisition and retention strategies."
+  },
+  {
+    "id": "biz-98",
+    "sourceRow": 598,
+    "titleId": "Optimalisasi Kehadiran Online Bisnis",
+    "titleEn": "Business Online Presence Optimization",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Membuat peta jalan lengkap untuk membangun kehadiran online yang kuat.",
+    "promptId": "Bertindaklah sebagai konsultan pemasaran digital. Buatkan roadmap langkah demi langkah untuk membangun kehadiran online yang profesional bagi {jenis_usaha}, mulai dari media sosial, Google My Business, hingga website.",
+    "promptEn": "Act as a digital marketing consultant. Create a step-by-step roadmap to build a professional online presence for a {business_type}, covering social media, Google My Business, and website."
+  },
+  {
+    "id": "biz-99",
+    "sourceRow": 599,
+    "titleId": "Strategi SEO untuk Trafik Organik Website",
+    "titleEn": "SEO Strategy for Website Organic Traffic",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menyusun strategi riset kata kunci dan optimasi SEO untuk website.",
+    "promptId": "Bertindaklah sebagai spesialis SEO. Buatkan strategi optimasi SEO on-page dan daftar 5 ide topik artikel berbasis kata kunci untuk website {jenis_usaha} guna mendatangkan trafik organik dari {target_audiens}.",
+    "promptEn": "Act as an SEO specialist. Create an on-page SEO optimization strategy and a list of 5 keyword-based article topic ideas for a {business_type} website to attract organic traffic from {target_audiens}."
+  },
+  {
+    "id": "biz-100",
+    "sourceRow": 600,
+    "titleId": "Manfaat Penggunaan CMS untuk Website",
+    "titleEn": "Benefits of Using a CMS for Websites",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menyusun perbandingan dan rekomendasi sistem manajemen konten (CMS).",
+    "promptId": "Bertindaklah sebagai pengembang web profesional. Buatkan analisis perbandingan penggunaan CMS (seperti WordPress atau Shopify) untuk bisnis {jenis_usaha} beserta kelebihan utamanya dalam hal kemudahan pengelolaan konten.",
+    "promptEn": "Act as a professional web developer. Create a comparative analysis of using a CMS (like WordPress or Shopify) for a {business_type} business, highlighting its main advantages in content management ease."
+  },
+  {
+    "id": "biz-101",
+    "sourceRow": 601,
+    "titleId": "Panduan A/B Testing Performa Website",
+    "titleEn": "Website Performance A/B Testing Guide",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menyusun rancangan eksperimen A/B testing untuk optimasi konversi.",
+    "promptId": "Bertindaklah sebagai ahli Conversion Rate Optimization (CRO). Buatkan rencana uji A/B testing (A/B testing plan) untuk halaman penawaran produk {produk}, termasuk elemen apa saja yang harus diuji dan cara mengukur hasilnya.",
+    "promptEn": "Act as a Conversion Rate Optimization (CRO) expert. Create an A/B testing plan for the {product} landing page, including elements to test and how to measure results."
+  },
+  {
+    "id": "biz-102",
+    "sourceRow": 602,
+    "titleId": "Kerangka Strategi Pemasaran Komprehensif",
+    "titleEn": "Comprehensive Marketing Strategy Framework",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menyusun rencana strategi pemasaran menyeluruh dari riset hingga evaluasi.",
+    "promptId": "Bertindaklah sebagai Chief Marketing Officer (CMO). Buatkan kerangka strategi pemasaran komprehensif yang mencakupanalisis target pasar, penentuan saluran pemasaran, dan indikator keberhasilan (KPI) untuk produk {produk}.",
+    "promptEn": "Act as a Chief Marketing Officer (CMO). Create a comprehensive marketing strategy framework including target market analysis, marketing channel selection, and key performance indicators (KPIs) for {product}."
+  },
+  {
+    "id": "biz-103",
+    "sourceRow": 603,
+    "titleId": "Strategi Penjualan Lewat Media Sosial",
+    "titleEn": "Social Media Sales Strategy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Menyusun pilar konten dan skrip penjualan interaktif di media sosial.",
+    "promptId": "Bertindaklah sebagai social media strategist. Buatkan strategi pilar konten dan skrip interaksi direct message (DM) untuk mengubah pengikut media sosial menjadi pembeli produk {produk} di platform {platform}.",
+    "promptEn": "Act as a social media strategist. Create a content pillar strategy and direct message (DM) interaction script to convert social media followers into buyers of {product} on {platform}."
+  },
+  {
+    "id": "biz-104",
+    "sourceRow": 604,
+    "titleId": "Manfaat Perangkat Layanan Pelanggan",
+    "titleEn": "Customer Service Software Benefits",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menyusun evaluasi manfaat dan alur penggunaan software layanan pelanggan.",
+    "promptId": "Bertindaklah sebagai konsultan layanan pelanggan. Buatkan analisis manfaat penggunaan software customer service (helpdesk) dan susun alur SOP penanganan komplain pelanggan untuk bisnis {jenis_usaha}.",
+    "promptEn": "Act as a customer service consultant. Create an analysis of the benefits of using helpdesk software and draft a standard operating procedure (SOP) for handling customer complaints in a {business_type} business."
+  },
+  {
+    "id": "biz-105",
+    "sourceRow": 605,
+    "titleId": "Strategi Video Marketing untuk Konversi",
+    "titleEn": "Video Marketing Strategy for Conversions",
+    "category": "Konten & Kreatif",
+    "summaryId": "Membuat kerangka naskah video pendek yang menarik perhatian dan konversi.",
+    "promptId": "Bertindaklah sebagai produser video kreatif. Buatkan kerangka naskah (script outline) video promosi berdurasi 30 detik untuk {produk} dengan teknik hook yang kuat di 3 detik pertama guna meningkatkan konversi.",
+    "promptEn": "Act as a creative video producer. Create a script outline for a 30-second promotional video for {produk} featuring a strong hook in the first 3 seconds to boost conversions."
+  },
+  {
+    "id": "biz-106",
+    "sourceRow": 606,
+    "titleId": "Praktik Terbaik Pembuatan Landing Page",
+    "titleEn": "Landing Page Best Practices",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menyusun struktur salindia dan copywriting halaman penawaran yang menjual.",
+    "promptId": "Bertindaklah sebagai copywriter spesialis landing page. Buatkan kerangka struktur copywriting untuk landing page produk {produk} yang mencakup headline kuat, penawaran, social proof, dan tombol aksi (CTA).",
+    "promptEn": "Act as a landing page copywriter specialist. Create a copywriting structure framework for a {product} landing page including a strong headline, offer, social proof, and call to action (CTA) button."
+  },
+  {
+    "id": "biz-107",
+    "sourceRow": 607,
+    "titleId": "Retensi Pelanggan Melalui Email Marketing",
+    "titleEn": "Customer Retention Through Email Marketing",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menyusun program email berkala untuk mempertahankan loyalitas pelanggan.",
+    "promptId": "Bertindaklah sebagai pakar retensi pelanggan. Buatkan draf urutan email (email sequence) pasca-pembelian untuk menjaga hubungan baik dan mendorong pembelian ulang (repeat order) dari pelanggan produk {produk}.",
+    "promptEn": "Act as a customer retention expert. Create a post-purchase email sequence draft to maintain good relationships and encourage repeat orders from customers of {product}."
+  },
+  {
+    "id": "biz-108",
+    "sourceRow": 608,
+    "titleId": "Otomasi Pemasaran untuk Efisiensi Bisnis",
+    "titleEn": "Marketing Automation for Business Efficiency",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menyusun skema alur kerja otomatisasi pemasaran untuk operasional bisnis.",
+    "promptId": "Bertindaklah sebagai spesialis otomatisasi pemasaran. Buatkan rancangan alur kerja (workflow automation) untuk menyambut prospek baru, pengiriman lead magnet, hingga penawaran produk bagi bisnis {jenis_usaha}.",
+    "promptEn": "Act as a marketing automation specialist. Create a workflow automation design for welcoming new leads, delivering lead magnets, and offering products for a {business_type} business."
+  },
+  {
+    "id": "biz-109",
+    "sourceRow": 610,
+    "titleId": "Strategi Pembuatan Lead Magnet Efektif",
+    "titleEn": "Effective Lead Magnet Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Buat penawaran umpan balik yang menarik untuk mengumpulkan data prospek berkualitas tinggi.",
+    "promptId": "Bertindaklah sebagai pakar digital marketing. Buatlah draf konsep lead magnet berupa {jenis_lead_magnet} yang relevan untuk target audiens {target_audiens} guna mempromosikan produk {produk_atau_jasa}.",
+    "promptEn": "Act as a digital marketing expert. Create a draft lead magnet concept using {jenis_lead_magnet} relevant to the target audience {target_audiens} to promote the product or service {produk_atau_jasa}."
+  },
+  {
+    "id": "biz-110",
+    "sourceRow": 611,
+    "titleId": "Kerangka Webinar Pembangkit Prospek",
+    "titleEn": "Lead Generation Webinar Framework",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Rancang struktur materi webinar untuk meningkatkan kesadaran merek dan menghasilkan penjualan.",
+    "promptId": "Bertindaklah sebagai event strategist. Susunlah kerangka presentasi webinar selama 60 menit tentang {topik_webinar} untuk menggaet audiens {target_audiens} dan menutup penawaran produk {produk}.",
+    "promptEn": "Act as an event strategist. Structure a 60-minute webinar presentation outline about {topik_webinar} to engage the audience {target_audiens} and pitch the product {produk}."
+  },
+  {
+    "id": "biz-111",
+    "sourceRow": 94,
+    "titleId": "Peningkatan Keterampilan Email Profesional",
+    "titleEn": "Professional Email Communication Improvement",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Dapatkan panduan dan templat email untuk komunikasi bisnis yang lebih persuasif.",
+    "promptId": "Bertindaklah sebagai konsultan komunikasi bisnis. Berikan analisis dan draf templat email profesional untuk mengirimkan {tujuan_email} kepada {penerima} dengan nada yang sopan namun tegas.",
+    "promptEn": "Act as a business communication consultant. Provide an analysis and draft professional email template for sending {tujuan_email} to {penerima} with a polite yet firm tone."
+  },
+  {
+    "id": "biz-112",
+    "sourceRow": 95,
+    "titleId": "Pencegahan Kesalahan Umum Email Bisnis",
+    "titleEn": "Business Email Mistake Prevention",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Identifikasi dan perbaiki kesalahan umum dalam menyusun email bisnis yang penting.",
+    "promptId": "Bertindaklah sebagai ahli tata bahasa bisnis. Tinjau draf email saya berikut: {draf_email}, lalu berikan koreksi dan perbaikan agar terhindar dari salah paham dengan {penerima}.",
+    "promptEn": "Act as a business grammar expert. Review my following email draft: {draf_email}, then provide corrections and improvements to avoid misunderstandings with {penerima}."
+  },
+  {
+    "id": "biz-113",
+    "sourceRow": 96,
+    "titleId": "Penyusunan Email Singkat dan Padat",
+    "titleEn": "Clear and Concise Email Composition",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Ubah draf email yang panjang menjadi pesan singkat, padat, dan langsung pada intinya.",
+    "promptId": "Bertindaklah sebagai editor eksekutif. Ringkas dan pertegas draf email ini: {draf_panjang} agar pesan utama langsung tersampaikan kepada {penerima} tanpa mengurangi rasa hormat.",
+    "promptEn": "Act as an executive editor. Summarize and sharpen this email draft: {draf_panjang} so the main message is delivered directly to {penerima} without losing politeness."
+  },
+  {
+    "id": "biz-114",
+    "sourceRow": 98,
+    "titleId": "Penyusunan Dokumen Bisnis Efektif",
+    "titleEn": "Effective Business Document Writing",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Susun dokumen bisnis profesional dengan struktur yang jelas dan mudah dipahami stakeholder.",
+    "promptId": "Bertindaklah sebagai konsultan manajemen. Buatkan struktur penulisan dokumen {jenis_dokumen} untuk proyek {nama_proyek} yang ditujukan kepada {stakeholder}.",
+    "promptEn": "Act as a management consultant. Create a writing structure for a {jenis_dokumen} document for the project {nama_proyek} addressed to {stakeholder}."
+  },
+  {
+    "id": "biz-115",
+    "sourceRow": 99,
+    "titleId": "Peningkatan Keahlian Penulisan Bisnis",
+    "titleEn": "Business Writing Skills Enhancement",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Tingkatkan kualitas tulisan bisnis Anda agar lebih profesional dan berdampak tinggi.",
+    "promptId": "Bertindaklah sebagai pelatih penulisan profesional. Berikan 5 langkah praktis untuk meningkatkan gaya penulisan laporan {jenis_laporan} agar lebih berwibawa di hadapan {atasan_atau_klien}.",
+    "promptEn": "Act as a professional writing coach. Provide 5 practical steps to improve the writing style of a {jenis_laporan} report to be more authoritative in front of {atasan_atau_klien}."
+  },
+  {
+    "id": "biz-116",
+    "sourceRow": 100,
+    "titleId": "Teknik Penulisan Bisnis Persuasif",
+    "titleEn": "Persuasive Business Writing Techniques",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Gunakan teknik copywriting bisnis untuk meyakinkan pembaca dalam mengambil keputusan.",
+    "promptId": "Bertindaklah sebagai copywriter senior. Ubah poin-poin proposal ini: {poin_proposal} menjadi paragraf penawaran yang sangat persuasif untuk meyakinkan {target_pembaca}.",
+    "promptEn": "Act as a senior copywriter. Turn these proposal points: {poin_proposal} into a highly persuasive pitch paragraph to convince {target_pembaca}."
+  },
+  {
+    "id": "biz-117",
+    "sourceRow": 101,
+    "titleId": "Penyederhanaan Dokumen Bisnis Kompleks",
+    "titleEn": "Complex Business Document Simplification",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Ubah informasi bisnis yang rumit menjadi teks yang mudah dicerna oleh siapa saja.",
+    "promptId": "Bertindaklah sebagai technical writer. Sederhanakan teks kebijakan atau laporan berikut: {teks_kompleks} agar mudah dipahami oleh karyawan baru atau orang awam.",
+    "promptEn": "Act as a technical writer. Simplify the following policy or report text: {teks_kompleks} so it is easily understood by new employees or laypeople."
+  },
+  {
+    "id": "biz-118",
+    "sourceRow": 108,
+    "titleId": "Standar Pelayanan Pelanggan Unggul",
+    "titleEn": "Excellent Customer Service Standards",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Buat SOP pelayanan pelanggan untuk meningkatkan loyalitas dan kepuasan klien.",
+    "promptId": "Bertindaklah sebagai manajer customer experience. Buatkan daftar SOP pelayanan pelanggan untuk bisnis {jenis_bisnis} yang berfokus pada kecepatan tanggap dan kepuasan.",
+    "promptEn": "Act as a customer experience manager. Create a list of customer service SOPs for a {jenis_bisnis} business focusing on fast response and satisfaction."
+  },
+  {
+    "id": "biz-119",
+    "sourceRow": 109,
+    "titleId": "Pelatihan Keterampilan Customer Service",
+    "titleEn": "Customer Service Skill Training",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Tingkatkan kemampuan komunikasi tim layanan pelanggan dalam merespons berbagai keluhan.",
+    "promptId": "Bertindaklah sebagai trainer customer service. Buatkan panduan skrip chat untuk staf saya dalam menghadapi pertanyaan seputar {masalah_umum} dari pelanggan.",
+    "promptEn": "Act as a customer service trainer. Create a chat script guide for my staff to handle questions regarding {masalah_umum} from customers."
+  },
+  {
+    "id": "biz-120",
+    "sourceRow": 110,
+    "titleId": "Skrip Penanganan Pelanggan Sulit",
+    "titleEn": "Difficult Customer Handling Scripts",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Gunakan templat respons untuk meredakan emosi pelanggan yang marah atau kecewa.",
+    "promptId": "Bertindaklah sebagai spesialis resolusi konflik. Berikan skrip balasan chat untuk menanggapi pelanggan yang marah karena {alasan_kemarahan} dengan pendekatan yang empatik dan solutif.",
+    "promptEn": "Act as a conflict resolution specialist. Provide a chat reply script to respond to an angry customer due to {alasan_kemarahan} with an empathetic and solution-oriented approach."
+  },
+  {
+    "id": "biz-121",
+    "sourceRow": 111,
+    "titleId": "Strategi Hubungan Pelanggan Jangka Panjang",
+    "titleEn": "Long-Term Customer Relationship Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Rancang program retensi untuk membangun kedekatan emosional dengan pelanggan setia.",
+    "promptId": "Bertindaklah sebagai pakar retensi pelanggan. Rancang program loyalitas sederhana untuk merek {nama_bisnis} agar pelanggan {tipe_pelanggan} melakukan repeat order.",
+    "promptEn": "Act as a customer retention expert. Design a simple loyalty program for the brand {nama_bisnis} so that {tipe_pelanggan} customers make repeat orders."
+  },
+  {
+    "id": "biz-122",
+    "sourceRow": 198,
+    "titleId": "Penyusunan Rencana Bisnis Komprehensif",
+    "titleEn": "Comprehensive Business Plan Construction",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Buat kerangka rencana bisnis yang solid untuk menarik investor dan mitra strategis.",
+    "promptId": "Bertindaklah sebagai business consultant. Buatkan ringkasan kerangka business plan untuk ide usaha {ide_usaha} yang menyasar pasar {target_pasar}.",
+    "promptEn": "Act as a business consultant. Create a business plan framework summary for the business idea {ide_usaha} targeting the market {target_pasar}."
+  },
+  {
+    "id": "biz-123",
+    "sourceRow": 199,
+    "titleId": "Pengembangan Strategi Pertumbuhan Bisnis",
+    "titleEn": "Business Growth Strategy Development",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Temukan langkah strategis untuk mempercepat skala bisnis dalam 12 bulan ke depan.",
+    "promptId": "Bertindaklah sebagai startup growth advisor. Susunlah strategi ekspansi 3 langkah untuk bisnis {jenis_bisnis} yang ingin meningkatkan omset sebesar {persentase_target} tahun ini.",
+    "promptEn": "Act as a startup growth advisor. Outline a 3-step expansion strategy for a {jenis_bisnis} business looking to increase revenue by {persentase_target} this year."
+  },
+  {
+    "id": "biz-124",
+    "sourceRow": 200,
+    "titleId": "Proyeksi Keuangan Bisnis Sederhana",
+    "titleEn": "Simple Business Financial Forecasting",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Buat estimasi arus kas dan proyeksi pendapatan untuk perencanaan keuangan usaha.",
+    "promptId": "Bertindaklah sebagai CFO paruh waktu. Buatkan estimasi tabel proyeksi keuangan sederhana selama 1 tahun untuk bisnis {jenis_bisnis} dengan modal awal {modal_awal}.",
+    "promptEn": "Act as a part-time CFO. Create a simple 1-year financial projection table estimate for a {jenis_bisnis} business with an initial capital of {modal_awal}."
+  },
+  {
+    "id": "biz-125",
+    "sourceRow": 201,
+    "titleId": "Rencana Aksi Pemasaran dan Penjualan",
+    "titleEn": "Marketing and Sales Action Plan",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Rancang strategi pemasaran terpadu untuk mencapai target penjualan bulanan.",
+    "promptId": "Bertindaklah sebagai VP of Marketing. Buatkan rencana aksi pemasaran bulanan menggunakan saluran {saluran_pemasaran} untuk menjual produk {produk} kepada {target_audiens}.",
+    "promptEn": "Act as a VP of Marketing. Create a monthly marketing action plan using {saluran_pemasaran} channels to sell the product {produk} to {target_audiens}."
+  },
+  {
+    "id": "biz-126",
+    "sourceRow": 203,
+    "titleId": "Manajemen Risiko dan Mitigasi Bisnis",
+    "titleEn": "Business Risk Management and Mitigation",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Identifikasi potensi risiko operasional dan tentukan langkah pencegahannya secara tepat.",
+    "promptId": "Bertindaklah sebagai risk management officer. Analisis 3 potensi risiko utama dalam menjalankan usaha {jenis_usaha} beserta rencana mitigasi daruratnya.",
+    "promptEn": "Act as a risk management officer. Analyze the 3 main potential risks in running a {jenis_usaha} business along with their emergency mitigation plans."
+  },
+  {
+    "id": "biz-127",
+    "sourceRow": 204,
+    "titleId": "Rencana Mitigasi Risiko Bisnis",
+    "titleEn": "Business Risk Management Plan",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Hasilkan matriks analisis risiko operasional dan langkah mitigasinya secara komprehensif.",
+    "promptId": "Bertindaklah sebagai manajer risiko berpengalaman. Buatkan rencana manajemen risiko lengkap beserta matriks probabilitas, dampak, dan strategi mitigasi untuk {jenis_usaha} yang menghadapi tantangan {tantangan_bisnis}.",
+    "promptEn": "Act as an experienced risk manager. Create a comprehensive risk management plan with probability, impact matrices, and mitigation strategies for a {jenis_usaha} facing {tantangan_bisnis}."
+  },
+  {
+    "id": "biz-128",
+    "sourceRow": 205,
+    "titleId": "Strategi Mitigasi Risiko Tempat Kerja",
+    "titleEn": "Workplace Risk Mitigation Strategies",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Susun daftar protokol pencegahan dan mitigasi risiko operasional harian di tempat kerja.",
+    "promptId": "Bertindaklah sebagai konsultan K3 dan manajemen operasional. Susun daftar langkah-langkah praktis dan SOP untuk memitigasi risiko keselamatan serta operasional harian di {jenis_usaha}.",
+    "promptEn": "Act as an operations and safety consultant. Draft a list of practical steps and SOPs to mitigate daily workplace safety and operational risks for {jenis_usaha}."
+  },
+  {
+    "id": "biz-129",
+    "sourceRow": 206,
+    "titleId": "Rencana Tanggap Darurat Perusahaan",
+    "titleEn": "Emergency Response Plan",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Dapatkan draf protokol tanggap darurat dan alur komunikasi krisis untuk perusahaan.",
+    "promptId": "Bertindaklah sebagai ahli manajemen krisis. Buatkan draf rencana tanggap darurat langkah-demi-langkah beserta alur komunikasi krisis yang harus diikuti oleh seluruh staf di {jenis_usaha}.",
+    "promptEn": "Act as a crisis management expert. Create a step-by-step emergency response plan including crisis communication flows for all staff at {jenis_usaha}."
+  },
+  {
+    "id": "biz-130",
+    "sourceRow": 208,
+    "titleId": "Strategi Pertumbuhan Bisnis",
+    "titleEn": "Business Growth Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Susun strategi ekspansi bisnis dan taktik peningkatan omzet secara terstruktur.",
+    "promptId": "Bertindaklah sebagai konsultan bisnis senior. Buatkan strategi pertumbuhan bisnis jangka panjang yang mencakup taktik akuisisi, retensi, dan optimalisasi pendapatan untuk {jenis_usaha}.",
+    "promptEn": "Act as a senior business consultant. Create a long-term business growth strategy including acquisition, retention, and revenue optimization tactics for {jenis_usaha}."
+  },
+  {
+    "id": "biz-131",
+    "sourceRow": 209,
+    "titleId": "Strategi Akuisisi Pelanggan Baru",
+    "titleEn": "New Customer Acquisition Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Dapatkan daftar saluran dan taktik jitu untuk menarik prospek dan klien baru.",
+    "promptId": "Bertindaklah sebagai pakar _growth hacking_. Susun daftar saluran pemasaran dan taktik konversi yang paling efektif untuk menemukan dan memikat {target_audiens} bagi {jenis_usaha}.",
+    "promptEn": "Act as a growth hacking expert. Outline the most effective marketing channels and conversion tactics to find and attract {target_audiens} for {jenis_usaha}."
+  },
+  {
+    "id": "biz-132",
+    "sourceRow": 210,
+    "titleId": "Strategi Ekspansi Pasar Baru",
+    "titleEn": "New Market Expansion Strategy",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Rancang kerangka riset dan langkah strategis untuk memasuki segmen pasar baru.",
+    "promptId": "Bertindaklah sebagai analis strategi pasar. Buatkan rencana ekspansi pasar langkah demi langkah beserta analisis potensi kendala untuk {jenis_usaha} yang ingin merambah segmen {pasar_baru}.",
+    "promptEn": "Act as a market strategy analyst. Create a step-by-step market expansion plan including barrier analysis for {jenis_usaha} looking to enter the {pasar_baru} market."
+  },
+  {
+    "id": "biz-133",
+    "sourceRow": 211,
+    "titleId": "Rencana Pengembangan Bisnis",
+    "titleEn": "Business Development Plan",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Susun dokumen roadmap pengembangan bisnis komprehensif untuk kuartal mendatang.",
+    "promptId": "Bertindaklah sebagai Direktur Pengembangan Bisnis. Buatkan draf rencana pengembangan bisnis (_bizdev plan_) kuartalan yang mencakup target kemitraan, metrik kesuksesan, dan eksekusi untuk {jenis_usaha}.",
+    "promptEn": "Act as a Business Development Director. Draft a quarterly business development plan including partnership targets, success metrics, and execution steps for {jenis_usaha}."
+  },
+  {
+    "id": "biz-134",
+    "sourceRow": 223,
+    "titleId": "Praktik Terbaik Perencanaan Keuangan",
+    "titleEn": "Financial Planning Best Practices",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Dapatkan panduan tata kelola dan praktik terbaik perencanaan keuangan kantor.",
+    "promptId": "Bertindaklah sebagai kepala keuangan (_CFO_). Susun panduan praktik terbaik perencanaan dan pengelolaan keuangan operasional untuk {jenis_usaha}.",
+    "promptEn": "Act as a CFO. Outline best practices for financial planning and operational budget management tailored for {jenis_usaha}."
+  },
+  {
+    "id": "biz-135",
+    "sourceRow": 224,
+    "titleId": "Anggaran Pengeluaran Kantor",
+    "titleEn": "Office Expense Budgeting",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Buat kerangka alokasi anggaran operasional kantor yang efisien dan optimal.",
+    "promptId": "Bertindaklah sebagai akuntan perusahaan. Buatkan tabel alokasi anggaran dan strategi pemangkasan biaya yang efisien untuk operasional kantor {jenis_usaha}.",
+    "promptEn": "Act as a corporate accountant. Create an allocation table and cost-cutting strategy to optimize office expenses for {jenis_usaha}."
+  },
+  {
+    "id": "biz-136",
+    "sourceRow": 225,
+    "titleId": "Model Proyeksi Keuangan",
+    "titleEn": "Financial Forecasting Model",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Susun kerangka kerja prediksi keuangan dan analisis arus kas operasional kantor.",
+    "promptId": "Bertindaklah sebagai analis keuangan. Buatkan panduan dan rumus dasar untuk melakukan proyeksi arus kas serta estimasi pendapatan bulanan yang akurat bagi {jenis_usaha}.",
+    "promptEn": "Act as a financial analyst. Create a framework and formula guide for accurate cash flow forecasting and monthly revenue estimation for {jenis_usaha}."
+  },
+  {
+    "id": "biz-137",
+    "sourceRow": 226,
+    "titleId": "Rencana Keuangan Selaras Tujuan Bisnis",
+    "titleEn": "Goal-Aligned Financial Plan",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Rancang cetak biru keuangan yang mendukung pencapaian target strategis perusahaan.",
+    "promptId": "Bertindaklah sebagai konsultan keuangan strategis. Buatkan draf rencana keuangan yang selaras dengan target tahunan {tujuan_bisnis} untuk diterapkan pada {jenis_usaha}.",
+    "promptEn": "Act as a strategic financial consultant. Draft a financial plan aligned with the annual goals of {tujuan_bisnis} to be implemented in {jenis_usaha}."
+  },
+  {
+    "id": "biz-138",
+    "sourceRow": 323,
+    "titleId": "Praktik Terbaik Manajemen Rapat",
+    "titleEn": "Meeting Management Best Practices",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Dapatkan daftar SOP dan aturan praktis untuk membuat rapat kantor lebih efektif.",
+    "promptId": "Bertindaklah sebagai manajer operasional dan produktivitas. Susun pedoman dan praktik terbaik manajemen rapat agar lebih terstruktur dan hemat waktu untuk tim di {jenis_usaha}.",
+    "promptEn": "Act as an operations and productivity manager. Outline guidelines and best practices for structured and time-efficient meetings for the team at {jenis_usaha}."
+  },
+  {
+    "id": "biz-139",
+    "sourceRow": 324,
+    "titleId": "Pembuatan Agenda & Jadwal Rapat",
+    "titleEn": "Meeting Agenda & Schedule Creator",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Hasilkan template agenda rapat lengkap dengan alokasi waktu dan tujuan spesifik.",
+    "promptId": "Bertindaklah sebagai sekretaris perusahaan atau fasilitator rapat. Buatkan template agenda dan alokasi waktu per topik untuk rapat dengan topik {topik_rapat} berdurasi {durasi_rapat}.",
+    "promptEn": "Act as a corporate secretary or meeting facilitator. Create a detailed agenda template with time allocations per topic for a meeting regarding {topik_rapat} lasting {durasi_rapat}."
+  },
+  {
+    "id": "biz-140",
+    "sourceRow": 325,
+    "titleId": "Strategi Peningkatan Produktivitas Rapat",
+    "titleEn": "Meeting Productivity Improvement Strategy",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Dapatkan taktik actionable untuk menghilangkan rapat yang tidak produktif.",
+    "promptId": "Bertindaklah sebagai pelatih efisiensi kerja. Berikan daftar strategi konkret untuk meningkatkan produktivitas, mengurangi durasi, dan memastikan tindak lanjut yang jelas dari setiap rapat di {jenis_usaha}.",
+    "promptEn": "Act as a work efficiency coach. Provide a list of concrete strategies to boost productivity, reduce duration, and ensure clear action items from every meeting at {jenis_usaha}."
+  }
+]
