@@ -18,6 +18,7 @@ import {
   Home,
   Lock,
   LogOut,
+  Megaphone,
   Menu,
   MessageSquareQuote,
   Package,
@@ -32,6 +33,7 @@ import { AuthModal, type AuthMode, type MemberUser } from './components/AuthModa
 import { CatalogItemModal } from './components/CatalogItemModal';
 import { CoursesView, lessonKey } from './components/CoursesView';
 import { FloatingWhatsAppContact } from './components/FloatingWhatsAppContact';
+import { HooksView } from './components/HooksView';
 import { IntroView } from './components/IntroView';
 import { ProductsView, type SelectedProductSection } from './components/ProductsView';
 import { PromptsView } from './components/PromptsView';
@@ -77,6 +79,7 @@ type NavTab =
   | 'intro'
   | 'products'
   | 'prompts'
+  | 'hooks'
   | 'explore'
   | 'learning'
   | 'account'
@@ -88,6 +91,7 @@ const PATH_BY_TAB: Record<NavTab, string> = {
   intro: '/',
   products: '/produk-digital',
   prompts: '/pustaka-prompt',
+  hooks: '/bank-hook',
   explore: '/jelajahi-kelas',
   learning: '/pembelajaran-saya',
   account: '/akun-saya',
@@ -100,6 +104,7 @@ function getInitialTab(): NavTab {
   const path = window.location.pathname.replace(/\/+$/, '');
   if (path === '/produk-digital') return 'products';
   if (path === '/pustaka-prompt') return 'prompts';
+  if (path === '/bank-hook') return 'hooks';
   if (path === '/jelajahi-kelas') return 'explore';
   if (path === '/pembelajaran-saya') return 'learning';
   if (path === '/akun-saya') return 'account';
@@ -282,6 +287,7 @@ export default function App() {
 
   const [productQuery, setProductQuery] = useState(getInitialProductQuery);
   const [promptQuery, setPromptQuery] = useState('');
+  const [hookQuery, setHookQuery] = useState('');
   const [courseQuery, setCourseQuery] = useState('');
 
   const [selectedCourseId, setSelectedCourseId] = useState<string | null>(null);
@@ -671,7 +677,9 @@ export default function App() {
           : `Produk Digital · ${activeCategoryLabel}`
       : activeTab === 'prompts'
         ? 'Pustaka Prompt AI'
-        : activeTab === 'explore'
+        : activeTab === 'hooks'
+          ? 'Bank Hook & Script'
+          : activeTab === 'explore'
           ? 'Jelajahi Kelas'
           : activeTab === 'learning'
             ? 'Pembelajaran Saya'
@@ -735,13 +743,27 @@ export default function App() {
 
     if (activeTab === 'prompts') {
       applyPageSeo({
-        title: 'Pustaka Prompt AI & Bank Hook Konten UMKM — Mesin Digital',
+        title: 'Pustaka Prompt AI UMKM & Kreator — Mesin Digital',
         description:
-          '309 prompt AI terkurasi dan 68 template hook, headline & mini-script konten siap pakai dalam Bahasa Indonesia & Inggris untuk bisnis UMKM, TikTok, IG, Ads, dan kreator.',
+          '309 prompt AI terkurasi Bahasa Indonesia & Inggris siap salin untuk bisnis UMKM, SEO praktis, akuntansi, penjualan high-ticket, pemasaran, penulisan kreatif, edukasi, dan web development.',
         canonicalPath: '/pustaka-prompt',
         breadcrumbs: [
           { name: 'Beranda', path: '/' },
           { name: 'Pustaka Prompt AI', path: '/pustaka-prompt' },
+        ],
+      });
+      return;
+    }
+
+    if (activeTab === 'hooks') {
+      applyPageSeo({
+        title: 'Bank Hook & Script Konten UMKM — Mesin Digital',
+        description:
+          '68 template hook pembuka, mini-script video 30 detik, dan arahan visual dalam 8 formula copywriting terkurasi untuk TikTok, Instagram Reels, Ads, dan WhatsApp.',
+        canonicalPath: '/bank-hook',
+        breadcrumbs: [
+          { name: 'Beranda', path: '/' },
+          { name: 'Bank Hook & Script', path: '/bank-hook' },
         ],
       });
       return;
@@ -813,22 +835,29 @@ export default function App() {
 
   const isProductsContext = activeTab === 'products';
   const isPromptsContext = activeTab === 'prompts';
+  const isHooksContext = activeTab === 'hooks';
   const searchValue = isProductsContext
     ? productQuery
     : isPromptsContext
       ? promptQuery
-      : courseQuery;
+      : isHooksContext
+        ? hookQuery
+        : courseQuery;
   const searchPlaceholder = isProductsContext
     ? 'Cari produk, tools, eCourse Download...'
     : isPromptsContext
-      ? 'Cari prompt AI, hook, topik...'
-      : 'Cari kelas...';
+      ? 'Cari prompt AI, peran, topik...'
+      : isHooksContext
+        ? 'Cari hook, formula, atau contoh...'
+        : 'Cari kelas...';
 
   function handleSearchChange(value: string) {
     if (isProductsContext) {
       setProductQuery(value);
     } else if (isPromptsContext) {
       setPromptQuery(value);
+    } else if (isHooksContext) {
+      setHookQuery(value);
     } else {
       setCourseQuery(value);
       if (activeTab !== 'explore' || selectedCourseId) {
@@ -853,6 +882,7 @@ export default function App() {
     { id: 'explore', label: 'Jelajahi Kelas', icon: Compass },
     { id: 'products', label: 'Produk Digital', icon: Package },
     { id: 'prompts', label: 'Pustaka Prompt AI', icon: MessageSquareQuote },
+    { id: 'hooks', label: 'Bank Hook & Script', icon: Megaphone },
     { id: 'learning', label: 'Pembelajaran Saya', icon: GraduationCap },
   ];
 
@@ -1422,6 +1452,14 @@ export default function App() {
               query={promptQuery}
               onQueryChange={setPromptQuery}
               onNavigateProducts={() => navigateTo('products', null, null, 'ai')}
+            />
+          )}
+
+          {activeTab === 'hooks' && (
+            <HooksView
+              query={hookQuery}
+              onQueryChange={setHookQuery}
+              onNavigatePrompts={() => navigateTo('prompts')}
             />
           )}
 
