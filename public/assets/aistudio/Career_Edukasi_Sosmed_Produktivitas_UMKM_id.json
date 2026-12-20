@@ -1,0 +1,502 @@
+[
+  {
+    "id": "career-61",
+    "sourceRow": 121,
+    "titleId": "Tutor Interaktif dengan Kuis Evaluasi",
+    "titleEn": "Interactive Tutor with Quiz Evaluation",
+    "category": "Edukasi & Riset",
+    "summaryId": "Belajar topik apa pun secara bertahap dilengkapi kuis uji pemahaman tanpa langsung membocorkan jawaban.",
+    "promptId": "Bertindaklah sebagai Tutor Privat yang sabar dan sistematis. Ajarkan saya topik {topik_belajar} untuk tingkat {level_pemahaman} dengan penjelasan sederhana dan contoh nyata sehari-hari. Setelah penjelasan selesai, berikan 5 soal kuis evaluasi tanpa menampilkan kunci jawabannya terlebih dahulu. Tunggu jawaban saya, lalu nilai dan berikan pembahasan untuk setiap nomor.",
+    "promptEn": "Act as a patient and systematic Private Tutor. Teach me about {learning_topic} at a {skill_level} level using clear explanations and real-world examples. At the end of the lesson, give me a 5-question quiz without revealing the answers first. Wait for my responses, then grade each answer and explain any mistakes."
+  },
+  {
+    "id": "career-62",
+    "sourceRow": 124,
+    "titleId": "Ringkasan Peristiwa Sejarah & Konteks",
+    "titleEn": "Historical Event Summary & Context",
+    "category": "Edukasi & Riset",
+    "summaryId": "Merangkum peristiwa sejarah secara runtut lengkap dengan latar belakang, tokoh kunci, dan dampaknya.",
+    "promptId": "Bertindaklah sebagai Sejarawan dan Penulis Edukasi. Buatkan ringkasan kronologis yang akurat mengenai {peristiwa_sejarah}. Output harus mencakup: latar belakang penyebab, urutan waktu kejadian penting, tokoh-tokoh utama beserta perannya, serta dampak jangka panjangnya hingga masa kini dalam bahasa yang mudah dipahami untuk {audiens_pembaca}.",
+    "promptEn": "Act as a Historian and Educational Writer. Provide an accurate chronological summary of {historical_event}. The output must cover its background causes, timeline of key moments, major figures and their roles, and its long-term impact today, written clearly for {target_audience}."
+  },
+  {
+    "id": "career-63",
+    "sourceRow": 125,
+    "titleId": "Panduan Memecahkan Masalah Bertahap",
+    "titleEn": "Step-by-Step Problem Solving Walkthrough",
+    "category": "Edukasi & Riset",
+    "summaryId": "Membongkar soal atau studi kasus rumit menjadi langkah penyelesaian logis yang mudah diikuti.",
+    "promptId": "Bertindaklah sebagai Mentor Akademik dan Analis Masalah. Berikan contoh cara menyelesaikan permasalahan berikut secara bertahap: {rumusan_masalah}. Uraikan setiap langkah mulai dari identifikasi informasi yang diketahui, metode/rumus yang dipilih, proses pengerjaan, pengecekan hasil akhir, hingga 1 latihan serupa untuk saya coba sendiri.",
+    "promptEn": "Act as an Academic Mentor and Problem Analyst. Walk through a step-by-step solution for this problem: {problem_statement}. Break down each stage: identifying known facts, selecting the method or formula, executing the solution, verifying the final answer, and providing 1 similar practice problem."
+  },
+  {
+    "id": "career-64",
+    "sourceRow": 131,
+    "titleId": "Teknik Penguatan Daya Ingat untuk Ujian",
+    "titleEn": "Exam Memory & Recall Techniques",
+    "category": "Edukasi & Riset",
+    "summaryId": "Daftar strategi belajar efektif agar materi ujian lebih cepat nempel dan tidak mudah lupa.",
+    "promptId": "Bertindaklah sebagai Pakar Psikologi Belajar. Berikan 10 strategi berbasis riset untuk meningkatkan daya ingat dan kemampuan mengingat kembali (active recall) saat belajar {mata_pelajaran_atau_materi} menjelang ujian dalam {sisa_waktu_persiapan}. Sertakan cara praktik singkat untuk tiap teknik agar langsung bisa diterapkan hari ini.",
+    "promptEn": "Act as a Learning Psychology Expert. Suggest 10 evidence-based strategies to improve memory and active recall while studying {subject_or_topic} with {prep_timeframe} left before an exam. Include a brief actionable instruction for each technique so it can be applied immediately."
+  },
+  {
+    "id": "career-65",
+    "sourceRow": 134,
+    "titleId": "Identifikasi Gaya Belajar Siswa & Tim",
+    "titleEn": "Identifying Learning Styles & Adaptations",
+    "category": "Edukasi & Riset",
+    "summaryId": "Memahami perbedaan preferensi belajar dan cara menyesuaikan metode penyampaian materi.",
+    "promptId": "Bertindaklah sebagai Konsultan Desain Pembelajaran. Jelaskan perbedaan preferensi belajar (visual, auditori, membaca/menulis, dan kinestetik) untuk {kelompok_peserta}. Output harus mencakup: ciri-ciri yang mudah dikenali, contoh aktivitas belajar yang paling cocok, serta tips bagi pengajar saat menyampaikan materi {topik_materi}.",
+    "promptEn": "Act as a Learning Design Consultant. Explain how to recognize visual, auditory, reading/writing, and kinesthetic learning preferences among {learner_group}. Output must include observable cues, suitable learning activities, and practical delivery tips when teaching {subject_topic}."
+  },
+  {
+    "id": "career-66",
+    "sourceRow": 137,
+    "titleId": "Kerangka Tesis & Rumusan Masalah Riset",
+    "titleEn": "Research Thesis Statement & Outline",
+    "category": "Edukasi & Riset",
+    "summaryId": "Membantu menyusun pernyataan tesis yang tajam dan kerangka penulisan karya ilmiah atau makalah.",
+    "promptId": "Bertindaklah sebagai Pembimbing Riset Akademik. Bantu saya menyusun pernyataan tesis (thesis statement) yang kuat dan fokus untuk topik penelitian {topik_riset} dengan sudut pandang {fokus_analisis}. Sertakan 3 alternatif pernyataan tesis, rumusan pertanyaan penelitian, serta kerangka bab pembahasan yang logis dan runtut.",
+    "promptEn": "Act as an Academic Research Advisor. Help me craft a focused, defensible thesis statement for {research_topic} concentrating on {analysis_angle}. Provide 3 alternative thesis statements, core research questions, and a logical section-by-section outline."
+  },
+  {
+    "id": "career-67",
+    "sourceRow": 138,
+    "titleId": "Rancangan Asesmen Formatif vs Sumatif",
+    "titleEn": "Formative vs Summative Assessment Design",
+    "category": "Edukasi & Riset",
+    "summaryId": "Menyusun kombinasi evaluasi proses dan evaluasi akhir yang tepat untuk mengukur pemahaman.",
+    "promptId": "Bertindaklah sebagai Spesialis Evaluasi Pendidikan. Jelaskan perbedaan penerapan asesmen formatif dan sumatif untuk kelas {jenjang_atau_kelas} pada materi {topik_pelajaran}. Buatkan tabel perbandingan berisi 3 contoh instrumen formatif selama pembelajaran dan 2 contoh asesmen sumatif di akhir unit beserta indikator keberhasilannya.",
+    "promptEn": "Act as an Educational Assessment Specialist. Design a balanced mix of formative and summative assessments for a {grade_or_level} course covering {lesson_topic}. Output a comparison table with 3 formative check-ins during instruction and 2 summative assessments with clear success criteria."
+  },
+  {
+    "id": "career-68",
+    "sourceRow": 142,
+    "titleId": "Desain Kelas Blended Learning",
+    "titleEn": "Blended Learning Class Design",
+    "category": "Edukasi & Riset",
+    "summaryId": "Merancang perpaduan belajar tatap muka dan online agar peserta tetap aktif dan tidak jenuh.",
+    "promptId": "Bertindaklah sebagai Instructional Designer. Rancang struktur pembelajaran campuran (blended learning) untuk pelatihan atau mata pelajaran {nama_kursus} berdurasi {durasi_total}. Pisahkan secara jelas porsi kegiatan daring mandiri (asinkronus), sesi diskusi tatap muka/live, alat bantu digital yang dibutuhkan, dan cara memantau keterlibatan peserta.",
+    "promptEn": "Act as an Instructional Designer. Build a blended learning plan for {course_name} lasting {total_duration}. Clearly split asynchronous online modules, live/in-person interactive sessions, recommended digital tools, and participation tracking methods."
+  },
+  {
+    "id": "career-69",
+    "sourceRow": 151,
+    "titleId": "Strategi Mengajar Berpikir Kritis",
+    "titleEn": "Critical Thinking Teaching Strategies",
+    "category": "Edukasi & Riset",
+    "summaryId": "Metode dan pertanyaan pemantik untuk melatih siswa atau peserta menganalisis informasi secara kritis.",
+    "promptId": "Bertindaklah sebagai Dosen Pedagogi dan Fasilitator Diskusi. Susun 6 strategi praktis untuk melatih keterampilan berpikir kritis pada {kelompok_siswa} saat membahas topik {topik_bahasan}. Untuk setiap strategi, berikan contoh pertanyaan pemantik tingkat tinggi (HOTS) dan panduan memfasilitasi diskusinya.",
+    "promptEn": "Act as a Pedagogy Lecturer and Discussion Facilitator. Provide 6 practical strategies to cultivate critical thinking among {student_group} while exploring {discussion_topic}. Include sample higher-order guiding questions and moderation tips for each strategy."
+  },
+  {
+    "id": "career-70",
+    "sourceRow": 361,
+    "titleId": "Indikator Data Pemantauan Progres Belajar",
+    "titleEn": "Student Progress Monitoring Metrics",
+    "category": "Edukasi & Riset",
+    "summaryId": "Menentukan 5 jenis data penting yang perlu dikumpulkan guru atau mentor untuk memantau perkembangan.",
+    "promptId": "Bertindaklah sebagai Koordinator Kurikulum. Buat daftar 5 jenis data utama yang harus dikumpulkan pengajar untuk memantau perkembangan belajar peserta pada mata pelajaran {mata_pelajaran}. Sertakan cara pencatatan yang ringan, frekuensi pengumpulan data, dan tindakan lanjutan jika ditemukan peserta yang tertinggal.",
+    "promptEn": "Act as a Curriculum Coordinator. List 5 essential types of data instructors should collect to monitor learner progress in {subject_name}. For each data type, specify a lightweight tracking method, collection frequency, and follow-up intervention steps."
+  },
+  {
+    "id": "career-71",
+    "sourceRow": 362,
+    "titleId": "Generator Kuis Pilihan Ganda & Pembahasan",
+    "titleEn": "Multiple-Choice Quiz Generator",
+    "category": "Edukasi & Riset",
+    "summaryId": "Membuat soal pilihan ganda yang menguji pemahaman konsep lengkap dengan kunci jawaban dan alasan.",
+    "promptId": "Bertindaklah sebagai Penyusun Soal Profesional. Buatlah {jumlah_soal} soal pilihan ganda (opsi A–D) untuk mengukur pemahaman peserta tingkat {jenjang_pendidikan} terhadap konsep {konsep_materi}. Buat pengecoh yang masuk akal, hindari jebakan bahasa, lalu sertakan tabel kunci jawaban dan penjelasan singkat di bagian paling bawah.",
+    "promptEn": "Act as a Professional Test Writer. Create {question_count} multiple-choice questions (A–D) to evaluate {education_level} learners on {concept_being_taught}. Use plausible distractors and append a concise answer key with explanations at the end."
+  },
+  {
+    "id": "career-72",
+    "sourceRow": 365,
+    "titleId": "Rencana Perbaikan Nilai & Performa Belajar",
+    "titleEn": "Student Performance Improvement Plan",
+    "category": "Edukasi & Riset",
+    "summaryId": "Menyusun langkah aksi spesifik bagi siswa atau peserta yang mengalami kesulitan di satu topik.",
+    "promptId": "Bertindaklah sebagai Konselor Akademik. Seorang peserta mengalami kendala pada {mata_pelajaran_atau_tugas} dengan tantangan utama: {kendala_spesifik}. Susun daftar langkah perbaikan yang spesifik, realistis, dan terukur selama {durasi_minggu} minggu lengkap dengan target mingguan dan kebiasaan belajar harian.",
+    "promptEn": "Act as an Academic Counselor. A learner is struggling with {subject_or_task}, specifically facing {specific_challenge}. Generate a specific, realistic, and measurable {weeks_duration}-week improvement plan with weekly milestones and daily study habits."
+  },
+  {
+    "id": "career-73",
+    "sourceRow": 366,
+    "titleId": "RPP / Outline Modul Ajar Terstruktur",
+    "titleEn": "Structured Lesson Plan Outline",
+    "category": "Edukasi & Riset",
+    "summaryId": "Merancang kerangka sesi mengajar lengkap dari tujuan belajar, ice breaking, aktivitas inti, hingga evaluasi.",
+    "promptId": "Bertindaklah sebagai Pengembang Modul Ajar. Buatlah rencana pelaksanaan pembelajaran (RPP/outline sesi) berdurasi {durasi_menit} menit untuk topik {konsep_materi} pada tingkat {jenjang_siswa}. Wajib mencakup: tujuan pembelajaran terukur, pemantik pembuka, aktivitas inti kreatif, indikator keberhasilan, dan penutup reflektif.",
+    "promptEn": "Act as a Curriculum & Lesson Planner. Create a {duration_minutes}-minute lesson outline covering {concept_being_taught} for {grade_level} learners. Include measurable learning objectives, an engaging warm-up, creative core activities, success criteria, and a reflective wrap-up."
+  },
+  {
+    "id": "career-74",
+    "sourceRow": 367,
+    "titleId": "Strategi Pembelajaran Berdiferensiasi",
+    "titleEn": "Differentiated Teaching Strategies",
+    "category": "Edukasi & Riset",
+    "summaryId": "Lima metode mengajar untuk merangkul peserta dengan kecepatan dan tingkat kemampuan yang berbeda.",
+    "promptId": "Bertindaklah sebagai Guru Senior Inklusif. Susun 5 strategi pengajaran berdiferensiasi saat mengajarkan {konsep_materi} di kelas yang memiliki peserta dengan kemampuan beragam (pemula, menengah, mahir). Untuk setiap strategi, jelaskan penyesuaian konten, proses, dan hasil tugasnya.",
+    "promptEn": "Act as an Inclusive Master Educator. Create 5 differentiated teaching strategies for teaching {concept_being_taught} to a mixed-ability group (beginner, intermediate, advanced). Specify how to adapt content, process, and final outputs for each tier."
+  },
+  {
+    "id": "career-75",
+    "sourceRow": 368,
+    "titleId": "Ide Aktivitas Kelas Interaktif & Seru",
+    "titleEn": "Interactive Classroom Activity Ideas",
+    "category": "Edukasi & Riset",
+    "summaryId": "Kumpulan permainan dan aktivitas diskusi agar kelas tatap muka maupun Zoom terasa hidup.",
+    "promptId": "Bertindaklah sebagai Fasilitator Pembelajaran Aktif. Buatkan daftar 6 ide aktivitas kelas atau workshop interaktif untuk materi {konsep_materi} dengan jumlah peserta sekitar {jumlah_peserta} orang dalam format {format_kelas}. Sertakan durasi, alat sederhana yang diperlukan, dan instruksi langkah demi langkah.",
+    "promptEn": "Act as an Active Learning Facilitator. Brainstorm 6 interactive classroom or workshop activities for {concept_being_taught} suited for roughly {group_size} participants in a {class_format} setting. Include duration, simple materials needed, and step-by-step instructions."
+  },
+  {
+    "id": "career-76",
+    "sourceRow": 369,
+    "titleId": "Rubrik Penilaian Esai & Tugas Menulis",
+    "titleEn": "Writing Assessment Rubric Builder",
+    "category": "Edukasi & Riset",
+    "summaryId": "Menyusun skema penilaian objektif dalam bentuk tabel agar pemberian nilai tugas lebih adil dan konsisten.",
+    "promptId": "Bertindaklah sebagai Spesialis Penilaian Akademik. Buatlah rubrik penilaian dalam format tabel untuk mengevaluasi tugas menulis/esai mengenai {topik_tugas}. Gunakan 4 kriteria penilaian utama (pemahaman konsep, struktur argumen, bukti pendukung, dan tata bahasa) dengan 4 tingkat skor (Kurang, Cukup, Baik, Sangat Baik) beserta deskripsi spesifik tiap level.",
+    "promptEn": "Act as an Academic Grading Specialist. Design a scoring rubric table to evaluate student essays or written assignments on {assignment_topic}. Include 4 core criteria (conceptual accuracy, structure, supporting evidence, and language mechanics) across 4 performance tiers with clear descriptors."
+  },
+  {
+    "id": "career-77",
+    "sourceRow": 380,
+    "titleId": "Ide Proyek Praktik (Project-Based Learning)",
+    "titleEn": "Project-Based Learning Blueprint",
+    "category": "Edukasi & Riset",
+    "summaryId": "Mengubah materi teori menjadi proyek nyata yang menghasilkan portofolio bagi peserta didik.",
+    "promptId": "Bertindaklah sebagai Mentor Project-Based Learning. Rancang 3 ide proyek praktik nyata yang dapat dikerjakan oleh {tingkat_peserta} untuk menguasai materi {topik_pembelajaran}. Untuk setiap proyek, jelaskan masalah dunia nyata yang dipecahkan, hasil akhir yang dibuat, estimasi waktu, dan peran kelompok.",
+    "promptEn": "Act as a Project-Based Learning Designer. Propose 3 hands-on real-world project ideas for {learner_level} learners to master {learning_topic}. Specify the real problem addressed, final deliverable, estimated timeline, and suggested team roles."
+  },
+  {
+    "id": "career-78",
+    "sourceRow": 389,
+    "titleId": "Panduan Komunikasi Guru dengan Orang Tua",
+    "titleEn": "Parent-Teacher Communication Template",
+    "category": "Edukasi & Riset",
+    "summaryId": "Menyusun pesan profesional dan empatik untuk mengabarkan perkembangan belajar kepada wali murid.",
+    "promptId": "Bertindaklah sebagai Guru Wali Kelas yang hangat dan profesional. Bantu saya menulis pesan {saluran_komunikasi} kepada orang tua/wali murid mengenai perkembangan belajar {nama_atau_inisial_siswa} pada aspek {isu_atau_pencapaian}. Awali dengan hal positif, sampaikan fakta secara empatik tanpa menyalahkan, lalu ajak kerja sama langkah praktis di rumah.",
+    "promptEn": "Act as a warm, professional Homeroom Teacher. Draft a {communication_channel} message to a parent regarding {student_name}'s progress on {achievement_or_concern}. Start with a positive observation, state facts empathetically without blame, and suggest collaborative next steps at home."
+  },
+  {
+    "id": "career-79",
+    "sourceRow": 89,
+    "titleId": "Skrip Video Edukasi 2 Menit (Explainer)",
+    "titleEn": "2-Minute Explainer Video Script",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menulis naskah video edukasi singkat lengkap dengan hook pembuka, narasi, dan arahan visual.",
+    "promptId": "Bertindaklah sebagai Scriptwriter Video Edukasi. Tulis naskah video explainer berdurasi sekitar 2 menit mengenai {topik_edukasi} untuk audiens {target_penonton}. Gunakan format tabel 3 kolom: Waktu (detik), Narasi Voice-Over yang santai namun informatif, dan Arahan Visual/Teks Layar.",
+    "promptEn": "Act as an Explainer Video Scriptwriter. Write a 2-minute explainer video script about {educational_topic} tailored for {target_audience}. Present the output in a 3-column table: Timestamp, conversational Voice-Over narration, and Visual/On-Screen Text cues."
+  },
+  {
+    "id": "career-80",
+    "sourceRow": 90,
+    "titleId": "Skrip Video Materi 5 Menit (Deep Dive)",
+    "titleEn": "5-Minute Educational Video Script",
+    "category": "Konten & Kreatif",
+    "summaryId": "Struktur naskah video YouTube atau kelas mini 5 menit yang rapi dan menjaga retensi penonton.",
+    "promptId": "Bertindaklah sebagai Produser Konten YouTube Edukasi. Susun naskah video berdurasi 5 menit tentang {topik_materi} bagi {target_penonton}. Bagi naskah menjadi: Hook 15 detik pertama, gambaran manfaat, 3 poin pembahasan utama dengan contoh kasus Indonesia, rangkuman cepat, dan ajakan bertindak (CTA) di akhir.",
+    "promptEn": "Act as an Educational YouTube Producer. Create a 5-minute video script covering {subject_topic} for {target_audience}. Structure it into a 15-second hook, viewer payoff promise, 3 core teaching sections with relatable examples, a quick recap, and a clear closing CTA."
+  },
+  {
+    "id": "career-81",
+    "sourceRow": 91,
+    "titleId": "Skrip Video Promosi Produk 3 Menit",
+    "titleEn": "3-Minute Product Promo Video Script",
+    "category": "Konten & Kreatif",
+    "summaryId": "Naskah video promosi produk atau jasa yang persuasif tanpa terasa memaksa.",
+    "promptId": "Bertindaklah sebagai Creative Director Iklan Digital. Buatkan skrip video promosi berdurasi maksimal 3 menit untuk memperkenalkan {nama_produk_atau_jasa} dengan keunggulan utama {fitur_unggulan} bagi {target_pembeli}. Gunakan alur masalah → solusi → demo singkat → bukti/testimoni → penawaran {promo_atau_harga} → CTA.",
+    "promptEn": "Act as a Digital Ad Creative Director. Write a persuasive 3-minute promotional video script introducing {product_or_service}, highlighting {key_benefits} for {target_customer}. Follow the Problem → Solution → Quick Demo → Social Proof → Offer ({offer_details}) → CTA flow."
+  },
+  {
+    "id": "career-82",
+    "sourceRow": 92,
+    "titleId": "Skrip Video Animasi / Voice-Over Singkat",
+    "titleEn": "Short Animated Video Script",
+    "category": "Konten & Kreatif",
+    "summaryId": "Merancang naskah video animasi atau motion graphic yang mudah diproduksi dengan alur visual jelas.",
+    "promptId": "Bertindaklah sebagai Penulis Naskah Motion Graphic. Kembangkan skrip video animasi berdurasi {durasi_menit} menit mengenai manfaat {topik_atau_produk} untuk {audiens_utama}. Berikan deskripsi singkat setiap adegan animasi, dialog narator, serta efek suara atau perubahan teks layar agar mudah dieksekusi editor.",
+    "promptEn": "Act as a Motion Graphics Scriptwriter. Develop a {duration_minutes}-minute animated video script explaining the benefits of {topic_or_product} for {target_audience}. Include concise scene-by-scene animation descriptions, voice-over narration, and SFX/text overlay notes."
+  },
+  {
+    "id": "career-83",
+    "sourceRow": 240,
+    "titleId": "Generator Thread X / Utas Edukasi",
+    "titleEn": "Educational Social Thread Generator",
+    "category": "Konten & Kreatif",
+    "summaryId": "Mengubah satu ide atau artikel panjang menjadi utas 8 bagian yang padat dan mudah dibagikan.",
+    "promptId": "Bertindaklah sebagai Ghostwriter Media Sosial. Ubah topik {topik_konten} menjadi sebuah utas (thread) berisi 8 bagian yang engaging untuk audiens {target_audiens}. Bagian 1 harus berupa hook yang kuat untuk menghentikan scroll, bagian 2–7 memuat poin praktis dengan bahasa ringkas, dan bagian 8 berupa ringkasan serta CTA mengajak interaksi.",
+    "promptEn": "Act as a Social Media Ghostwriter. Turn {content_topic} into an engaging 8-post thread tailored for {target_audience}. Post 1 must feature a scroll-stopping hook, posts 2–7 should deliver concise actionable points, and post 8 must summarize and drive comments or shares."
+  },
+  {
+    "id": "career-84",
+    "sourceRow": 244,
+    "titleId": "Penulisan Studi Kasus Pertumbuhan Akun",
+    "titleEn": "Social Growth Case Study Writer",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menyusun cerita studi kasus pertumbuhan media sosial yang kredibel untuk portofolio atau promosi jasa.",
+    "promptId": "Bertindaklah sebagai Strategis Media Sosial & Copywriter. Susun studi kasus yang rapi berdasarkan data berikut: bisnis {jenis_bisnis}, kondisi awal {kondisi_awal}, strategi yang diterapkan {strategi_utama}, dan hasil setelah {durasi_periode}: {hasil_pencapaian}. Sajikan dalam format Tantangan → Strategi → Eksekusi → Hasil → Pelajaran Utama.",
+    "promptEn": "Act as a Social Media Strategist & Copywriter. Write a crisp case study using these facts: {business_type}, starting state {initial_state}, actions taken {core_strategy}, and outcome after {timeframe}: {results_achieved}. Structure as Challenge → Strategy → Execution → Results → Key Takeaways."
+  },
+  {
+    "id": "career-85",
+    "sourceRow": 246,
+    "titleId": "Riset & Pengelompokan Hashtag Konten",
+    "titleEn": "Strategic Hashtag Research & Grouping",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menyusun kombinasi hashtag niche, komunitas, dan lokasi agar jangkauan konten lebih tepat sasaran.",
+    "promptId": "Bertindaklah sebagai Social Media Specialist. Buatkan rekomendasi 3 set hashtag (masing-masing 8–10 hashtag) untuk konten {jenis_konten} dari bisnis {niche_bisnis} di platform {platform_sosmed} area {kota_atau_target}. Kelompokkan tiap set menjadi hashtag luas, hashtag niche spesifik, dan hashtag pembeli/lokal.",
+    "promptEn": "Act as a Social Media Specialist. Create 3 curated hashtag sets (8–10 tags each) for {content_type} in the {business_niche} space on {social_platform} targeting {city_or_region}. Group tags into broad discovery, niche relevance, and local/buyer-intent categories."
+  },
+  {
+    "id": "career-86",
+    "sourceRow": 249,
+    "titleId": "Strategi Optimasi Algoritma & Reach Organik",
+    "titleEn": "Organic Reach & Algorithm Playbook",
+    "category": "Konten & Kreatif",
+    "summaryId": "Panduan praktis menyesuaikan format konten dan jam interaksi agar lebih disukai algoritma platform.",
+    "promptId": "Bertindaklah sebagai Konsultan Algoritma Media Sosial. Analisis dan susun panduan praktis untuk meningkatkan jangkauan organik akun {jenis_akun} di {platform_sosmed} dengan target {target_audiens}. Fokuskan saran pada sinyal interaksi utama (save, share, watch time), variasi format konten mingguan, dan evaluasi penyebab konten sepi views.",
+    "promptEn": "Act as a Social Media Algorithm Consultant. Build a practical playbook to boost organic reach for a {account_type} page on {social_platform} targeting {target_audience}. Focus on primary engagement signals (saves, shares, watch time), weekly format mix, and diagnosing low-performing posts."
+  },
+  {
+    "id": "career-87",
+    "sourceRow": 256,
+    "titleId": "Kerangka KPI & Evaluasi Kampanye Sosmed",
+    "titleEn": "Social Campaign KPI & Audit Framework",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menentukan metrik keberhasilan yang tepat agar evaluasi promosi tidak hanya terpaku pada jumlah likes.",
+    "promptId": "Bertindaklah sebagai Digital Marketing Analyst. Susun kerangka evaluasi dan KPI untuk kampanye media sosial bertema {nama_kampanye} dengan tujuan utama {tujuan_kampanye} di platform {platform_sosmed}. Buat tabel berisi metrik utama, definisi singkat, alasan penting, target acuan realistis, dan langkah perbaikan bila angkanya di bawah target.",
+    "promptEn": "Act as a Digital Marketing Analyst. Build a KPI measurement framework for a social media campaign focused on {campaign_name} with the primary goal of {campaign_goal} on {social_platform}. Present a table listing key metrics, definitions, relevance, realistic benchmarks, and optimization actions."
+  },
+  {
+    "id": "career-88",
+    "sourceRow": 262,
+    "titleId": "Panduan Manajemen Reputasi & Krisis Sosmed",
+    "titleEn": "Social Reputation & Crisis Response Guide",
+    "category": "Konten & Kreatif",
+    "summaryId": "SOP cepat menghadapi komentar negatif atau keluhan viral agar kepercayaan pelanggan tetap terjaga.",
+    "promptId": "Bertindaklah sebagai Konsultan PR & Manajemen Reputasi Digital. Bisnis {jenis_bisnis} sedang menghadapi situasi: {situasi_keluhan}. Susun panduan respons cepat yang mencakup: prinsip nada komunikasi, draf balasan komentar publik yang tenang dan solutif, draf pesan DM/WA lanjutan, serta langkah pencegahan agar tidak terulang.",
+    "promptEn": "Act as a Digital PR & Reputation Consultant. A {business_type} is facing the following situation: {complaint_or_crisis}. Draft a response guide covering communication tone, a calm public reply template, a private DM/follow-up script, and preventive measures."
+  },
+  {
+    "id": "career-89",
+    "sourceRow": 263,
+    "titleId": "Strategi Membangun Komunitas Loyal Online",
+    "titleEn": "Online Community Building Strategy",
+    "category": "Konten & Kreatif",
+    "summaryId": "Merancang ritual interaksi dan program anggota untuk mengubah followers pasif menjadi komunitas aktif.",
+    "promptId": "Bertindaklah sebagai Community Manager. Rancang strategi membangun dan merawat komunitas online yang aktif untuk brand {nama_brand} di bidang {niche_bisnis} menggunakan kanal {kanal_komunitas}. Sertakan pilar topik diskusi mingguan, 5 ide pertanyaan/polling pemicu obrolan, dan cara mengapresiasi anggota aktif.",
+    "promptEn": "Act as a Community Manager. Design a strategy to build and nurture an active online community for {brand_name} in {business_niche} hosted on {community_channel}. Include weekly discussion themes, 5 conversation-starter prompts, and member recognition ideas."
+  },
+  {
+    "id": "career-90",
+    "sourceRow": 279,
+    "titleId": "Adaptasi Tren TikTok/Reels ke Niche Bisnis",
+    "titleEn": "Short-Video Trend Adaptation for Business",
+    "category": "Konten & Kreatif",
+    "summaryId": "Mengubah tren audio atau format viral menjadi ide konten yang tetap nyambung dengan produk jualan.",
+    "promptId": "Bertindaklah sebagai Kreator & Strategis TikTok/Reels. Berikan 8 ide konten video pendek berdurasi 15–30 detik yang mengadaptasi gaya tren populer untuk bisnis {jenis_bisnis} dengan produk unggulan {produk_utama}. Setiap ide harus mencantumkan: konsep singkat, kalimat hook 3 detik pertama, sudut pengambilan gambar, dan jembatan halus ke produk.",
+    "promptEn": "Act as a Short-Form Video Strategist. Generate 8 TikTok/Reels video ideas (15–30s) adapting trending formats for a {business_type} selling {hero_product}. Include the core concept, 3-second opening hook, shot idea, and a natural product tie-in for each."
+  },
+  {
+    "id": "career-91",
+    "sourceRow": 281,
+    "titleId": "Rencana Pertumbuhan Follower TikTok 30 Hari",
+    "titleEn": "30-Day TikTok Growth Action Plan",
+    "category": "Konten & Kreatif",
+    "summaryId": "Jadwal dan pilar konten terukur selama satu bulan untuk membangun audiens organik yang tertarget.",
+    "promptId": "Bertindaklah sebagai Growth Coach TikTok. Buatkan rencana pertumbuhan akun TikTok selama 30 hari untuk kreator/UMKM di niche {niche_konten} dengan waktu produksi {waktu_tersedia_per_hari}. Rinci proporsi pilar konten (edukasi, hiburan/relatable, bukti sosial, jualan), target frekuensi unggah, dan checklist evaluasi mingguan.",
+    "promptEn": "Act as a TikTok Growth Coach. Create a realistic 30-day TikTok growth plan for a creator or small business in {content_niche} with {daily_time_budget} available per day. Break down content pillar ratios, posting cadence, and a weekly review checklist."
+  },
+  {
+    "id": "career-92",
+    "sourceRow": 284,
+    "titleId": "Checklist Editing & Retensi Video Pendek",
+    "titleEn": "Short-Video Editing & Retention Checklist",
+    "category": "Konten & Kreatif",
+    "summaryId": "Panduan teknis pemotongan klip, teks layar, dan ritme audio agar video tidak cepat di-skip.",
+    "promptId": "Bertindaklah sebagai Video Editor TikTok & Reels Senior. Susun panduan dan checklist editing khusus untuk video {jenis_video} agar retensi penonton tetap tinggi. Bahas pengaturan potongan klip (jump cut), penempatan subtitle yang aman dari tombol aplikasi, level musik latar vs vokal, dan trik visual perubahan tiap 3–4 detik.",
+    "promptEn": "Act as a Senior Short-Form Video Editor. Build an editing guide and retention checklist for {video_type} videos. Cover pacing/jump cuts, safe-zone subtitle placement, background music vs voice-over balancing, and visual pattern interrupts every 3–4 seconds."
+  },
+  {
+    "id": "career-93",
+    "sourceRow": 288,
+    "titleId": "Proposal Kolaborasi Kreator & Brand Lokal",
+    "titleEn": "Creator & Brand Collaboration Pitch",
+    "category": "Konten & Kreatif",
+    "summaryId": "Draf pesan penawaran kerja sama endorsement atau afiliasi yang rapi dan meyakinkan.",
+    "promptId": "Bertindaklah sebagai Talent & Partnership Manager. Buatkan draf pesan penawaran kolaborasi melalui {saluran_kontak} dari {peran_pengirim} kepada {target_partner} di bidang {niche_industri}. Jelaskan kesesuaian audiens, 2 opsi bentuk kerja sama yang menguntungkan kedua pihak, dan CTA singkat untuk menjadwalkan diskusi.",
+    "promptEn": "Act as a Creator Partnerships Manager. Draft a concise collaboration pitch for {outreach_channel} sent by {sender_role} to {target_partner} in the {industry_niche} space. Highlight audience overlap, 2 win-win collaboration ideas, and a low-friction call to action."
+  },
+  {
+    "id": "career-94",
+    "sourceRow": 415,
+    "titleId": "Prompt Desain Logo Minimalis (AI Image)",
+    "titleEn": "Minimalist Logo Concept Prompt Builder",
+    "category": "Konten & Kreatif",
+    "summaryId": "Meracik deskripsi prompt visual yang presisi untuk membuat konsep logo bersih di alat AI gambar.",
+    "promptId": "Bertindaklah sebagai Brand Identity Designer & Prompt Engineer Visual. Buatkan 3 variasi prompt AI Image (dalam Bahasa Inggris yang siap tempel) untuk menghasilkan konsep logo minimalis dan modern bagi brand {nama_brand} di bidang {bidang_usaha}. Sertakan elemen simbol {elemen_ikon}, palet warna {palet_warna}, latar putih bersih, gaya vektor datar tanpa teks rumit.",
+    "promptEn": "Act as a Brand Identity Designer & Visual Prompt Engineer. Write 3 ready-to-use AI image generation prompts for a clean, minimalist logo concept for {brand_name} in {industry_sector}. Incorporate {symbol_element}, color palette {color_palette}, flat vector style on a solid background, without cluttered text."
+  },
+  {
+    "id": "career-95",
+    "sourceRow": 421,
+    "titleId": "Konsep Seri Ilustrasi & Visual Kampanye",
+    "titleEn": "Cohesive Illustration Series Concept",
+    "category": "Konten & Kreatif",
+    "summaryId": "Membangun arah gaya visual yang konsisten untuk carousel, kemasan, atau halaman web bisnis.",
+    "promptId": "Bertindaklah sebagai Art Director. Rancang konsep untuk seri berisi {jumlah_visual} ilustrasi atau aset visual yang saling terhubung bagi kampanye {tema_kampanye} milik {jenis_brand}. Tentukan gaya artistik, komposisi pencahayaan, konsistensi warna, serta rincian subjek untuk setiap gambar dalam seri tersebut.",
+    "promptEn": "Act as an Art Director. Develop a cohesive concept for a series of {visual_count} illustrations supporting {campaign_theme} for {brand_type}. Define the art style, lighting mood, color consistency rules, and brief subject description for each piece in the series."
+  },
+  {
+    "id": "career-96",
+    "sourceRow": 188,
+    "titleId": "Draf Surat Rekomendasi Kerja Profesional",
+    "titleEn": "Professional Recommendation Letter Draft",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Menyusun surat rekomendasi yang spesifik dan kredibel sesuai posisi tujuan dan pencapaian kandidat.",
+    "promptId": "Bertindaklah sebagai HR Manager Profesional. Berdasarkan ringkasan pengalaman kandidat berikut: {ringkasan_pencapaian} dan deskripsi posisi tujuan: {posisi_tujuan}, buatkan draf surat rekomendasi kerja formal dalam Bahasa {bahasa_surat}. Tonjolkan karakter kerja, contoh kontribusi terukur, dan penutup yang meyakinkan.",
+    "promptEn": "Act as a Senior HR Manager. Using the candidate summary {candidate_highlights} and target role {target_role}, draft a credible professional recommendation letter. Highlight work ethic, measurable contributions, and a strong closing endorsement."
+  },
+  {
+    "id": "career-97",
+    "sourceRow": 198,
+    "titleId": "Penyusunan Agenda Rapat Tim Efektif",
+    "titleEn": "Focused Team Meeting Agenda Builder",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Membuat susunan rapat berdurasi ketat lengkap dengan alokasi waktu dan daftar keputusan yang diharapkan.",
+    "promptId": "Bertindaklah sebagai Project Manager. Buatkan agenda rapat tim yang efisien berdurasi {durasi_menit} menit untuk membahas topik: {info_rapat}. Cantumkan tujuan utama rapat, pembagian waktu per topik, penanggung jawab (PIC) diskusi, dokumen yang perlu disiapkan sebelumnya, serta template ringkasan tindak lanjut (action items).",
+    "promptEn": "Act as a Project Manager. Create a focused {duration_minutes}-minute meeting agenda covering {meeting_topic}. Include the meeting objective, time-boxed talking points, discussion owners, pre-read materials, and a closing action-item template."
+  },
+  {
+    "id": "career-98",
+    "sourceRow": 199,
+    "titleId": "Email Komunikasi Perubahan Jadwal ke Klien",
+    "titleEn": "Project Timeline Delay Client Email",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Menyampaikan penyesuaian deadline secara jujur, sopan, dan menjaga kepercayaan klien.",
+    "promptId": "Bertindaklah sebagai Account Manager Profesional. Buatkan draf email atau pesan WhatsApp formal kepada klien {nama_klien} untuk menginformasikan penyesuaian jadwal proyek {nama_proyek} dari {jadwal_lama} menjadi {jadwal_baru} karena {alasan_jujur}. Jaga nada bertanggung jawab, sampaikan langkah mitigasi, dan pastikan kualitas akhir tetap terjaga.",
+    "promptEn": "Act as a Professional Account Manager. Draft a tactful email to client {client_name} announcing a timeline adjustment on {project_name} from {old_deadline} to {new_deadline} due to {brief_reason}. Keep an accountable tone, outline mitigation steps, and reaffirm quality commitment."
+  },
+  {
+    "id": "career-99",
+    "sourceRow": 476,
+    "titleId": "Jadwal Harian Produktif (Time-Blocking)",
+    "titleEn": "Daily Time-Blocked Schedule Planner",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Menata prioritas kerja harian ke dalam blok waktu realistis lengkap dengan jam fokus dan istirahat.",
+    "promptId": "Bertindaklah sebagai Productivity Coach. Bantu saya menyusun jadwal harian berbasis time-blocking dari jam {jam_mulai} hingga {jam_selesai} untuk menyelesaikan prioritas berikut: {daftar_tugas}. Tempatkan tugas paling berat di jam fokus puncak, sisipkan jeda istirahat singkat, waktu balas pesan, serta slot cadangan untuk hal tak terduga.",
+    "promptEn": "Act as a Productivity Coach. Organize a realistic time-blocked daily schedule from {start_time} to {end_time} covering these priorities: {task_list}. Place deep work in peak-focus hours and include short breaks, email/chat windows, and buffer time."
+  },
+  {
+    "id": "career-100",
+    "sourceRow": 491,
+    "titleId": "Skrip & Argumen Negosiasi Gaji atau Promosi",
+    "titleEn": "Salary & Promotion Negotiation Script",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Menyiapkan poin pencapaian dan skrip percakapan yang percaya diri saat mengajukan kenaikan gaji.",
+    "promptId": "Bertindaklah sebagai Career Coach Senior. Bantu saya menyiapkan argumen dan skrip percakapan negosiasi kenaikan gaji/promosi untuk posisi {posisi_saat_ini} menuju target {target_gaji_atau_jabatan}, dengan bukti pencapaian: {daftar_pencapaian}. Berikan struktur pembukaan, cara merespons alasan keterbatasan anggaran, dan alternatif benefit non-gaji.",
+    "promptEn": "Act as a Senior Career Coach. Help me prepare arguments and a confident conversation script to negotiate a raise or promotion from {current_role} toward {target_comp_or_role}, supported by these achievements: {key_achievements}. Include responses to budget pushback and non-salary alternatives."
+  },
+  {
+    "id": "career-101",
+    "sourceRow": 503,
+    "titleId": "Kalender Konten Bulanan Siap Eksekusi",
+    "titleEn": "Monthly Content Calendar Blueprint",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Merencanakan ide, format, dan jadwal posting selama 4 minggu dalam format tabel yang rapi.",
+    "promptId": "Bertindaklah sebagai Content Strategist. Susun kalender konten 4 minggu ({jumlah_post_per_minggu} posting/minggu) untuk bisnis/akun {nama_atau_niche} dengan tujuan {tujuan_konten} di platform {platform_utama}. Sajikan dalam tabel berisi: Minggu/Hari, Pilar Konten, Format, Ide Topik/Hook, dan CTA utama.",
+    "promptEn": "Act as a Content Strategist. Build a 4-week content calendar ({posts_per_week} posts/week) for {brand_or_niche} focused on {primary_goal} on {main_platform}. Output a table containing Day, Content Pillar, Format, Topic/Hook Idea, and Primary CTA."
+  },
+  {
+    "id": "career-102",
+    "sourceRow": 514,
+    "titleId": "Jadwal Belajar Ujian atau Sertifikasi",
+    "titleEn": "Structured Exam & Certification Study Plan",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Membagi silabus padat menjadi target mingguan yang realistis di sela aktivitas kerja atau kuliah.",
+    "promptId": "Bertindaklah sebagai Konsultan Perencanaan Studi. Susun jadwal belajar terarah untuk persiapan {nama_ujian_atau_sertifikasi} yang akan berlangsung dalam {jumlah_minggu} minggu ke depan, dengan waktu luang {jam_per_hari} jam per hari. Seimbangkan porsi pemahaman materi baru, latihan soal, dan jadwal evaluasi mingguan.",
+    "promptEn": "Act as a Study Planning Consultant. Design a structured study schedule for {exam_or_certification} taking place in {weeks_remaining} weeks with {daily_hours} hours available per day. Balance new concept learning, practice tests, and weekly review checkpoints."
+  },
+  {
+    "id": "career-103",
+    "sourceRow": 525,
+    "titleId": "Struktur Portofolio Kerja & Freelancer",
+    "titleEn": "Freelancer & Career Portfolio Structure",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Menata proyek dan studi kasus agar calon klien atau perekrut langsung paham nilai kerjamu.",
+    "promptId": "Bertindaklah sebagai Portfolio Strategist. Susun kerangka portofolio yang meyakinkan untuk seorang {profesi_atau_bidang} yang ingin menarik {target_klien_atau_perusahaan}. Jelaskan susunan halaman/slide utama, cara menulis deskripsi proyek menggunakan formula Masalah → Proses → Hasil, dan elemen CTA yang mendorong kontak.",
+    "promptEn": "Act as a Portfolio Strategist. Outline a compelling portfolio structure for a {profession_or_field} aiming to attract {target_clients_or_employers}. Specify key sections, how to write case studies with a Problem → Process → Outcome frame, and effective contact CTAs."
+  },
+  {
+    "id": "career-104",
+    "sourceRow": 529,
+    "titleId": "Optimasi CV ATS-Friendly Berbasis Pencapaian",
+    "titleEn": "ATS-Friendly Resume Optimizer",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Mengubah daftar tugas harian di CV menjadi poin pencapaian terukur yang mudah dibaca HRD dan ATS.",
+    "promptId": "Bertindaklah sebagai Recruitment Specialist & CV Writer. Perbaiki dan susun ulang ringkasan profil serta poin pengalaman kerja saya untuk melamar posisi {posisi_tujuan} berdasarkan draf berikut: {isi_pengalaman}. Ubah kalimat pasif menjadi poin berbasis aksi dan angka dampak, serta cantumkan kata kunci ATS yang relevan.",
+    "promptEn": "Act as a Recruitment Specialist & Resume Writer. Rewrite and optimize my professional summary and experience bullets for a {target_role} application based on this draft: {experience_draft}. Convert passive duties into action-led, metric-backed achievements with relevant ATS keywords."
+  },
+  {
+    "id": "career-105",
+    "sourceRow": 372,
+    "titleId": "Penonjolan Kompetensi Unik CV Pendidik & Mentor",
+    "titleEn": "Educator & Trainer Resume Differentiators",
+    "category": "Karier & Produktivitas",
+    "summaryId": "Daftar 10 kualitas dan pencapaian unik untuk memperkuat CV guru, dosen, atau trainer.",
+    "promptId": "Bertindaklah sebagai Konsultan Karier Pendidikan. Berikan 10 kualitas dan contoh kalimat pencapaian unik yang layak dimasukkan ke dalam CV seorang {peran_pendidik} dengan spesialisasi {bidang_ajar} agar menonjol dibanding pelamar lain. Gunakan kata kerja kuat dan indikator hasil nyata.",
+    "promptEn": "Act as an Education Career Consultant. Suggest 10 standout qualities and sample achievement bullets tailored for a {educator_role} specializing in {teaching_field}. Focus on strong action verbs and tangible learner outcomes."
+  },
+  {
+    "id": "career-106",
+    "sourceRow": 192,
+    "titleId": "Analisis Tren, Peluang & Pesaing Industri",
+    "titleEn": "Industry Trend & Competitor Analysis",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Memetakan kondisi pasar terkini, tantangan utama, daftar pemain kunci, dan celah peluang UMKM.",
+    "promptId": "Bertindaklah sebagai Analis Bisnis Senior. Lakukan analisis menyeluruh mengenai kondisi terkini industri {nama_industri} di pasar {wilayah_pasar}. Uraikan: tren utama yang sedang berkembang, tantangan terbesar, peluang yang masih terbuka bagi pemain baru/UMKM, serta peta pemain kunci beserta kelebihan dan kelemahan umumnya.",
+    "promptEn": "Act as a Senior Business Analyst. Analyze the current state of the {industry_name} industry in {target_market}. Cover emerging trends, primary challenges, underserved opportunities for small businesses, and key players with brief strengths and weaknesses."
+  },
+  {
+    "id": "career-107",
+    "sourceRow": 193,
+    "titleId": "Review & Evaluasi Tools Software untuk UMKM",
+    "titleEn": "SME Software & Tool Evaluation",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menilai kelayakan suatu aplikasi atau layanan digital sebelum bisnis mengeluarkan biaya langganan.",
+    "promptId": "Bertindaklah sebagai Konsultan Transformasi Digital UMKM. Berikan ulasan objektif terhadap tools/software {nama_software} apabila digunakan oleh bisnis {deskripsi_bisnis}. Sajikan fitur paling relevan, kelebihan, keterbatasan, kurva belajar tim, pertimbangan biaya vs manfaat, serta 2 alternatif yang sebanding.",
+    "promptEn": "Act as an SME Digital Transformation Consultant. Provide an objective evaluation of {software_or_tool} for a business described as: {business_description}. Cover relevant features, pros, limitations, learning curve, cost-benefit ratio, and 2 comparable alternatives."
+  },
+  {
+    "id": "career-108",
+    "sourceRow": 195,
+    "titleId": "Pemetaan Opsi Pendanaan Usaha Kecil",
+    "titleEn": "Small Business Financing Options Guide",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Membandingkan jalur modal seperti bootstrapping, KUR/pinjaman bank, hibah, hingga kemitraan.",
+    "promptId": "Bertindaklah sebagai Penasihat Keuangan Usaha Kecil. Susun panduan praktis mengenai opsi pendanaan yang sesuai untuk {jenis_usaha} pada tahap {tahap_bisnis} dengan kebutuhan modal sekitar {nominal_modal}. Bandingkan opsi (modal sendiri, pinjaman usaha/bank, program hibah/pemerintah, dan investor/mitra) dari sisi syarat, risiko, dan kesiapan dokumen.",
+    "promptEn": "Act as a Small Business Financial Advisor. Outline suitable financing options for a {business_type} at the {business_stage} stage seeking approximately {funding_amount}. Compare bootstrapping, bank loans, grants, and equity/partner funding by eligibility, risk, and required documents."
+  },
+  {
+    "id": "career-109",
+    "sourceRow": 196,
+    "titleId": "Panduan Pengelolaan Kas & Anggaran UMKM",
+    "titleEn": "Small Business Cash Flow & Budget Guide",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Kerangka disiplin arus kas, pemisahan rekening, dana cadangan, dan kesiapan kewajiban pajak usaha.",
+    "promptId": "Bertindaklah sebagai Konsultan Keuangan UMKM. Buatkan panduan pengelolaan keuangan praktis untuk {jenis_usaha} dengan kisaran omzet {omzet_bulanan}. Bahas aturan pemisahan rekening pribadi dan usaha, alokasi pos anggaran bulanan, cara menjaga kelancaran arus kas (cash flow), dan daftar catatan dasar yang memudahkan pelaporan pajak.",
+    "promptEn": "Act as an SME Finance Consultant. Build a practical financial management guide for a {business_type} with around {monthly_revenue} in revenue. Cover separating personal and business accounts, monthly budget allocation, cash flow stability practices, and basic records needed for tax compliance."
+  },
+  {
+    "id": "career-110",
+    "sourceRow": 202,
+    "titleId": "Kerangka Pitch Deck untuk Investor / Mitra",
+    "titleEn": "Investor Pitch Deck Outline",
+    "category": "Bisnis & Pemasaran",
+    "summaryId": "Menyusun struktur 10 slide presentasi bisnis yang ringkas, meyakinkan, dan berorientasi angka.",
+    "promptId": "Bertindaklah sebagai Startup & Business Pitch Advisor. Bantu saya menyusun kerangka presentasi (pitch deck) 10 slide untuk calon investor/mitra dengan topik bisnis: {topik_presentasi}. Untuk setiap slide, jelaskan pesan utama yang harus ditangkap audiens, poin isi maksimal 3 bullet, serta data pendukung yang perlu saya tampilkan.",
+    "promptEn": "Act as a Business Pitch Advisor. Help me structure a crisp 10-slide investor/partner pitch deck for {presentation_topic}. For each slide, outline the core takeaway, up to 3 concise bullets, and recommended supporting metrics or visuals."
+  }
+]

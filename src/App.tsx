@@ -745,7 +745,7 @@ export default function App() {
       applyPageSeo({
         title: 'Pustaka Prompt AI UMKM & Kreator — Mesin Digital',
         description:
-          '309 prompt AI terkurasi Bahasa Indonesia & Inggris siap salin untuk bisnis UMKM, SEO praktis, akuntansi, penjualan high-ticket, pemasaran, penulisan kreatif, edukasi, dan web development.',
+          '359 prompt AI terkurasi Bahasa Indonesia & Inggris siap salin untuk bisnis UMKM, SEO praktis, akuntansi, penjualan high-ticket, pemasaran, media sosial, TikTok, edukasi, produktivitas karier, dan web development.',
         canonicalPath: '/pustaka-prompt',
         breadcrumbs: [
           { name: 'Beranda', path: '/' },
