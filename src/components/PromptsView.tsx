@@ -223,7 +223,7 @@ export function PromptsView({
       {/* Maroon & Gold Hero Banner */}
       <section
         aria-labelledby="prompt-hero-title"
-        className="relative overflow-hidden rounded-[18px] border border-[#6e1b22] bg-[#570d14] px-6 py-5 text-white shadow-sm sm:px-8 sm:py-6"
+        className="relative overflow-hidden rounded-[18px] border border-[#6e1b22] bg-[#570d14] px-4 py-4 text-white shadow-sm sm:px-8 sm:py-6"
         style={{
           backgroundImage:
             'radial-gradient(circle at 88% 18%, rgba(214, 132, 46, 0.36) 0%, rgba(114, 22, 29, 0.28) 44%, rgba(68, 8, 14, 0.96) 85%)',
@@ -324,7 +324,7 @@ export function PromptsView({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="relative flex h-10 min-w-[220px] flex-1 items-center rounded-full border border-[#e6dbc8] bg-white px-3.5 sm:flex-initial dark:border-[#3b2328] dark:bg-[#1b1114]">
+            <div className="relative flex h-10 w-full min-w-0 items-center rounded-full border border-[#e6dbc8] bg-white px-3.5 sm:w-auto sm:min-w-[220px] sm:flex-initial dark:border-[#3b2328] dark:bg-[#1b1114]">
               <Search className="h-3.5 w-3.5 shrink-0 text-[#6e5357] dark:text-[#cbb7ba]" />
               <input
                 type="search"
@@ -407,7 +407,7 @@ export function PromptsView({
         <div
           role="tablist"
           aria-label="Filter kategori prompt"
-          className="flex flex-wrap items-center gap-2"
+          className="no-scrollbar -mx-4 flex flex-nowrap items-center gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0"
         >
           {PROMPT_CATEGORIES.map((cat) => {
             const isSelected = selectedCategory === cat;
@@ -641,9 +641,9 @@ export function PromptsView({
           onClick={(e) => {
             if (e.target === e.currentTarget) setActivePrompt(null);
           }}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#1f060a]/65 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-50 flex items-end justify-center bg-[#1f060a]/65 p-0 backdrop-blur-xs sm:items-center sm:p-4"
         >
-          <div className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#e6dbc8] bg-white p-6 shadow-xl dark:border-[#3b2328] dark:bg-[#1b1114]">
+          <div className="max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-[24px] border border-[#e6dbc8] bg-white p-4 pb-[calc(16px+env(safe-area-inset-bottom))] shadow-xl sm:rounded-2xl sm:p-6 dark:border-[#3b2328] dark:bg-[#1b1114]">
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="text-xs font-semibold text-[#9a7414] dark:text-[#e5bc5b]">

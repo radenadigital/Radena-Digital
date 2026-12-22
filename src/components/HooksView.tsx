@@ -30,7 +30,7 @@ export function HooksView({
       {/* Maroon & Gold Hero Banner */}
       <section
         aria-labelledby="hook-hero-title"
-        className="relative overflow-hidden rounded-[18px] border border-[#6e1b22] bg-[#570d14] px-6 py-5 text-white shadow-sm sm:px-8 sm:py-6"
+        className="relative overflow-hidden rounded-[18px] border border-[#6e1b22] bg-[#570d14] px-4 py-4 text-white shadow-sm sm:px-8 sm:py-6"
         style={{
           backgroundImage:
             'radial-gradient(circle at 88% 18%, rgba(214, 132, 46, 0.36) 0%, rgba(114, 22, 29, 0.28) 44%, rgba(68, 8, 14, 0.96) 85%)',
@@ -122,7 +122,7 @@ export function HooksView({
             Mau kembangkan hook ini jadi naskah panjang pakai AI?
           </h3>
           <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
-            Padukan dengan 401 prompt siap salin di Pustaka Prompt AI untuk membuat variasi skrip, caption, hingga strategi kampanye iklan.
+            Padukan dengan 427 prompt siap salin di Pustaka Prompt AI untuk membuat variasi skrip, caption, hingga strategi kampanye iklan.
           </p>
         </div>
         <button

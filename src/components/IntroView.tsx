@@ -28,6 +28,7 @@ import {
   PenTool,
   Phone,
   Send,
+  Smartphone,
   Sparkles,
   Star,
   Store,
@@ -72,6 +73,7 @@ export interface IntroViewProps {
   onOpenHelp: () => void;
   onOpenDisclaimer: () => void;
   onOpenTraktir: () => void;
+  onOpenInstall?: () => void;
 }
 
 const COMPANY_PROFILE = {
@@ -705,6 +707,7 @@ export function IntroView({
   onOpenHelp,
   onOpenDisclaimer,
   onOpenTraktir,
+  onOpenInstall,
 }: IntroViewProps) {
   // Header state
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -1084,6 +1087,23 @@ export function IntroView({
                 <span>Jelajahi Kelas ({totalCoursesCount})</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
+
+              {onOpenInstall && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileMenuOpen(false);
+                    onOpenInstall();
+                  }}
+                  className="flex items-center justify-between rounded-lg px-3 py-2.5 text-left font-medium text-gold-300 hover:bg-maroon-800"
+                >
+                  <span className="inline-flex items-center gap-2">
+                    <Smartphone className="h-4 w-4" aria-hidden="true" />
+                    <span>Pasang di Layar Utama HP</span>
+                  </span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </button>
+              )}
 
               <button
                 type="button"
@@ -2619,6 +2639,19 @@ export function IntroView({
                   <Coffee className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Traktir Kopi</span>
                 </button>
+                {onOpenInstall && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <button
+                      type="button"
+                      onClick={onOpenInstall}
+                      className="inline-flex items-center gap-1 text-gold-300 hover:underline"
+                    >
+                      <Smartphone className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Pasang di HP</span>
+                    </button>
+                  </>
+                )}
               </div>
             </div>
           </div>

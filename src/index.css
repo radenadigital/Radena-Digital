@@ -62,6 +62,7 @@
     background-color: var(--canvas);
     color: var(--ink);
     font-family: var(--font-body);
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     transition: background-color 180ms ease, color 180ms ease;
@@ -79,6 +80,21 @@
     outline: 2px solid var(--gold-light);
     outline-offset: 2px;
   }
+
+  /* Prevent iOS Safari auto-zoom when tapping form controls */
+  @media (max-width: 639px) {
+    input[type='text'],
+    input[type='search'],
+    input[type='email'],
+    input[type='tel'],
+    input[type='password'],
+    input[type='url'],
+    input[type='number'],
+    textarea,
+    select {
+      font-size: 16px;
+    }
+  }
 }
 
 .font-display-serif {
@@ -91,6 +107,19 @@
 
 .font-mono-code {
   font-family: var(--font-mono);
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 0px);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 .bg-maroon-hero {

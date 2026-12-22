@@ -276,7 +276,7 @@ export function ProductsView({
       {/* Deep Maroon & Warm Gold Hero Banner */}
       <section
         aria-labelledby="product-hero-title"
-        className="relative overflow-hidden rounded-[18px] border border-[#6e1b22] bg-[#570d14] px-6 py-5 text-white shadow-sm sm:px-8 sm:py-6"
+        className="relative overflow-hidden rounded-[18px] border border-[#6e1b22] bg-[#570d14] px-4 py-4 text-white shadow-sm sm:px-8 sm:py-6"
         style={{
           backgroundImage:
             'radial-gradient(circle at 88% 18%, rgba(214, 132, 46, 0.36) 0%, rgba(114, 22, 29, 0.28) 44%, rgba(68, 8, 14, 0.96) 85%)',
@@ -579,7 +579,7 @@ export function ProductsView({
             {/* Items Grid or List */}
             {paginatedCatalogItems.length > 0 ? (
               viewMode === 'grid' ? (
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
+                <div className="grid grid-cols-2 gap-2.5 sm:gap-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
                   {paginatedCatalogItems.map((item) => {
                     const isCopied = copiedId === item.id;
                     const isFav = favoriteIds.has(item.id);
@@ -615,13 +615,13 @@ export function ProductsView({
                             {item.description}
                           </p>
 
-                          <div className="mt-auto flex items-center justify-between gap-1.5 pt-2.5">
+                          <div className="mt-auto flex flex-wrap items-center justify-between gap-1.5 pt-2.5">
                             <button
                               type="button"
                               onClick={() => onInspectCatalogItem(item)}
-                              className="inline-flex items-center gap-0.5 text-[11px] font-extrabold text-[#570d14] hover:underline whitespace-nowrap shrink-0 dark:text-[#e5bc5b]"
+                              className="inline-flex min-h-[32px] items-center gap-0.5 text-[11px] font-extrabold text-[#570d14] hover:underline whitespace-nowrap shrink-0 dark:text-[#e5bc5b]"
                             >
-                              Lihat detail
+                              Detail
                               <ArrowRight className="h-3 w-3" />
                             </button>
 
@@ -633,7 +633,7 @@ export function ProductsView({
                                     onClick={() => handleCopyItemUrl(item)}
                                     title={isCopied ? 'Tersalin' : 'Salin Link'}
                                     aria-label={`Salin tautan ${item.title}`}
-                                    className="inline-grid h-7 w-7 place-items-center rounded-full border border-[#e6dbc8] bg-[#fbf7ec] text-[#2d0a10] transition-colors hover:border-[#d4be96] hover:bg-[#f6eedb] shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:bg-[#2b151a]"
+                                    className="inline-grid h-8 w-8 place-items-center rounded-full border border-[#e6dbc8] bg-[#fbf7ec] text-[#2d0a10] transition-colors hover:border-[#d4be96] hover:bg-[#f6eedb] shrink-0 sm:h-7 sm:w-7 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:bg-[#2b151a]"
                                   >
                                     {isCopied ? (
                                       <Check className="h-3 w-3 text-[#246047] dark:text-emerald-300" />
@@ -721,7 +721,7 @@ export function ProductsView({
                           </p>
                         </div>
 
-                        <div className="flex items-center gap-2 shrink-0">
+                        <div className="flex flex-wrap items-center gap-2 shrink-0">
                           <button
                             type="button"
                             onClick={() => toggleFavorite(item.id)}

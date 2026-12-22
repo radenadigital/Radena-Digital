@@ -449,9 +449,9 @@ export function HookBankSection({
 
         {showBrandPanel && (
           <div className="mt-4 border-t border-[#e3cc98] pt-4 dark:border-[#5b4322]">
-            <div className="mb-3 flex flex-wrap items-center gap-1.5">
-              <span className="mr-1 text-[11px] font-bold text-[#6e5357] dark:text-[#cbb7ba]">
-                Contoh cepat niche:
+            <div className="no-scrollbar -mx-4 mb-3 flex flex-nowrap items-center gap-1.5 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
+              <span className="mr-1 shrink-0 text-[11px] font-bold text-[#6e5357] whitespace-nowrap dark:text-[#cbb7ba]">
+                Contoh cepat:
               </span>
               {NICHE_PRESETS.map((preset) => (
                 <button
@@ -568,7 +568,7 @@ export function HookBankSection({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <div className="relative flex h-10 min-w-[220px] flex-1 items-center rounded-full border border-[#e6dbc8] bg-white px-3.5 sm:flex-initial dark:border-[#3b2328] dark:bg-[#1b1114]">
+          <div className="relative flex h-10 w-full min-w-0 items-center rounded-full border border-[#e6dbc8] bg-white px-3.5 sm:w-auto sm:min-w-[220px] sm:flex-initial dark:border-[#3b2328] dark:bg-[#1b1114]">
             <Search className="h-3.5 w-3.5 shrink-0 text-[#6e5357] dark:text-[#cbb7ba]" />
             <input
               type="search"
@@ -637,7 +637,7 @@ export function HookBankSection({
       <div
         role="tablist"
         aria-label="Filter formula hook copywriting"
-        className="flex flex-wrap items-center gap-2"
+        className="no-scrollbar -mx-4 flex flex-nowrap items-center gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0"
       >
         {HOOK_FORMULAS.map((formula) => {
           const isSelected = selectedFormula === formula;
@@ -665,8 +665,8 @@ export function HookBankSection({
       </div>
 
       {/* Platform Secondary Filter */}
-      <div className="flex flex-wrap items-center gap-1.5">
-        <span className="mr-1 text-[11px] font-bold text-[#6e5357] dark:text-[#cbb7ba]">
+      <div className="no-scrollbar -mx-4 flex flex-nowrap items-center gap-1.5 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
+        <span className="mr-1 shrink-0 text-[11px] font-bold text-[#6e5357] whitespace-nowrap dark:text-[#cbb7ba]">
           Platform:
         </span>
         {HOOK_PLATFORMS.map((platform) => {
@@ -857,9 +857,9 @@ export function HookBankSection({
           onClick={(e) => {
             if (e.target === e.currentTarget) setActiveHook(null);
           }}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#1f060a]/65 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-50 flex items-end justify-center bg-[#1f060a]/65 p-0 backdrop-blur-xs sm:items-center sm:p-4"
         >
-          <div className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#e6dbc8] bg-white p-6 shadow-xl dark:border-[#3b2328] dark:bg-[#1b1114]">
+          <div className="max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-[24px] border border-[#e6dbc8] bg-white p-4 pb-[calc(16px+env(safe-area-inset-bottom))] shadow-xl sm:rounded-2xl sm:p-6 dark:border-[#3b2328] dark:bg-[#1b1114]">
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="text-xs font-semibold text-[#9a7414] dark:text-[#e5bc5b]">

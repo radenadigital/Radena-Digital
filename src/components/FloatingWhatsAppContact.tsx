@@ -3,6 +3,7 @@ import { CheckCircle2, ChevronDown, ExternalLink, MessageCircle, Send, X } from 
 import { WHATSAPP_CONTACT_NUMBER } from '../utils/access';
 interface FloatingWhatsAppContactProps {
   hidden?: boolean;
+  hasBottomNav?: boolean;
 }
 
 const KEPERLUAN_OPTIONS = [
@@ -29,6 +30,7 @@ function WhatsAppIcon({ className = 'h-5 w-5' }: { className?: string }) {
 
 export function FloatingWhatsAppContact({
   hidden = false,
+  hasBottomNav = false,
 }: FloatingWhatsAppContactProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
@@ -126,17 +128,23 @@ export function FloatingWhatsAppContact({
   return (
     <>
       {!hidden && (
-        <div className="fixed right-4 bottom-4 z-30 sm:right-5 sm:bottom-5">
+        <div
+          className={`fixed right-4 z-30 transition-all duration-150 sm:right-5 lg:bottom-5 ${
+            hasBottomNav
+              ? 'bottom-[calc(72px+env(safe-area-inset-bottom))] lg:bottom-5'
+              : 'bottom-[calc(16px+env(safe-area-inset-bottom))] sm:bottom-5'
+          }`}
+        >
           <button
             type="button"
             onClick={handleOpenModal}
             aria-label="Hubungi Kami via WhatsApp"
             aria-haspopup="dialog"
             aria-expanded={open}
-            className="inline-flex h-10 items-center gap-2 rounded-full border border-[#e5bc5b]/45 bg-[#15803d] px-3.5 text-xs font-extrabold text-white shadow-lg transition-transform duration-150 hover:-translate-y-0.5 hover:bg-[#166534] active:translate-y-0 sm:h-11 sm:px-4 sm:text-[13px] whitespace-nowrap"
+            className="inline-flex h-12 w-12 items-center justify-center gap-2 rounded-full border border-[#e5bc5b]/45 bg-[#15803d] text-xs font-extrabold text-white shadow-lg transition-transform duration-150 hover:-translate-y-0.5 hover:bg-[#166534] active:translate-y-0 sm:h-11 sm:w-auto sm:px-4 sm:text-[13px] whitespace-nowrap"
           >
-            <WhatsAppIcon className="h-[17px] w-[17px] shrink-0 text-white" />
-            <span>Hubungi Kami</span>
+            <WhatsAppIcon className="h-5 w-5 shrink-0 text-white sm:h-[17px] sm:w-[17px]" />
+            <span className="hidden sm:inline">Hubungi Kami</span>
           </button>
         </div>
       )}
@@ -158,11 +166,11 @@ export function FloatingWhatsAppContact({
         {open && (
           <div className="overflow-hidden rounded-[22px] bg-white dark:bg-[#1b1114]">
             {/* Maroon-to-Amber Header matching reference popup */}
-            <div className="relative bg-gradient-to-r from-[#4e0b12] via-[#6b1420] to-[#984a08] px-6 py-5 text-white">
+            <div className="relative bg-gradient-to-r from-[#4e0b12] via-[#6b1420] to-[#984a08] px-4 py-4 text-white sm:px-6 sm:py-5">
               <div className="pr-11">
                 <h2
                   id="wa-contact-title"
-                  className="font-display-serif text-[22px] font-bold leading-tight tracking-tight text-[#e5bc5b] sm:text-[24px]"
+                  className="font-display-serif text-[20px] font-bold leading-tight tracking-tight text-[#e5bc5b] sm:text-[24px]"
                 >
                   Hubungi Radena Digital
                 </h2>
@@ -176,14 +184,14 @@ export function FloatingWhatsAppContact({
                 type="button"
                 onClick={handleCloseModal}
                 aria-label="Tutup form Hubungi Kami"
-                className="absolute top-4 right-4 inline-grid h-9 w-9 place-items-center rounded-full bg-white/15 text-white transition-colors duration-150 hover:bg-white/25"
+                className="absolute top-3.5 right-3.5 inline-grid h-10 w-10 place-items-center rounded-full bg-white/15 text-white transition-colors duration-150 hover:bg-white/25 sm:top-4 sm:right-4 sm:h-9 sm:w-9"
               >
                 <X className="h-4 w-4" />
               </button>
             </div>
 
             {/* Form Body */}
-            <form onSubmit={handleSubmit} noValidate className="grid gap-4 px-6 py-5">
+            <form onSubmit={handleSubmit} noValidate className="grid gap-3.5 px-4 py-4 sm:gap-4 sm:px-6 sm:py-5">
               <p className="text-[13px] leading-relaxed text-[#475569] dark:text-[#cbb7ba]">
                 Lengkapi data singkat berikut untuk terhubung langsung via WhatsApp.
               </p>

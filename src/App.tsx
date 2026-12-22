@@ -24,6 +24,7 @@ import {
   Package,
   Search,
   ShieldCheck,
+  Smartphone,
   Sparkles,
   User,
   X,
@@ -35,10 +36,13 @@ import { CoursesView, lessonKey } from './components/CoursesView';
 import { FloatingWhatsAppContact } from './components/FloatingWhatsAppContact';
 import { HooksView } from './components/HooksView';
 import { IntroView } from './components/IntroView';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { ProductsView, type SelectedProductSection } from './components/ProductsView';
 import { PromptsView } from './components/PromptsView';
+import { PWAInstallModal } from './components/PWAInstallModal';
 import { ThemeToggleButton, type ThemeMode } from './components/ThemeToggleButton';
 import { TraktirKopiModal } from './components/TraktirKopiModal';
+import { usePWAInstall } from './hooks/usePWAInstall';
 import {
   AccountView,
   DisclaimerView,
@@ -154,6 +158,9 @@ export default function App() {
     return initial !== 'all' ? initial : null;
   });
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
+  const [pwaInstallOpen, setPwaInstallOpen] = useState(false);
+  const pwa = usePWAInstall();
   const [theme, setTheme] = useState<ThemeMode>(() => {
     try {
       return localStorage.getItem('rb_theme') === 'dark' ? 'dark' : 'light';
@@ -296,6 +303,14 @@ export default function App() {
   const [completedLessons, setCompletedLessons] = useState<Set<string>>(new Set());
 
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const mobileSearchInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (mobileSearchOpen) {
+      const t = window.setTimeout(() => mobileSearchInputRef.current?.focus(), 60);
+      return () => window.clearTimeout(t);
+    }
+  }, [mobileSearchOpen]);
 
   function navigateTo(
     tab: NavTab,
@@ -308,6 +323,7 @@ export default function App() {
     setSelectedCourseId(courseId);
     setSelectedLessonId(lessonId);
     setMobileMenuOpen(false);
+    setMobileSearchOpen(false);
 
     const nextSection = sectionOverride ?? (tab === 'products' ? selectedSection : 'all');
     const nextSub = sectionOverride !== undefined ? subOverride : selectedSubIndex;
@@ -745,7 +761,7 @@ export default function App() {
       applyPageSeo({
         title: 'Pustaka Prompt AI UMKM & Kreator — Mesin Digital',
         description:
-          '401 prompt AI terkurasi Bahasa Indonesia & Inggris siap salin untuk bisnis UMKM, copywriting (AIDA/PAS/BAB), email marketing, SEO praktis, akuntansi, penjualan high-ticket, pemasaran, media sosial, TikTok, edukasi, produktivitas karier, dan web development.',
+          '427 prompt AI terkurasi Bahasa Indonesia & Inggris siap salin untuk bisnis UMKM, WhatsApp marketing, funnel checkout, copywriting (AIDA/PAS/BAB), email marketing, affiliate jujur, LinkedIn, YouTube, podcast, SEO praktis, akuntansi, penjualan high-ticket, edukasi, karier, dan web development.',
         canonicalPath: '/pustaka-prompt',
         breadcrumbs: [
           { name: 'Beranda', path: '/' },
@@ -921,6 +937,7 @@ export default function App() {
           onOpenHelp={() => navigateTo('help')}
           onOpenDisclaimer={() => navigateTo('disclaimer')}
           onOpenTraktir={() => setTraktirOpen(true)}
+          onOpenInstall={!pwa.isInstalled ? () => setPwaInstallOpen(true) : undefined}
         />
       ) : (
         <>
@@ -937,7 +954,7 @@ export default function App() {
           {/* Fixed Deep Maroon Sidebar */}
           <aside
             aria-label="Navigasi utama"
-            className={`sidebar-scroll fixed inset-y-0 left-0 z-40 flex w-[264px] flex-col overflow-x-hidden overflow-y-auto border-r border-[#3a070d] bg-[#4e0b12] px-2.5 py-4 text-[#f6eadc] transition-transform duration-200 lg:translate-x-0 ${
+            className={`sidebar-scroll fixed inset-y-0 left-0 z-40 flex w-[min(280px,86vw)] flex-col overflow-x-hidden overflow-y-auto border-r border-[#3a070d] bg-[#4e0b12] px-2.5 py-4 text-[#f6eadc] transition-transform duration-200 lg:w-[264px] lg:translate-x-0 ${
               mobileMenuOpen ? 'translate-x-0' : '-translate-x-full'
             }`}
           >
@@ -1211,6 +1228,19 @@ export default function App() {
                       </button>
                     );
                   })}
+                  {!pwa.isInstalled && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMobileMenuOpen(false);
+                        setPwaInstallOpen(true);
+                      }}
+                      className="flex min-h-[38px] w-full items-center gap-2.5 rounded-[10px] px-3 text-left text-[12.5px] font-medium text-[#f5e8da]/90 transition-colors duration-150 hover:bg-white/10 hover:text-[#e5bc5b] whitespace-nowrap"
+                    >
+                      <Smartphone className="h-[16px] w-[16px] shrink-0 text-[#e5bc5b]" />
+                      <span className="truncate">Pasang di HP</span>
+                    </button>
+                  )}
                   <button
                     type="button"
                     onClick={() => {
@@ -1297,85 +1327,132 @@ export default function App() {
           {/* Main Workspace */}
           <div className="lg:pl-[264px]">
             {/* Slim Warm-Cream / Elegant Dark Utility Bar */}
-            <header className="sticky top-0 z-20 flex h-[50px] items-center justify-between gap-4 border-b border-[#e6dbc8] bg-[#fbf7ec]/95 px-4 backdrop-blur-xs sm:px-6 dark:border-[#3b2328] dark:bg-[#170e11]/95">
-              <div className="flex items-center gap-3 min-w-0">
-                <button
-                  type="button"
-                  onClick={() => setMobileMenuOpen(true)}
-                  aria-label="Buka menu navigasi"
-                  className="inline-grid h-9 w-9 shrink-0 place-items-center rounded-lg text-[#570d14] hover:bg-[#efe6d4] lg:hidden dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]"
-                >
-                  <Menu className="h-5 w-5" />
-                </button>
-                <span className="truncate text-xs font-bold tracking-wide text-[#570d14] sm:text-[13px] dark:text-[#f5ece2]">
-                  {topbarTitle}
-                </span>
-              </div>
-
-              <div className="flex items-center gap-2 shrink-0">
-                <ThemeToggleButton
-                  theme={theme}
-                  onToggle={toggleTheme}
-                  compactOnMobile
-                />
-
-                <button
-                  type="button"
-                  onClick={() => navigateTo('intro')}
-                  className="hidden h-8 items-center gap-1.5 rounded-full border border-[#e6dbc8] bg-white px-3 text-[11.5px] font-bold text-[#570d14] transition-colors hover:border-[#d4be96] hover:bg-[#fbf3dc] sm:inline-flex whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#e5bc5b]/45 dark:hover:bg-[#2d1b20]"
-                >
-                  <Home className="h-3.5 w-3.5 text-[#9a7414] dark:text-[#e5bc5b]" />
-                  Beranda
-                </button>
-
-                {member ? (
-                  <div className="flex items-center gap-1.5 shrink-0">
-                    <button
-                      type="button"
-                      onClick={() => navigateTo('account')}
-                      className="flex h-8 items-center gap-2 rounded-full border border-[#e6dbc8] bg-white pl-1 pr-2.5 text-[11.5px] font-extrabold text-[#570d14] transition-colors duration-150 hover:border-[#d4be96] hover:bg-[#fbf3dc] whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#e5bc5b]/45 dark:hover:bg-[#2d1b20]"
-                    >
-                      {memberProfile.avatarDataUrl || member.avatarDataUrl ? (
-                        <img
-                          src={memberProfile.avatarDataUrl || member.avatarDataUrl}
-                          alt={member.name}
-                          referrerPolicy="no-referrer"
-                          className="h-6 w-6 rounded-full object-cover"
-                        />
-                      ) : (
-                        <span className="grid h-6 w-6 place-items-center rounded-full bg-[#570d14] text-[#e5bc5b] text-[10px] font-extrabold">
-                          {memberInitials || 'MD'}
-                        </span>
-                      )}
-                      <span className="hidden max-w-[120px] truncate sm:inline">
-                        {member.name}
-                      </span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={handleLogout}
-                      aria-label="Keluar dari akun"
-                      title="Keluar"
-                      className="inline-flex h-8 items-center gap-1 rounded-full border border-[#e6dbc8] bg-white px-2.5 text-[11.5px] font-bold text-[#6e5357] transition-colors duration-150 hover:border-[#f0c7d0] hover:bg-[#fff0f2] hover:text-[#932e4c] whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:border-rose-700 dark:hover:bg-rose-950/50 dark:hover:text-rose-300"
-                    >
-                      <LogOut className="h-3.5 w-3.5" />
-                      <span className="hidden sm:inline">Keluar</span>
-                    </button>
-                  </div>
-                ) : (
+            <header className="sticky top-0 z-20 border-b border-[#e6dbc8] bg-[#fbf7ec]/95 backdrop-blur-xs dark:border-[#3b2328] dark:bg-[#170e11]/95">
+              <div className="flex h-[48px] items-center justify-between gap-2 px-3 sm:h-[50px] sm:gap-4 sm:px-6">
+                <div className="flex min-w-0 items-center gap-2 sm:gap-3">
                   <button
                     type="button"
-                    onClick={() => setAuthModalMode('login')}
-                    className="inline-flex h-8 items-center justify-center rounded-full bg-[#570d14] px-3.5 text-[11.5px] font-extrabold text-[#e5bc5b] shadow-xs transition-colors duration-150 hover:bg-[#42080e] whitespace-nowrap shrink-0"
+                    onClick={() => setMobileMenuOpen(true)}
+                    aria-label="Buka menu navigasi"
+                    className="inline-grid h-10 w-10 shrink-0 place-items-center rounded-lg text-[#570d14] hover:bg-[#efe6d4] lg:hidden dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]"
                   >
-                    Masuk
+                    <Menu className="h-5 w-5" />
                   </button>
-                )}
+                  <span className="truncate text-xs font-bold tracking-wide text-[#570d14] sm:text-[13px] dark:text-[#f5ece2]">
+                    {topbarTitle}
+                  </span>
+                </div>
+
+                <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setMobileSearchOpen((prev) => !prev)}
+                    aria-expanded={mobileSearchOpen}
+                    aria-label={mobileSearchOpen ? 'Tutup pencarian' : 'Cari di portal'}
+                    className={`inline-grid h-9 w-9 shrink-0 place-items-center rounded-full border transition-colors lg:hidden ${
+                      mobileSearchOpen || searchValue
+                        ? 'border-[#570d14] bg-[#570d14] text-[#e5bc5b] dark:border-[#e5bc5b]/45'
+                        : 'border-[#e6dbc8] bg-white text-[#570d14] hover:bg-[#fbf3dc] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#e5bc5b]'
+                    }`}
+                  >
+                    {mobileSearchOpen ? (
+                      <X className="h-4 w-4" />
+                    ) : (
+                      <Search className="h-4 w-4" />
+                    )}
+                  </button>
+
+                  <ThemeToggleButton
+                    theme={theme}
+                    onToggle={toggleTheme}
+                    compactOnMobile
+                  />
+
+                  <button
+                    type="button"
+                    onClick={() => navigateTo('intro')}
+                    className="hidden h-8 items-center gap-1.5 rounded-full border border-[#e6dbc8] bg-white px-3 text-[11.5px] font-bold text-[#570d14] transition-colors hover:border-[#d4be96] hover:bg-[#fbf3dc] sm:inline-flex whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#e5bc5b]/45 dark:hover:bg-[#2d1b20]"
+                  >
+                    <Home className="h-3.5 w-3.5 text-[#9a7414] dark:text-[#e5bc5b]" />
+                    Beranda
+                  </button>
+
+                  {member ? (
+                    <div className="flex shrink-0 items-center gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => navigateTo('account')}
+                        className="flex h-9 items-center gap-2 rounded-full border border-[#e6dbc8] bg-white pl-1 pr-1 text-[11.5px] font-extrabold text-[#570d14] transition-colors duration-150 hover:border-[#d4be96] hover:bg-[#fbf3dc] whitespace-nowrap shrink-0 sm:h-8 sm:pr-2.5 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#e5bc5b]/45 dark:hover:bg-[#2d1b20]"
+                      >
+                        {memberProfile.avatarDataUrl || member.avatarDataUrl ? (
+                          <img
+                            src={memberProfile.avatarDataUrl || member.avatarDataUrl}
+                            alt={member.name}
+                            referrerPolicy="no-referrer"
+                            className="h-7 w-7 rounded-full object-cover sm:h-6 sm:w-6"
+                          />
+                        ) : (
+                          <span className="grid h-7 w-7 place-items-center rounded-full bg-[#570d14] text-[#e5bc5b] text-[10px] font-extrabold sm:h-6 sm:w-6">
+                            {memberInitials || 'MD'}
+                          </span>
+                        )}
+                        <span className="hidden max-w-[120px] truncate sm:inline">
+                          {member.name}
+                        </span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={handleLogout}
+                        aria-label="Keluar dari akun"
+                        title="Keluar"
+                        className="hidden h-8 items-center gap-1 rounded-full border border-[#e6dbc8] bg-white px-2.5 text-[11.5px] font-bold text-[#6e5357] transition-colors duration-150 hover:border-[#f0c7d0] hover:bg-[#fff0f2] hover:text-[#932e4c] whitespace-nowrap shrink-0 sm:inline-flex dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:border-rose-700 dark:hover:bg-rose-950/50 dark:hover:text-rose-300"
+                      >
+                        <LogOut className="h-3.5 w-3.5" />
+                        <span>Keluar</span>
+                      </button>
+                    </div>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => setAuthModalMode('login')}
+                      className="inline-flex h-9 items-center justify-center rounded-full bg-[#570d14] px-3.5 text-[11.5px] font-extrabold text-[#e5bc5b] shadow-xs transition-colors duration-150 hover:bg-[#42080e] whitespace-nowrap shrink-0 sm:h-8"
+                    >
+                      Masuk
+                    </button>
+                  )}
+                </div>
               </div>
+
+              {mobileSearchOpen && (
+                <div className="border-t border-[#e6dbc8] px-3 py-2 lg:hidden dark:border-[#3b2328]">
+                  <div className="flex h-10 items-center gap-2 rounded-full border border-[#d4be96] bg-white px-3.5 focus-within:border-[#570d14] dark:border-[#5b4322] dark:bg-[#231519] dark:focus-within:border-[#e5bc5b]">
+                    <Search className="h-4 w-4 shrink-0 text-[#6e5357] dark:text-[#cbb7ba]" />
+                    <input
+                      ref={mobileSearchInputRef}
+                      type="search"
+                      value={searchValue}
+                      onChange={(e) => handleSearchChange(e.target.value)}
+                      placeholder={searchPlaceholder}
+                      aria-label={searchPlaceholder}
+                      className="w-full min-w-0 bg-transparent text-sm text-[#2d0a10] placeholder:text-[#6e5357]/70 focus:outline-none dark:text-[#f5ece2] dark:placeholder:text-[#cbb7ba]/60 [&::-webkit-search-cancel-button]:hidden"
+                    />
+                    {searchValue && (
+                      <button
+                        type="button"
+                        onClick={() => handleSearchChange('')}
+                        aria-label="Hapus pencarian"
+                        className="inline-grid h-7 w-7 shrink-0 place-items-center rounded-full text-[#6e5357] hover:bg-[#efe6d4] dark:text-[#cbb7ba]"
+                      >
+                        <X className="h-4 w-4" />
+                      </button>
+                    )}
+                  </div>
+                </div>
+              )}
             </header>
 
             {/* Main Content */}
-            <main className="w-full px-4 pt-4 pb-24 sm:px-6 sm:pt-5 sm:pb-24">
+            <main className="w-full px-3.5 pt-4 pb-28 sm:px-6 sm:pt-5 lg:pb-16">
               {pendingVerificationEmail && !member && (
                 <div
                   role="status"
@@ -1548,7 +1625,74 @@ export default function App() {
             />
           )}
         </main>
-      </div>
+          </div>
+
+          {/* Mobile Fixed Bottom Navigation Bar */}
+          <nav
+            aria-label="Navigasi bawah seluler"
+            className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-[#e6dbc8] bg-[#fbf7ec]/95 backdrop-blur-md lg:hidden dark:border-[#3b2328] dark:bg-[#170e11]/95"
+          >
+            <div className="grid grid-cols-5 items-center">
+              {(
+                [
+                  { id: 'products', label: 'Produk', icon: Package },
+                  { id: 'prompts', label: 'Prompt', icon: MessageSquareQuote },
+                  { id: 'hooks', label: 'Hook', icon: Megaphone },
+                  { id: 'explore', label: 'Kelas', icon: Compass },
+                ] as const
+              ).map(({ id, label, icon: Icon }) => {
+                const isActive = activeTab === id;
+                return (
+                  <button
+                    key={id}
+                    type="button"
+                    aria-current={isActive ? 'page' : undefined}
+                    onClick={() =>
+                      id === 'products'
+                        ? navigateTo('products', null, null, 'all')
+                        : navigateTo(id)
+                    }
+                    className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 px-1 text-[10.5px] transition-colors ${
+                      isActive
+                        ? 'font-extrabold text-[#570d14] dark:text-[#e5bc5b]'
+                        : 'font-medium text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
+                    }`}
+                  >
+                    <span
+                      className={`grid h-7 w-11 place-items-center rounded-full transition-colors ${
+                        isActive ? 'bg-[#570d14]/12 dark:bg-[#e5bc5b]/15' : ''
+                      }`}
+                    >
+                      <Icon className="h-[19px] w-[19px]" />
+                    </span>
+                    <span className="truncate whitespace-nowrap">{label}</span>
+                  </button>
+                );
+              })}
+
+              <button
+                type="button"
+                aria-expanded={mobileMenuOpen}
+                aria-label="Buka semua menu"
+                onClick={() => setMobileMenuOpen(true)}
+                className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 px-1 text-[10.5px] transition-colors ${
+                  mobileMenuOpen ||
+                  activeTab === 'learning' ||
+                  activeTab === 'account' ||
+                  activeTab === 'help' ||
+                  activeTab === 'disclaimer' ||
+                  activeTab === 'admin'
+                    ? 'font-extrabold text-[#570d14] dark:text-[#e5bc5b]'
+                    : 'font-medium text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
+                }`}
+              >
+                <span className="grid h-7 w-11 place-items-center rounded-full">
+                  <Menu className="h-[19px] w-[19px]" />
+                </span>
+                <span className="truncate whitespace-nowrap">Menu</span>
+              </button>
+            </div>
+          </nav>
         </>
       )}
 
@@ -1577,8 +1721,19 @@ export default function App() {
         onClose={() => setTraktirOpen(false)}
       />
 
+      <PWAInstallModal
+        open={pwaInstallOpen}
+        onClose={() => setPwaInstallOpen(false)}
+        isInstallable={pwa.isInstallable}
+        onInstall={pwa.install}
+        isIOS={pwa.isIOS}
+      />
+
+      <OfflineIndicator hasBottomNav={activeTab !== 'intro'} />
+
       <FloatingWhatsAppContact
-        hidden={Boolean(authModalMode || inspectItem || traktirOpen)}
+        hidden={Boolean(authModalMode || inspectItem || traktirOpen || pwaInstallOpen)}
+        hasBottomNav={activeTab !== 'intro'}
       />
     </div>
   );

@@ -632,7 +632,7 @@ export function AccountView({
                     <span className="text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
                       Tingkat Pengalaman Digital
                     </span>
-                    <div className="grid grid-cols-3 gap-1.5 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] p-1 dark:border-[#3b2328] dark:bg-[#231519]">
+                    <div className="grid grid-cols-1 gap-1.5 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] p-1 sm:grid-cols-3 dark:border-[#3b2328] dark:bg-[#231519]">
                       {EXPERIENCE_LEVELS.map((lvl) => {
                         const active = draft.experienceLevel === lvl;
                         return (
@@ -640,7 +640,7 @@ export function AccountView({
                             key={lvl}
                             type="button"
                             onClick={() => updateDraft('experienceLevel', lvl)}
-                            className={`h-9 rounded-md text-xs font-bold transition-colors whitespace-nowrap ${
+                            className={`h-10 rounded-md px-2 text-xs font-bold transition-colors whitespace-nowrap sm:h-9 ${
                               active
                                 ? 'bg-[#6b1420] text-white shadow-xs'
                                 : 'text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
