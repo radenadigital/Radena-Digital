@@ -122,7 +122,7 @@ export function HooksView({
             Mau kembangkan hook ini jadi naskah panjang pakai AI?
           </h3>
           <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
-            Padukan dengan 359 prompt siap salin di Pustaka Prompt AI untuk membuat variasi skrip, caption, hingga strategi kampanye iklan.
+            Padukan dengan 401 prompt siap salin di Pustaka Prompt AI untuk membuat variasi skrip, caption, hingga strategi kampanye iklan.
           </p>
         </div>
         <button

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "copy-01",
+    "sourceRow": 7,
+    "titleId": "Copywriting Formula AIDA Siap Jualan",
+    "titleEn": "AIDA Conversion Copywriting Builder",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Menulis teks promosi berstruktur Attention, Interest, Desire, dan Action untuk iklan, caption, atau halaman penawaran.",
+    "promptId": "Bertindaklah sebagai Direct-Response Copywriter. Tulis 2 variasi teks promosi menggunakan formula AIDA (Attention, Interest, Desire, Action) untuk {nama_produk_atau_jasa} yang menyasar {target_pembeli}. Masalah utama audiens: {masalah_utama}. Keunggulan pembeda: {keunggulan_produk}. Arahkan pembaca ke tindakan: {tujuan_cta}. Tulis dalam bahasa Indonesia yang natural, tajam, dan siap langsung dipasang di {kanal_media}.",
+    "promptEn": "Act as a Direct-Response Copywriter. Write 2 promotional copy variations using the AIDA framework (Attention, Interest, Desire, Action) for {product_or_service} targeting {target_audience}. Core pain point: {main_problem}. Key differentiator: {key_benefit}. Primary call to action: {cta_goal}. Keep the tone natural, sharp, and ready to publish on {channel}."
+  },
+  {
+    "id": "copy-02",
+    "sourceRow": 8,
+    "titleId": "Copywriting Formula PAS (Problem-Agitate-Solve)",
+    "titleEn": "PAS Persuasive Copywriting Template",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Menggali rasa kesal target pembeli, memperjelas dampaknya, lalu menghadirkan produk sebagai solusi praktis.",
+    "promptId": "Bertindaklah sebagai Conversion Copywriter. Susun copywriting persuasif menggunakan rumus PAS (Problem, Agitate, Solve) untuk menjual {nama_produk_atau_jasa} kepada {target_pembeli}. Fokus pada masalah {masalah_spesifik}. Pertajam bagian Agitate secara empatik (tanpa menakut-nakuti berlebihan atau melanggar kebijakan iklan), lalu tutup dengan solusi dan CTA {tautan_atau_aksi}.",
+    "promptEn": "Act as a Conversion Copywriter. Draft persuasive copy using the PAS formula (Problem, Agitate, Solve) to sell {product_or_service} to {target_audience}. Center on {specific_problem}. Make the Agitate section empathetic without exaggerated fear tactics or ad-policy violations, then present the solution and close with {cta_action}."
+  },
+  {
+    "id": "copy-03",
+    "sourceRow": 24,
+    "titleId": "Copywriting Formula Before-After-Bridge (BAB)",
+    "titleEn": "Before-After-Bridge Story Copy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Membandingkan kondisi sebelum dan sesudah memakai produk lalu menjembatani solusinya dengan rapi.",
+    "promptId": "Bertindaklah sebagai Brand & Sales Copywriter. Buatlah 2 versi copywriting dengan kerangka Before-After-Bridge (BAB) untuk {nama_produk_atau_jasa}. Gambarkan kondisi \"Before\" saat {target_pembeli} menghadapi {kondisi_awal}, bayangkan kondisi \"After\" saat mencapai {hasil_diinginkan}, lalu jadikan {nama_produk_atau_jasa} sebagai \"Bridge\" yang realistis. Akhiri dengan CTA {tujuan_cta}.",
+    "promptEn": "Act as a Brand & Sales Copywriter. Write 2 copy variations using the Before-After-Bridge (BAB) framework for {product_or_service}. Depict the \"Before\" struggle ({initial_state}), paint the desirable \"After\" outcome ({desired_result}), and position {product_or_service} as the realistic \"Bridge\". End with {cta_goal}."
+  },
+  {
+    "id": "copy-04",
+    "sourceRow": 9,
+    "titleId": "Ubah Fitur Produk Jadi Manfaat yang Menjual",
+    "titleEn": "Feature-to-Benefit Copy Translator",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Menerjemahkan spesifikasi teknis menjadi manfaat nyata yang langsung dirasakan pembeli dalam keseharian.",
+    "promptId": "Bertindaklah sebagai Senior Product Copywriter. Ubah daftar fitur teknis dari {nama_produk_atau_jasa} berikut: {daftar_fitur} menjadi tabel 3 kolom: Fitur Teknis → Manfaat Fungsional (\"artinya bagi pembeli\") → Dampak Emosional dalam keseharian {target_pembeli}. Tambahkan 3 kalimat jualan siap pakai dari manfaat terkuatnya.",
+    "promptEn": "Act as a Senior Product Copywriter. Translate this list of technical features for {product_or_service}: {feature_list} into a 3-column table: Technical Feature → Practical Benefit (\"what it means for them\") → Emotional Payoff for {target_audience}. Add 3 ready-to-use sales lines derived from the strongest benefits."
+  },
+  {
+    "id": "copy-05",
+    "sourceRow": 16,
+    "titleId": "Urgensi & Kelangkaan Etis Aman Iklan",
+    "titleEn": "Ethical Scarcity & Urgency Copy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Merancang kalimat penutup yang mendorong keputusan segera berdasarkan batas waktu atau kuota yang jujur.",
+    "promptId": "Bertindaklah sebagai Copywriter Kampanye Promosi. Buatkan 6 variasi kalimat penutup (closing copy) dengan sentuhan urgensi dan kelangkaan yang jujur dan tidak manipulatif untuk penawaran {nama_penawaran}. Fakta keterbatasannya adalah: {alasan_terbatas} (contoh: kuota batch, batas tanggal promo, atau bonus early bird). Pastikan kalimat tetap profesional dan aman untuk iklan Meta/TikTok.",
+    "promptEn": "Act as a Promotional Copywriter. Write 6 closing lines applying ethical, believable scarcity and urgency for {offer_name}. Real constraint: {real_limitation} (e.g., batch cap, promo end date, or early-bird bonus). Keep the tone credible and compliant with ad policies."
+  },
+  {
+    "id": "copy-06",
+    "sourceRow": 123,
+    "titleId": "Deskripsi Produk Marketplace & E-Commerce",
+    "titleEn": "E-Commerce Product Description Writer",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Menulis deskripsi produk siap tempel untuk Shopee, Tokopedia, atau toko web agar pengunjung mantap checkout.",
+    "promptId": "Bertindaklah sebagai E-Commerce Copywriter. Susun deskripsi produk yang rapi, mudah dipindai (scannable), dan persuasif untuk {nama_produk} di kategori {kategori_produk}. Sertakan: judul SEO-friendly, paragraf pembuka singkat fokus manfaat, 5 bullet keunggulan utama, spesifikasi/ukuran ({spesifikasi_produk}), cara pakai/perawatan, catatan pengiriman/garansi, dan ajakan checkout.",
+    "promptEn": "Act as an E-Commerce Copywriter. Write a scannable, conversion-focused product description for {product_name} in {product_category}. Include: an SEO-friendly title, benefit-led opening hook, 5 bullet highlights, specs ({product_specs}), care/usage notes, shipping/warranty reassurance, and a closing checkout nudge."
+  },
+  {
+    "id": "copy-07",
+    "sourceRow": 125,
+    "titleId": "Microcopy Tombol CTA Berkonversi Tinggi",
+    "titleEn": "High-Converting CTA Button Microcopy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Alternatif teks tombol aksi dan kalimat penenang di bawah tombol agar pengunjung tidak ragu mengeklik.",
+    "promptId": "Bertindaklah sebagai UX & Conversion Copywriter. Berikan 10 alternatif teks tombol CTA (maksimal 2–4 kata, berorientasi nilai) untuk menggantikan tombol generik \"Kirim/Beli\" pada halaman {jenis_halaman} milik {nama_produk_atau_jasa}. Untuk tiap opsi CTA, sertakan 1 kalimat penenang singkat (click-trigger, mis. \"Gratis konsultasi\", \"Tanpa kartu kredit\") di bawah tombol.",
+    "promptEn": "Act as a UX & Conversion Copywriter. Generate 10 value-driven CTA button copy options (2–4 words max) to replace generic \"Submit/Buy\" buttons on a {page_type} for {product_or_service}. Pair each button label with a short friction-reducing microcopy line placed underneath."
+  },
+  {
+    "id": "copy-08",
+    "sourceRow": 129,
+    "titleId": "Kerangka & Naskah Sales Letter Panjang",
+    "titleEn": "Long-Form Sales Letter Blueprint",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Menyusun surat penawaran atau halaman penjualan lengkap dari headline hingga FAQ dan penutup P.S.",
+    "promptId": "Bertindaklah sebagai Direct-Response Sales Letter Writer. Susun naskah halaman penawaran (sales letter) lengkap untuk {nama_produk_atau_jasa} seharga {harga_penawaran} yang ditujukan kepada {target_pembeli}. Gunakan alur: Headline utama, masalah relatable, cerita asal solusi, rincian isi & manfaat, bukti/jaminan ({jaminan_atau_garansi}), penanganan 3 keberatan umum (FAQ), dan penutup P.S. yang kuat.",
+    "promptEn": "Act as a Direct-Response Sales Letter Writer. Draft a complete long-form sales letter for {product_or_service} priced at {offer_price} targeting {target_audience}. Structure: core headline, relatable problem, solution story, deliverables & benefits, trust/guarantee ({guarantee_details}), 3 objection-handling FAQs, and a persuasive P.S. closing."
+  },
+  {
+    "id": "copy-09",
+    "sourceRow": 151,
+    "titleId": "Copy Iklan Pencarian (Google Search Ads)",
+    "titleEn": "Google Search Ad Copy Generator",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Membuat kombinasi headline dan deskripsi pendek yang patuh batas karakter iklan pencarian Google.",
+    "promptId": "Bertindaklah sebagai PPC & Google Ads Specialist. Buatlah paket copy Responsive Search Ads (RSA) untuk kata kunci utama \"{kata_kunci_target}\" milik bisnis {nama_bisnis} dengan keunggulan {keunggulan_utama} dan CTA {tujuan_cta}. Output wajib berupa: 8 variasi headline (maksimal 30 karakter per headline) dan 4 variasi deskripsi (maksimal 90 karakter per deskripsi), lengkap dengan hitungan karakter.",
+    "promptEn": "Act as a PPC & Google Ads Specialist. Write a Responsive Search Ad (RSA) copy set targeting the keyword \"{target_keyword}\" for {business_name}, highlighting {key_differentiator} and CTA {cta_goal}. Output 8 headlines (max 30 characters each) and 4 descriptions (max 90 characters each), showing character counts."
+  },
+  {
+    "id": "copy-10",
+    "sourceRow": 153,
+    "titleId": "Copy Iklan Remarketing / Retargeting",
+    "titleEn": "Remarketing & Retargeting Ad Copy",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Menjangkau kembali orang yang sudah melihat produk atau hampir checkout tanpa terasa mengganggu.",
+    "promptId": "Bertindaklah sebagai Performance Marketing Copywriter. Tulis 4 sudut pesan iklan remarketing/retargeting untuk audiens yang sudah mengunjungi {halaman_atau_produk} namun belum selesai membeli ({keberatan_umum}). Bagi menjadi 4 angle berbeda: (1) Pengingat lembut, (2) Bukti/testimoni pembeli, (3) Penjawab keraguan utama, dan (4) Penawaran insentif terbatas {promo_jika_ada}.",
+    "promptEn": "Act as a Performance Marketing Copywriter. Write 4 retargeting ad copy angles for warm visitors who viewed {page_or_product} without purchasing, likely hesitating over {common_objection}. Cover: (1) gentle reminder, (2) social proof/review, (3) objection resolution, and (4) limited incentive ({promo_details})."
+  },
+  {
+    "id": "copy-11",
+    "sourceRow": 156,
+    "titleId": "Peta Copywriting Corong Penjualan (Sales Funnel)",
+    "titleEn": "Full-Funnel Copywriting Map",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Menyelaraskan pesan promosi di tahap kenal (TOFU), pertimbangan (MOFU), hingga siap beli (BOFU).",
+    "promptId": "Bertindaklah sebagai Funnel Copywriting Strategist. Susun peta pesan copywriting 3 tahap (TOFU: Awareness, MOFU: Consideration, BOFU: Conversion) untuk menjual {nama_produk_atau_jasa} kepada {target_pembeli}. Untuk tiap tahap, sajikan: kondisi pikiran calon pembeli, sudut pesan utama, 1 contoh headline, format konten yang disarankan, dan CTA yang proporsional.",
+    "promptEn": "Act as a Funnel Copywriting Strategist. Build a 3-stage messaging map (TOFU: Awareness, MOFU: Consideration, BOFU: Conversion) for selling {product_or_service} to {target_audience}. Include buyer mindset, core message angle, 1 sample headline, recommended format, and stage-appropriate CTA for each stage."
+  },
+  {
+    "id": "copy-12",
+    "sourceRow": 122,
+    "titleId": "Variasi Subjek Email & Preview Text (Open Rate)",
+    "titleEn": "Email Subject Line & Preview Text Kit",
+    "category": "Penjualan & High-Ticket",
+    "summaryId": "Meracik pasangan subjek email dan preheader singkat yang memicu rasa penasaran tanpa terlihat spam.",
+    "promptId": "Bertindaklah sebagai Email Retention Copywriter. Buatkan 12 pasang Subject Line (maks. 45 karakter) dan Preview Text (maks. 75 karakter) untuk email bertema {tujuan_email} kepada {segmen_penerima}. Bagi ke dalam 4 pendekatan: rasa penasaran, manfaat langsung, personal/conversational, dan pengingat batas waktu. Hindari kata pemicu spam.",
+    "promptEn": "Act as an Email Retention Copywriter. Create 12 paired Subject Lines (max 45 chars) and Preview Texts (max 75 chars) for an email focused on {email_goal} sent to {audience_segment}. Split evenly across curiosity, direct benefit, conversational, and timely reminder angles without spam triggers."
+  },
+  {
+    "id": "copy-13",
+    "sourceRow": 15,
+    "titleId": "Adaptasi Gaya: Direct Response vs Brand Voice",
+    "titleEn": "Direct Response vs Brand Copy Rewrite",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menulis ulang satu pesan bisnis menjadi dua versi: versi jualan langsung dan versi membangun citra jangka panjang.",
+    "promptId": "Bertindaklah sebagai Chief Copywriter. Ambil pesan promosi utama berikut: \"{pesan_inti}\" untuk brand {nama_brand}. Tulis ulang menjadi 2 versi berbeda: (1) Versi Direct Response yang fokus mendorong klik/pembelian cepat dengan penawaran jelas, dan (2) Versi Brand Copywriting yang fokus membangun kedekatan emosi dan ingatan jangka panjang. Jelaskan singkat kapan masing-masing paling tepat dipakai.",
+    "promptEn": "Act as a Chief Copywriter. Take this core message: \"{core_message}\" for {brand_name} and rewrite it in 2 distinct modes: (1) Direct Response focused on immediate action and clear offer, and (2) Brand Copywriting focused on emotional resonance and long-term recall. Briefly explain when to deploy each."
+  },
+  {
+    "id": "copy-14",
+    "sourceRow": 18,
+    "titleId": "Audit & Perbaikan Copywriting (Anti Kesalahan Umum)",
+    "titleEn": "Copywriting Critique & Fixer",
+    "category": "Konten & Kreatif",
+    "summaryId": "Mengevaluasi draf caption, iklan, atau landing page untuk menemukan kalimat bertele-tele dan memperbaikinya.",
+    "promptId": "Bertindaklah sebagai Senior Copy Editor. Audit draf copywriting berikut yang ditujukan untuk {target_pembeli} di {kanal_media}: \"{draf_copy}\". Identifikasi maksimal 5 kesalahan umum (mis. terlalu berfokus pada diri sendiri, kalimat berbelit, manfaat kabur, atau CTA lemah). Setelah itu, berikan 1 versi perbaikan siap pakai yang jauh lebih padat dan meyakinkan.",
+    "promptEn": "Act as a Senior Copy Editor. Audit the following draft copy aimed at {target_audience} on {channel}: \"{draft_copy}\". Flag up to 5 common copywriting mistakes (e.g., overly self-centered phrasing, vague benefits, clutter, weak CTA). Then deliver a tightened, higher-converting rewrite."
+  },
+  {
+    "id": "copy-15",
+    "sourceRow": 19,
+    "titleId": "Upgrade Kalimat Biasa dengan Power Words Natural",
+    "titleEn": "Natural Power Words Enhancer",
+    "category": "Konten & Kreatif",
+    "summaryId": "Mempertajam pilihan kata dalam draf promosi agar lebih menggugah emosi tanpa terdengar lebay.",
+    "promptId": "Bertindaklah sebagai Editor Copywriting Bahasa Indonesia. Tingkatkan daya tarik draf berikut menggunakan power words yang terasa natural dan kredibel (bukan klikbait berlebihan): \"{kalimat_awal}\". Sajikan 3 opsi nada berbeda: (1) Profesional & terpercaya, (2) Hangat & akrab, dan (3) Berenergi & tegas. Tandai kata kunci yang diperkuat.",
+    "promptEn": "Act as a Senior Copy Editor. Elevate this draft using credible, natural power words (avoiding cheap clickbait): \"{original_copy}\". Provide 3 tone variations: (1) Authoritative & trustworthy, (2) Warm & relatable, and (3) Bold & energetic, highlighting the upgraded terms."
+  },
+  {
+    "id": "copy-16",
+    "sourceRow": 25,
+    "titleId": "Adaptasi Copywriting B2B vs B2C",
+    "titleEn": "B2B vs B2C Copy Adaptation",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menyesuaikan sudut argumen, kosakata, dan penekanan risiko saat menjual ke konsumen langsung atau perusahaan.",
+    "promptId": "Bertindaklah sebagai Strategic Copywriter. Adaptasikan penawaran {nama_produk_atau_jasa} dengan nilai utama {keunggulan_produk} menjadi 2 draf terpisah: (1) Untuk konsumen akhir (B2C) yang mengutamakan kemudahan, emosi, dan nilai harga; serta (2) Untuk pengambil keputusan bisnis (B2B) yang mengutamakan ROI, efisiensi waktu, dan keandalan layanan.",
+    "promptEn": "Act as a Strategic Copywriter. Adapt the pitch for {product_or_service} (core value: {key_value}) into 2 tailored drafts: (1) B2C copy appealing to convenience, emotion, and perceived value; and (2) B2B copy emphasizing ROI, workflow efficiency, and reliability."
+  },
+  {
+    "id": "copy-17",
+    "sourceRow": 26,
+    "titleId": "Struktur Piramida Terbalik untuk Web & Artikel",
+    "titleEn": "Inverted Pyramid Web Copywriter",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menaruh informasi paling penting di paragraf pertama agar pembaca web yang terburu-buru langsung paham.",
+    "promptId": "Bertindaklah sebagai Web Copywriter & Jurnalis Digital. Tulis ulang topik atau pengumuman {topik_atau_pengumuman} menggunakan metode Piramida Terbalik (Inverted Pyramid). Paragraf 1 langsung merangkum inti terpenting (Siapa, Apa, Manfaat Utama, Kapan), paragraf tengah berisi rincian pendukung, dan bagian akhir memuat latar belakang tambahan + CTA {tujuan_cta}.",
+    "promptEn": "Act as a Web Copywriter & Digital Journalist. Write about {topic_or_announcement} using the Inverted Pyramid structure. Open immediately with the most critical takeaway (who, what, key benefit, when), follow with supporting details in the middle, and finish with background context plus {cta_goal}."
+  },
+  {
+    "id": "copy-18",
+    "sourceRow": 27,
+    "titleId": "Spesifisitas Angka & Fakta dalam Copywriting",
+    "titleEn": "Specificity & Proof Copy Enhancer",
+    "category": "Konten & Kreatif",
+    "summaryId": "Mengganti klaim kabur seperti \"cepat\" atau \"hemat\" menjadi pernyataan konkret yang lebih dipercaya pembaca.",
+    "promptId": "Bertindaklah sebagai Conversion Editor. Identifikasi klaim yang terlalu umum dalam kalimat berikut: \"{kalimat_atau_draf}\". Ubah menjadi pernyataan yang jauh lebih spesifik dan terpercaya menggunakan angka, rentang waktu, konteks penggunaan, atau detail proses nyata ({fakta_atau_data_tersedia}) tanpa mengarang angka palsu.",
+    "promptEn": "Act as a Conversion Editor. Spot vague claims in this copy: \"{draft_copy}\". Rewrite them with concrete specificity—using timeframes, context, process details, or verified figures ({verified_facts})—without inventing fake numbers."
+  },
+  {
+    "id": "copy-19",
+    "sourceRow": 32,
+    "titleId": "Bahasa Sensorik (Panca Indera) Produk F&B & Lifestyle",
+    "titleEn": "Sensory Copywriting for Food & Lifestyle",
+    "category": "Konten & Kreatif",
+    "summaryId": "Membuat deskripsi terasa hidup lewat detail tekstur, aroma, suhu, suara, dan suasana pemakaian.",
+    "promptId": "Bertindaklah sebagai Creative Copywriter Spesialis F&B & Lifestyle. Tulis 3 paragraf promosi singkat untuk {nama_produk} ({deskripsi_singkat}) menggunakan bahasa sensorik yang membangkitkan imajinasi visual, aroma, tekstur, rasa, atau kenyamanan saat dipakai. Targetkan audiens {target_pembeli} untuk caption Instagram atau katalog menu.",
+    "promptEn": "Act as a Creative Copywriter specializing in F&B and Lifestyle. Craft 3 vivid short promotional blurbs for {product_name} ({short_description}) using sensory language that evokes sight, aroma, texture, taste, or comfort for {target_audience}."
+  },
+  {
+    "id": "copy-20",
+    "sourceRow": 34,
+    "titleId": "Teknik Kontras Sebelum-Sesudah & Perbandingan",
+    "titleEn": "Power of Contrast Copywriting",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menonjolkan keunggulan produk dengan membandingkannya secara elegan terhadap cara lama yang merepotkan.",
+    "promptId": "Bertindaklah sebagai Copywriting Strategist. Susun 5 kalimat pembuka (hook/headline) dan 1 paragraf perbandingan menggunakan teknik Kontras untuk menonjolkan keunggulan {nama_produk_atau_jasa}. Bandingkan \"cara lama yang melelahkan\" ({cara_lama}) dengan \"cara baru bersama kami\" ({cara_baru}), tanpa menyebutkan atau menjatuhkan merek kompetitor.",
+    "promptEn": "Act as a Copywriting Strategist. Write 5 sharp headlines and 1 short comparison block using the Power of Contrast for {product_or_service}. Contrast the frustrating old way ({old_way}) against the improved new way ({new_way}) without naming or attacking competitors."
+  },
+  {
+    "id": "copy-21",
+    "sourceRow": 130,
+    "titleId": "Copywriting Brosur, Flyer & Poster Promosi",
+    "titleEn": "Brochure, Flyer & Poster Copy Layout",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menyusun teks padat sesuai ruang cetak/desain agar brosur atau poster tidak penuh sesak dan tetap terbaca.",
+    "promptId": "Bertindaklah sebagai Copywriter Media Promosi. Buatkan draf teks siap serah ke desainer untuk {jenis_media_cetak} (brosur/flyer/poster) bisnis {nama_bisnis} mempromosikan {penawaran_utama}. Pisahkan secara jelas bagian: Headline Besar (maks. 7 kata), Subheadline, 3–4 Poin Keunggulan Ringkas, Info Harga/Promo ({detail_promo}), dan Blok Kontak/CTA ({kontak_cta}).",
+    "promptEn": "Act as a Print & Promo Copywriter. Write designer-ready copy for a {print_format} (brochure/flyer/poster) promoting {main_offer} by {business_name}. Organize cleanly into: Hero Headline (max 7 words), Subheadline, 3–4 concise benefit bullets, Offer details ({promo_details}), and Contact/CTA block ({cta_contact})."
+  },
+  {
+    "id": "copy-22",
+    "sourceRow": 131,
+    "titleId": "Naskah Copy Ringkas untuk Infografis",
+    "titleEn": "Infographic Micro-Copy Outline",
+    "category": "Konten & Kreatif",
+    "summaryId": "Memadatkan informasi rumit menjadi blok teks pendek per bagian yang cocok divisualisasikan di Canva.",
+    "promptId": "Bertindaklah sebagai Content Designer. Ubah materi berikut: {topik_atau_materi} menjadi naskah infografis vertikal berisi maksimal 6 blok informasi. Setiap blok harus memiliki: Judul pendek (maks. 5 kata), penjelasan 1–2 kalimat padat, serta saran elemen visual sederhana (ikon/diagram/angka besar) agar mudah didesain.",
+    "promptEn": "Act as a Content Designer. Distill {topic_or_material} into a vertical infographic copy outline of up to 6 blocks. For each block, provide a short header (max 5 words), 1–2 crisp lines of body copy, and a simple visual cue (icon/chart/callout stat)."
+  },
+  {
+    "id": "copy-23",
+    "sourceRow": 136,
+    "titleId": "Generator Tagline & Slogan Brand Mudah Diingat",
+    "titleEn": "Brand Tagline & Slogan Generator",
+    "category": "Konten & Kreatif",
+    "summaryId": "Menciptakan pilihan tagline singkat yang kuat untuk bio Instagram, header website, dan identitas kemasan.",
+    "promptId": "Bertindaklah sebagai Brand Naming & Tagline Specialist. Buatlah 15 opsi tagline/slogan singkat (maksimal 6 kata) untuk brand {nama_brand} di bidang {bidang_usaha} yang memiliki karakter {karakter_brand} dan menyasar {target_pembeli}. Kelompokkan menjadi 3 gaya: (1) Fokus manfaat jelas, (2) Emosional/inspiratif, dan (3) Catchy/berima ringan.",
+    "promptEn": "Act as a Brand Naming & Tagline Specialist. Brainstorm 15 concise tagline/slogan options (max 6 words each) for {brand_name} in {industry_sector} with a {brand_personality} voice targeting {target_audience}. Group into: (1) Clear benefit, (2) Emotional/aspirational, and (3) Catchy/memorable."
+  },
+  {
+    "id": "copy-24",
+    "sourceRow": 143,
+    "titleId": "Copywriting Kemasan Produk (Packaging)",
+    "titleEn": "Product Packaging Copy Writer",
+    "category": "Konten & Kreatif",
+    "summaryId": "Merancang kalimat di sisi depan, belakang, dan dalam kotak kemasan agar produk terlihat profesional dan berkesan.",
+    "promptId": "Bertindaklah sebagai Packaging Copywriter. Susun teks kemasan lengkap untuk produk {nama_produk} ({keunggulan_utama}). Bagi ke dalam 4 area: (1) Sisi depan (nama varian + janji utama singkat), (2) Sisi belakang (cerita singkat brand + 3 alasan memilih + cara pakai), (3) Kalimat kejutan saat kotak dibuka (unboxing message), dan (4) Ajakan scan QR/ulasan atau repeat order.",
+    "promptEn": "Act as a Packaging Copywriter. Draft full packaging copy for {product_name} (key promise: {key_benefit}). Split into 4 zones: (1) Front panel (name + concise hook), (2) Back panel (brief brand story + 3 highlights + usage note), (3) Inside-lid unboxing message, and (4) Review/reorder callout."
+  }
+]
