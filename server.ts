@@ -224,14 +224,14 @@ function resolveRouteSeoMeta(req: Request): {
     const sec = rawCat ? CATALOG_SECTIONS.find((s) => s.id === rawCat) : undefined;
     if (sec) {
       return {
-        title: `${sec.name} — Mesin Digital`,
+        title: `${sec.name} — Mesin Aset Digital`,
         description: sec.desc,
         canonicalPath: `/produk-digital?kategori=${encodeURIComponent(sec.id)}`,
         noIndex: false,
       };
     }
     return {
-      title: 'Katalog Produk Digital — Mesin Digital',
+      title: 'Katalog Produk Digital — Mesin Aset Digital',
       description:
         'Jelajahi 1.420+ koleksi Mesin Aset Digital siap pakai: tools web, eBook, eCourse, aset desain, direktori AI, dan portofolio.',
       canonicalPath: '/produk-digital',
@@ -241,9 +241,9 @@ function resolveRouteSeoMeta(req: Request): {
 
   if (cleanPath === '/jelajahi-kelas') {
     return {
-      title: 'Jelajahi Kelas Video & Materi — Mesin Digital',
+      title: 'Jelajahi Kelas Video & Materi — Mesin Aset Digital',
       description:
-        'Belajar desain visual, editing video, dan produktivitas digital lewat kelas terstruktur di portal Mesin Digital.',
+        'Belajar desain visual, editing video, dan produktivitas digital lewat kelas terstruktur di portal Mesin Aset Digital.',
       canonicalPath: '/jelajahi-kelas',
       noIndex: false,
     };
@@ -251,7 +251,7 @@ function resolveRouteSeoMeta(req: Request): {
 
   if (cleanPath === '/bantuan') {
     return {
-      title: 'Pusat Bantuan & FAQ — Mesin Digital',
+      title: 'Pusat Bantuan & FAQ — Mesin Aset Digital',
       description:
         'Panduan lengkap akses gratis, aktivasi member Full Akses, kelas video, dan penggunaan katalog Mesin Aset Digital.',
       canonicalPath: '/bantuan',
@@ -261,9 +261,9 @@ function resolveRouteSeoMeta(req: Request): {
 
   if (cleanPath === '/disclaimer') {
     return {
-      title: 'Disclaimer & Ketentuan — Mesin Digital',
+      title: 'Disclaimer & Ketentuan — Mesin Aset Digital',
       description:
-        'Ketentuan penggunaan katalog aset digital, tautan eksternal, dan hak cipta di portal Mesin Digital.',
+        'Ketentuan penggunaan katalog aset digital, tautan eksternal, dan hak cipta di portal Mesin Aset Digital.',
       canonicalPath: '/disclaimer',
       noIndex: false,
     };
@@ -275,15 +275,15 @@ function resolveRouteSeoMeta(req: Request): {
     cleanPath === '/pembelajaran-saya'
   ) {
     return {
-      title: 'Portal Anggota — Mesin Digital',
-      description: 'Halaman pengelolaan akun dan pembelajaran anggota Mesin Digital.',
+      title: 'Portal Anggota — Mesin Aset Digital',
+      description: 'Halaman pengelolaan akun dan pembelajaran anggota Mesin Aset Digital.',
       canonicalPath: cleanPath,
       noIndex: true,
     };
   }
 
   return {
-    title: 'Radena Digital — Jasa Digital UMKM & Portal Mesin Digital',
+    title: 'Radena Digital — Jasa Digital UMKM & Portal Mesin Aset Digital',
     description:
       'Radena Digital menyediakan jasa website UMKM, edukasi digital & AI, serta portal Mesin Aset Digital berisi 1.420+ tools, eBook, dan eCourse. Jelajahi!',
     canonicalPath: '/',
@@ -509,7 +509,7 @@ async function startServer() {
       const user = data.users?.[0];
       const email = user?.email?.trim().toLowerCase() ?? '';
       if (email !== FIREBASE_ADMIN_EMAIL || !user?.emailVerified) {
-        res.status(403).json({ message: 'Akses khusus Admin Mesin Digital.' });
+        res.status(403).json({ message: 'Akses khusus Admin Mesin Aset Digital.' });
         return;
       }
       next();
@@ -921,7 +921,7 @@ async function startServer() {
   }
 
   httpServer.listen(port, '0.0.0.0', () => {
-    console.log(`Mesin Digital server running at http://localhost:${port}`);
+    console.log(`Mesin Aset Digital server running at http://localhost:${port}`);
   });
 }
 

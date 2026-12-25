@@ -232,24 +232,24 @@ export function CourseEditorModal({
         e.preventDefault();
         if (!busy) onClose();
       }}
-      className="m-auto w-[min(680px,calc(100%-32px))] max-h-[90dvh] rounded-2xl border border-[#eae0d0] bg-white p-0 text-[#2d0a10] shadow-2xl backdrop:bg-[#1f060a]/60 backdrop:backdrop-blur-xs dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2]"
+      className="m-auto w-[min(680px,calc(100%-32px))] max-h-[90dvh] rounded-2xl border border-[#cfe0f5] bg-white p-0 text-[#0b1f3f] shadow-2xl backdrop:bg-[#05142d]/60 backdrop:backdrop-blur-xs dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc]"
     >
       <form onSubmit={handleFormSubmit} className="flex max-h-[90dvh] flex-col">
-        <div className="flex items-start justify-between gap-4 border-b border-[#eae0d0] px-6 py-5 dark:border-[#3b2328]">
+        <div className="flex items-start justify-between gap-4 border-b border-[#cfe0f5] px-6 py-5 dark:border-[#21447a]">
           <div className="min-w-0">
-            <p className="text-xs font-bold text-[#9a7414] dark:text-[#e5bc5b]">Jelajahi Kelas</p>
+            <p className="text-xs font-bold text-[#8a6100] dark:text-[#facc15]">Jelajahi Kelas</p>
             <h2
               id="course-editor-title"
-              className="mt-1 flex items-center gap-2 text-xl font-extrabold tracking-tight text-[#2d0a10] dark:text-[#f5ece2]"
+              className="mt-1 flex items-center gap-2 text-xl font-extrabold tracking-tight text-[#0b1f3f] dark:text-[#edf3fc]"
             >
               {mode === 'edit' ? (
                 <>
-                  <Pencil className="h-4 w-4 text-[#6b1420] dark:text-[#e5bc5b]" />
+                  <Pencil className="h-4 w-4 text-[#c8102e] dark:text-[#facc15]" />
                   Edit Info Kelas / eCourse
                 </>
               ) : (
                 <>
-                  <BookPlus className="h-4 w-4 text-[#6b1420] dark:text-[#e5bc5b]" />
+                  <BookPlus className="h-4 w-4 text-[#c8102e] dark:text-[#facc15]" />
                   Tambah Kelas / eCourse Baru
                 </>
               )}
@@ -261,7 +261,7 @@ export function CourseEditorModal({
             disabled={busy}
             onClick={onClose}
             aria-label="Tutup editor kelas"
-            className="inline-grid h-10 w-10 shrink-0 place-items-center rounded-lg text-[#6e5357] transition-colors duration-150 hover:bg-[#f8ecee] hover:text-[#6b1420] disabled:opacity-50 dark:text-[#cbb7ba] dark:hover:bg-[#2b151a] dark:hover:text-[#e5bc5b]"
+            className="inline-grid h-10 w-10 shrink-0 place-items-center rounded-lg text-[#445978] transition-colors duration-150 hover:bg-[#fde7eb] hover:text-[#c8102e] disabled:opacity-50 dark:text-[#a3bad8] dark:hover:bg-[#17315e] dark:hover:text-[#facc15]"
           >
             <X className="h-5 w-5" />
           </button>
@@ -269,7 +269,7 @@ export function CourseEditorModal({
 
         <div className="grid gap-4 overflow-y-auto px-6 py-5">
           <div className="grid gap-4 sm:grid-cols-2">
-            <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2] sm:col-span-2">
+            <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc] sm:col-span-2">
               Judul kelas / eCourse
               <input
                 type="text"
@@ -279,7 +279,7 @@ export function CourseEditorModal({
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="Contoh: Kelas Editing CapCut & Reels"
-                className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
               />
             </label>
 
@@ -287,7 +287,7 @@ export function CourseEditorModal({
               <div className="flex items-center justify-between gap-2">
                 <label
                   htmlFor="modal-course-category"
-                  className="text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]"
+                  className="text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]"
                 >
                   Kategori
                 </label>
@@ -298,7 +298,7 @@ export function CourseEditorModal({
                     setAddingCategory((prev) => !prev);
                     setNewCategoryName('');
                   }}
-                  className="text-[11px] font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+                  className="text-[11px] font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
                 >
                   {addingCategory ? 'Pilih dari daftar' : '+ Tambah kategori'}
                 </button>
@@ -320,12 +320,12 @@ export function CourseEditorModal({
                       }
                     }}
                     placeholder="Nama kategori baru"
-                    className="h-11 min-w-0 flex-1 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                    className="h-11 min-w-0 flex-1 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                   />
                   <button
                     type="button"
                     onClick={handleConfirmNewCategory}
-                    className="inline-flex h-11 items-center rounded-lg bg-[#6b1420] px-3 text-xs font-bold text-white hover:bg-[#510d16] whitespace-nowrap shrink-0"
+                    className="inline-flex h-11 items-center rounded-lg bg-[#c8102e] px-3 text-xs font-bold text-white hover:bg-[#a80d26] whitespace-nowrap shrink-0"
                   >
                     Pakai
                   </button>
@@ -343,7 +343,7 @@ export function CourseEditorModal({
                       setCategory(e.target.value);
                     }
                   }}
-                  className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                  className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                 >
                   {availableCategories.map((cat) => (
                     <option key={cat} value={cat}>
@@ -355,12 +355,12 @@ export function CourseEditorModal({
               )}
             </div>
 
-            <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+            <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
               Tingkat
               <select
                 value={level}
                 onChange={(e) => setLevel(e.target.value)}
-                className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
               >
                 <option value="Pemula">Pemula</option>
                 <option value="Menengah">Menengah</option>
@@ -368,7 +368,7 @@ export function CourseEditorModal({
               </select>
             </label>
 
-            <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2] sm:col-span-2">
+            <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc] sm:col-span-2">
               Deskripsi singkat
               <textarea
                 required
@@ -378,19 +378,19 @@ export function CourseEditorModal({
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
                 placeholder="Jelaskan manfaat utama kelas atau eCourse ini dalam 1–2 kalimat."
-                className="rounded-lg border border-[#dfd2bd] bg-white p-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                className="rounded-lg border border-[#bcd1ed] bg-white p-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
               />
             </label>
           </div>
 
           {mode === 'create' ? (
-            <div className="grid gap-3 border-t border-[#eae0d0] pt-4 dark:border-[#3b2328]">
+            <div className="grid gap-3 border-t border-[#cfe0f5] pt-4 dark:border-[#21447a]">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <h3 className="text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <h3 className="text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Materi Pelajaran Awal ({lessons.length}/50)
                   </h3>
-                  <p className="text-[11px] text-[#6e5357] dark:text-[#cbb7ba]">
+                  <p className="text-[11px] text-[#445978] dark:text-[#a3bad8]">
                     Tambahkan minimal 1 materi sekarang. Setelah kelas dibuat, kamu juga bisa menambah, mengedit, atau menghapus materi langsung di Daftar Pelajaran.
                   </p>
                 </div>
@@ -398,9 +398,9 @@ export function CourseEditorModal({
                   <button
                     type="button"
                     onClick={addLessonDraft}
-                    className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#e3cc98] bg-[#fbf3e2] px-2.5 text-xs font-bold text-[#6b1420] hover:bg-[#f6ebc8] whitespace-nowrap dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#322316]"
+                    className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#f4d35e] bg-[#fefce8] px-2.5 text-xs font-bold text-[#c8102e] hover:bg-[#fef08a] whitespace-nowrap dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#1d2f4e]"
                   >
-                    <Plus className="h-3.5 w-3.5 text-[#9a7414] dark:text-[#e5bc5b]" />
+                    <Plus className="h-3.5 w-3.5 text-[#8a6100] dark:text-[#facc15]" />
                     Tambah materi
                   </button>
                 )}
@@ -417,7 +417,7 @@ export function CourseEditorModal({
                 return (
                   <div
                     key={idx}
-                    className="overflow-hidden rounded-xl border border-[#eae0d0] bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#231519]"
+                    className="overflow-hidden rounded-xl border border-[#cfe0f5] bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#132b54]"
                   >
                     <div className="flex items-center justify-between gap-2 px-3.5 py-2.5">
                       <button
@@ -426,22 +426,22 @@ export function CourseEditorModal({
                         aria-expanded={isExpanded}
                         className="flex min-w-0 flex-1 items-center gap-2.5 text-left"
                       >
-                        <span className="font-mono-code rounded bg-[#f8ecee] px-2 py-0.5 text-[11px] font-bold text-[#6b1420] shrink-0 dark:bg-[#38141c] dark:text-[#e5bc5b]">
+                        <span className="font-mono-code rounded bg-[#fde7eb] px-2 py-0.5 text-[11px] font-bold text-[#c8102e] shrink-0 dark:bg-[#38141c] dark:text-[#facc15]">
                           {String(idx + 1).padStart(2, '0')}
                         </span>
                         <span className="min-w-0 flex-1">
-                          <span className="block truncate text-xs font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                          <span className="block truncate text-xs font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                             {lesson.title.trim() || `Materi ke-${idx + 1}`}
                           </span>
-                          <span className="block truncate text-[11px] text-[#6e5357] dark:text-[#cbb7ba]">
+                          <span className="block truncate text-[11px] text-[#445978] dark:text-[#a3bad8]">
                             {lesson.module.trim() ? `${lesson.module.trim()} · ` : ''}
                             {lesson.minutes} menit
                           </span>
                         </span>
                         {isExpanded ? (
-                          <ChevronUp className="h-4 w-4 shrink-0 text-[#6e5357] dark:text-[#cbb7ba]" />
+                          <ChevronUp className="h-4 w-4 shrink-0 text-[#445978] dark:text-[#a3bad8]" />
                         ) : (
-                          <ChevronDown className="h-4 w-4 shrink-0 text-[#6e5357] dark:text-[#cbb7ba]" />
+                          <ChevronDown className="h-4 w-4 shrink-0 text-[#445978] dark:text-[#a3bad8]" />
                         )}
                       </button>
 
@@ -450,7 +450,7 @@ export function CourseEditorModal({
                           type="button"
                           onClick={() => removeLessonDraft(idx)}
                           aria-label={`Hapus materi ${idx + 1}`}
-                          className="inline-grid h-7 w-7 shrink-0 place-items-center rounded border border-[#eae0d0] bg-white text-[#932e4c] hover:bg-[#fff0f2] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                          className="inline-grid h-7 w-7 shrink-0 place-items-center rounded border border-[#cfe0f5] bg-white text-[#c8102e] hover:bg-[#feecef] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-rose-300 dark:hover:bg-rose-950/50"
                         >
                           <Trash2 className="h-3.5 w-3.5" />
                         </button>
@@ -458,7 +458,7 @@ export function CourseEditorModal({
                     </div>
 
                     {isExpanded && (
-                      <div className="grid gap-3 border-t border-[#eae0d0] p-3.5 dark:border-[#3b2328]">
+                      <div className="grid gap-3 border-t border-[#cfe0f5] p-3.5 dark:border-[#21447a]">
                         <div className="grid gap-3 sm:grid-cols-[1fr_110px]">
                           <input
                             type="text"
@@ -466,7 +466,7 @@ export function CourseEditorModal({
                             value={lesson.title}
                             onChange={(e) => updateLesson(idx, { title: e.target.value })}
                             placeholder="Judul materi (mis. Dasar Pengenalan)"
-                            className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                            className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                           />
                           <input
                             type="number"
@@ -478,7 +478,7 @@ export function CourseEditorModal({
                               updateLesson(idx, { minutes: Number(e.target.value) || 5 })
                             }
                             aria-label="Durasi menit"
-                            className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] tabular-nums focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                            className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] tabular-nums focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                           />
                         </div>
 
@@ -490,7 +490,7 @@ export function CourseEditorModal({
                             value={lesson.module}
                             onChange={(e) => updateLesson(idx, { module: e.target.value })}
                             placeholder="Kelompok / Bab (opsional)"
-                            className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                            className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                           />
                           <input
                             type="url"
@@ -499,7 +499,7 @@ export function CourseEditorModal({
                               updateLesson(idx, { youtubeUrl: e.target.value })
                             }
                             placeholder="Link YouTube materi (opsional)"
-                            className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                            className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                           />
                         </div>
 
@@ -511,7 +511,7 @@ export function CourseEditorModal({
                             updateLesson(idx, { paragraph1: e.target.value })
                           }
                           placeholder="Materi / ringkasan utama (wajib jika tanpa link YouTube)"
-                          className="rounded-lg border border-[#dfd2bd] bg-white p-2.5 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                          className="rounded-lg border border-[#bcd1ed] bg-white p-2.5 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                         />
 
                         <input
@@ -519,7 +519,7 @@ export function CourseEditorModal({
                           value={lesson.exercise}
                           onChange={(e) => updateLesson(idx, { exercise: e.target.value })}
                           placeholder="Latihan singkat (opsional)"
-                          className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                          className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                         />
                       </div>
                     )}
@@ -528,31 +528,31 @@ export function CourseEditorModal({
               })}
             </div>
           ) : (
-            <p className="rounded-xl border border-[#eae0d0] bg-[#fbf8f3] px-3.5 py-2.5 text-xs text-[#6e5357] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba]">
+            <p className="rounded-xl border border-[#cfe0f5] bg-[#eef4fc] px-3.5 py-2.5 text-xs text-[#445978] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8]">
               Materi pelajaran ({initialCourse?.lessons.length ?? 0} materi) tetap tersimpan dan bisa ditambah, diedit, atau dihapus langsung di bagian <strong>Daftar pelajaran</strong>.
             </p>
           )}
 
           {displayedError && (
-            <p role="alert" className="rounded-lg bg-[#fff0f2] px-3 py-2 text-xs font-medium text-[#932e4c] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
+            <p role="alert" className="rounded-lg bg-[#feecef] px-3 py-2 text-xs font-medium text-[#c8102e] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
               {displayedError}
             </p>
           )}
         </div>
 
-        <div className="flex flex-wrap items-center justify-end gap-2.5 border-t border-[#eae0d0] bg-[#fdfbf7] px-6 py-4 dark:border-[#3b2328] dark:bg-[#160d10]">
+        <div className="flex flex-wrap items-center justify-end gap-2.5 border-t border-[#cfe0f5] bg-[#fdfbf7] px-6 py-4 dark:border-[#21447a] dark:bg-[#091933]">
           <button
             type="button"
             disabled={busy}
             onClick={onClose}
-            className="inline-flex h-10 items-center justify-center rounded-lg border border-[#eae0d0] bg-white px-4 text-xs font-bold text-[#6e5357] hover:bg-[#fbf8f3] disabled:opacity-60 whitespace-nowrap dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:bg-[#2b151a]"
+            className="inline-flex h-10 items-center justify-center rounded-lg border border-[#cfe0f5] bg-white px-4 text-xs font-bold text-[#445978] hover:bg-[#eef4fc] disabled:opacity-60 whitespace-nowrap dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:bg-[#17315e]"
           >
             Batal
           </button>
           <button
             type="submit"
             disabled={busy}
-            className="inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-[#6b1420] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] disabled:opacity-60 whitespace-nowrap"
+            className="inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-[#c8102e] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] disabled:opacity-60 whitespace-nowrap"
           >
             {busy
               ? 'Menyimpan...'
@@ -603,10 +603,10 @@ export function CourseDeleteModal({
         e.preventDefault();
         if (!busy) onClose();
       }}
-      className="m-auto w-[min(440px,calc(100%-32px))] rounded-2xl border border-[#eae0d0] bg-white p-6 text-[#2d0a10] shadow-2xl backdrop:bg-[#1f060a]/60 backdrop:backdrop-blur-xs dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2]"
+      className="m-auto w-[min(440px,calc(100%-32px))] rounded-2xl border border-[#cfe0f5] bg-white p-6 text-[#0b1f3f] shadow-2xl backdrop:bg-[#05142d]/60 backdrop:backdrop-blur-xs dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc]"
     >
       <div className="flex items-start justify-between gap-3">
-        <div className="grid h-10 w-10 place-items-center rounded-xl bg-[#fff0f2] text-[#932e4c] dark:bg-rose-950/50 dark:text-rose-200">
+        <div className="grid h-10 w-10 place-items-center rounded-xl bg-[#feecef] text-[#c8102e] dark:bg-rose-950/50 dark:text-rose-200">
           <Trash2 className="h-5 w-5" />
         </div>
         <button
@@ -614,21 +614,21 @@ export function CourseDeleteModal({
           disabled={busy}
           onClick={onClose}
           aria-label="Tutup konfirmasi hapus kelas"
-          className="inline-grid h-9 w-9 place-items-center rounded-lg text-[#6e5357] hover:bg-[#f8ecee] hover:text-[#6b1420] disabled:opacity-50 dark:text-[#cbb7ba] dark:hover:bg-[#2b151a] dark:hover:text-[#e5bc5b]"
+          className="inline-grid h-9 w-9 place-items-center rounded-lg text-[#445978] hover:bg-[#fde7eb] hover:text-[#c8102e] disabled:opacity-50 dark:text-[#a3bad8] dark:hover:bg-[#17315e] dark:hover:text-[#facc15]"
         >
           <X className="h-4 w-4" />
         </button>
       </div>
 
-      <h2 id="course-delete-title" className="mt-4 text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+      <h2 id="course-delete-title" className="mt-4 text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
         Hapus Kelas Ini?
       </h2>
-      <p className="mt-1.5 text-sm leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
-        Kelas <span className="font-bold text-[#2d0a10] dark:text-[#f5ece2]">"{course.title}"</span> beserta {course.lessons.length} materi pelajaran di dalamnya akan dihapus permanen.
+      <p className="mt-1.5 text-sm leading-relaxed text-[#445978] dark:text-[#a3bad8]">
+        Kelas <span className="font-bold text-[#0b1f3f] dark:text-[#edf3fc]">"{course.title}"</span> beserta {course.lessons.length} materi pelajaran di dalamnya akan dihapus permanen.
       </p>
 
       {error && (
-        <p role="alert" className="mt-3 rounded-lg bg-[#fff0f2] px-3 py-2 text-xs font-medium text-[#932e4c] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
+        <p role="alert" className="mt-3 rounded-lg bg-[#feecef] px-3 py-2 text-xs font-medium text-[#c8102e] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
           {error}
         </p>
       )}
@@ -638,7 +638,7 @@ export function CourseDeleteModal({
           type="button"
           disabled={busy}
           onClick={onClose}
-          className="inline-flex h-10 items-center justify-center rounded-lg border border-[#eae0d0] bg-white px-4 text-xs font-bold text-[#6e5357] hover:bg-[#fbf8f3] disabled:opacity-60 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:bg-[#2b151a]"
+          className="inline-flex h-10 items-center justify-center rounded-lg border border-[#cfe0f5] bg-white px-4 text-xs font-bold text-[#445978] hover:bg-[#eef4fc] disabled:opacity-60 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:bg-[#17315e]"
         >
           Batal
         </button>
@@ -646,7 +646,7 @@ export function CourseDeleteModal({
           type="button"
           disabled={busy}
           onClick={() => void onConfirm()}
-          className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg bg-[#932e4c] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#77213b] disabled:opacity-60"
+          className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#77213b] disabled:opacity-60"
         >
           <Trash2 className="h-3.5 w-3.5" />
           {busy ? 'Menghapus...' : 'Ya, Hapus Kelas'}

@@ -2,34 +2,34 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-maroon-50: #fdf2f4;
-  --color-maroon-100: #fbe6e9;
-  --color-maroon-200: #f4cdd3;
-  --color-maroon-700: #8f1d2c;
-  --color-maroon-800: #6b1420;
-  --color-maroon-900: #510d16;
-  --color-maroon-950: #33060c;
+  --color-maroon-50: #fef2f4;
+  --color-maroon-100: #fde2e6;
+  --color-maroon-200: #f7b4be;
+  --color-maroon-700: #c8102e;
+  --color-maroon-800: #0d47a1;
+  --color-maroon-900: #0b2e66;
+  --color-maroon-950: #071e44;
 
-  --color-gold-50: #fef9e7;
-  --color-gold-100: #fcf0c3;
-  --color-gold-200: #f7df87;
-  --color-gold-300: #f0cb51;
-  --color-gold-400: #e5bc5b;
-  --color-gold-500: #d4a12a;
-  --color-gold-700: #9a7414;
+  --color-gold-50: #fefce8;
+  --color-gold-100: #fef9c3;
+  --color-gold-200: #fef08a;
+  --color-gold-300: #ffe033;
+  --color-gold-400: #facc15;
+  --color-gold-500: #eab308;
+  --color-gold-700: #8a6100;
 }
 
 :root {
   color-scheme: light;
-  --ink: #2d0a10;
-  --muted: #6e5357;
-  --primary: #570d14;
-  --strong-primary: #42080e;
-  --gold: #9a7414;
-  --gold-light: #e5bc5b;
-  --gold-bg: #fbf3dc;
-  --line: #e6dbc8;
-  --canvas: #fbf7ec;
+  --ink: #0b1f3f;
+  --muted: #445978;
+  --primary: #c8102e;
+  --strong-primary: #9e0b22;
+  --gold: #8a6100;
+  --gold-light: #facc15;
+  --gold-bg: #fef9c3;
+  --line: #c6d9f1;
+  --canvas: #f3f7fd;
   --surface: #ffffff;
   --sidebar: 264px;
   --header: 60px;
@@ -40,16 +40,16 @@
 
 .dark {
   color-scheme: dark;
-  --ink: #f5ece2;
-  --muted: #cbb7ba;
-  --primary: #8f1d2c;
-  --strong-primary: #6b1420;
-  --gold: #e5bc5b;
-  --gold-light: #f0cb6e;
-  --gold-bg: #261b12;
-  --line: #3b2328;
-  --canvas: #120b0d;
-  --surface: #1b1114;
+  --ink: #edf3fc;
+  --muted: #a3bad8;
+  --primary: #d91b24;
+  --strong-primary: #c8102e;
+  --gold: #facc15;
+  --gold-light: #ffe033;
+  --gold-bg: #17253e;
+  --line: #21447a;
+  --canvas: #07142b;
+  --surface: #0e2244;
 }
 
 @layer base {
@@ -123,34 +123,32 @@
 }
 
 .bg-maroon-hero {
-  background: radial-gradient(circle at 82% 18%, rgba(229, 188, 91, 0.16), transparent 46%),
-    linear-gradient(145deg, #42080e 0%, #5c101a 52%, #33060c 100%);
+  background-color: #0b2e66;
 }
 
 .dark .bg-maroon-hero {
-  background: radial-gradient(circle at 82% 18%, rgba(229, 188, 91, 0.13), transparent 48%),
-    linear-gradient(145deg, #25080d 0%, #3a0c13 50%, #160609 100%);
+  background-color: #071b3d;
 }
 
-/* Dark maroon sidebar custom scrollbar */
+/* Cyclops Blue sidebar custom scrollbar with Wolverine Yellow thumb */
 .sidebar-scroll::-webkit-scrollbar {
   width: 6px;
 }
 
 .sidebar-scroll::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .sidebar-scroll::-webkit-scrollbar-thumb {
-  background: rgba(229, 188, 91, 0.28);
+  background: rgba(250, 204, 21, 0.35);
   border-radius: 9999px;
 }
 
 .sidebar-scroll::-webkit-scrollbar-thumb:hover {
-  background: rgba(229, 188, 91, 0.45);
+  background: rgba(250, 204, 21, 0.58);
 }
 
-/* Hero layered document motif in Gold & Maroon */
+/* Hero layered document motif in Wolverine Yellow, Cyclops Blue & Spider-Man Red */
 .product-hero-art {
   position: relative;
   display: grid;
@@ -165,10 +163,10 @@
   width: 170px;
   height: 170px;
   border-radius: 9999px;
-  border: 1px solid rgba(229, 188, 91, 0.28);
+  border: 1px solid rgba(250, 204, 21, 0.34);
   box-shadow:
-    0 0 0 26px rgba(229, 188, 91, 0.07),
-    0 0 0 54px rgba(229, 188, 91, 0.03);
+    0 0 0 26px rgba(250, 204, 21, 0.08),
+    0 0 0 54px rgba(200, 16, 46, 0.08);
 }
 
 .product-hero-sheet {
@@ -176,12 +174,12 @@
   width: 92px;
   height: 110px;
   border-radius: 13px;
-  background: #f6ebc8;
-  color: #570d14;
+  background: #fef08a;
+  color: #0b2e66;
   display: grid;
   place-items: center;
   transform: rotate(-10deg);
-  box-shadow: 0 20px 40px rgba(24, 5, 8, 0.45);
+  box-shadow: 0 20px 40px rgba(7, 20, 43, 0.48);
 }
 
 .product-hero-sheet::before {
@@ -189,7 +187,7 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  border: 1px solid rgba(246, 235, 200, 0.5);
+  border: 1px solid rgba(250, 204, 21, 0.58);
   transform: translate(18px, -8px) rotate(22deg);
   z-index: -1;
 }

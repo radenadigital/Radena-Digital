@@ -29,11 +29,11 @@ export function OfflineIndicator({ hasBottomNav = false }: OfflineIndicatorProps
     <div
       role="status"
       aria-live="polite"
-      className={`fixed left-4 z-40 flex max-w-[calc(100vw-2rem)] items-center gap-2 rounded-xl border border-[#E3BC55]/45 bg-[#2d0a10]/95 px-3.5 py-2.5 text-[12.5px] font-medium text-[#fbf7ec] shadow-lg backdrop-blur-sm ${
+      className={`fixed left-4 z-40 flex max-w-[calc(100vw-2rem)] items-center gap-2 rounded-xl border border-[#facc15]/45 bg-[#0b1f3f]/95 px-3.5 py-2.5 text-[12.5px] font-medium text-[#f3f7fd] shadow-lg backdrop-blur-sm ${
         hasBottomNav ? 'bottom-[calc(76px+env(safe-area-inset-bottom))] lg:bottom-5' : 'bottom-5'
       }`}
     >
-      <WifiOff className="h-4 w-4 shrink-0 text-[#E3BC55]" />
+      <WifiOff className="h-4 w-4 shrink-0 text-[#facc15]" />
       <span>Mode offline — menampilkan konten tersimpan.</span>
     </div>
   );

@@ -53,16 +53,16 @@ export function PWAInstallModal({
       aria-labelledby="pwa-install-title"
     >
       <div
-        className="w-full max-w-[440px] max-h-[90dvh] overflow-y-auto rounded-t-[24px] border border-[#e6dfd1] bg-white px-5 pb-6 pt-5 text-zinc-900 shadow-2xl sm:rounded-[22px] sm:px-6 sm:pb-6 sm:pt-6 dark:border-white/10 dark:bg-[#1b1113] dark:text-[#f8f3e8]"
+        className="w-full max-w-[440px] max-h-[90dvh] overflow-y-auto rounded-t-[24px] border border-[#e6dfd1] bg-white px-5 pb-6 pt-5 text-zinc-900 shadow-2xl sm:rounded-[22px] sm:px-6 sm:pb-6 sm:pt-6 dark:border-white/10 dark:bg-[#0e2244] dark:text-[#eef4fc]"
         onClick={(event) => event.stopPropagation()}
       >
         <div className="mb-5 flex items-start justify-between gap-3">
           <div className="min-w-0">
             <h2
               id="pwa-install-title"
-              className="text-[19px] font-bold leading-snug tracking-tight text-zinc-900 dark:text-[#f8f3e8]"
+              className="text-[19px] font-bold leading-snug tracking-tight text-zinc-900 dark:text-[#eef4fc]"
             >
-              Pasang Mesin Digital di Layar Utama HP
+              Pasang Mesin Aset Digital di Layar Utama HP
             </h2>
             <p className="mt-1.5 text-[13.5px] leading-relaxed text-zinc-600 dark:text-[#d5cab9]">
               Akses cepat seperti aplikasi Android tanpa perlu unduh file APK.
@@ -83,7 +83,7 @@ export function PWAInstallModal({
             <button
               type="button"
               onClick={handleNativeInstall}
-              className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[14px] bg-[#6B1420] px-4 py-3 text-[14px] font-semibold text-[#fbf7ec] shadow-sm transition hover:bg-[#57101a] dark:bg-[#821b29] dark:hover:bg-[#932131]"
+              className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[14px] bg-[#c8102e] px-4 py-3 text-[14px] font-semibold text-[#f3f7fd] shadow-sm transition hover:bg-[#57101a] dark:bg-[#d91b24] dark:hover:bg-[#e11d2a]"
             >
               <Download className="h-4 w-4 shrink-0" />
               <span>Instal Aplikasi Sekarang</span>
@@ -93,14 +93,14 @@ export function PWAInstallModal({
           <div
             className={`rounded-[16px] border px-4 py-4 ${
               androidHighlight
-                ? 'border-[#6B1420]/45 bg-[#6B1420]/[0.05] dark:border-[#E3BC55]/45 dark:bg-[#E3BC55]/[0.07]'
+                ? 'border-[#c8102e]/45 bg-[#c8102e]/[0.05] dark:border-[#facc15]/45 dark:bg-[#facc15]/[0.07]'
                 : 'border-zinc-200 bg-zinc-50 dark:border-white/10 dark:bg-white/[0.04]'
             }`}
           >
             <h3
               className={`text-[14.5px] font-semibold ${
                 androidHighlight
-                  ? 'text-[#6B1420] dark:text-[#E3BC55]'
+                  ? 'text-[#c8102e] dark:text-[#facc15]'
                   : 'text-zinc-800 dark:text-[#f3ebdc]'
               }`}
             >
@@ -112,21 +112,21 @@ export function PWAInstallModal({
                 2. Pilih <strong className="font-semibold text-zinc-900 dark:text-white">Tambahkan ke layar utama</strong> atau{' '}
                 <strong className="font-semibold text-zinc-900 dark:text-white">Instal aplikasi</strong>.
               </li>
-              <li>3. Ikon Mesin Digital langsung muncul di menu aplikasi HP Anda.</li>
+              <li>3. Ikon Mesin Aset Digital langsung muncul di menu aplikasi HP Anda.</li>
             </ol>
           </div>
 
           <div
             className={`rounded-[16px] border px-4 py-4 ${
               iosHighlight
-                ? 'border-[#6B1420]/45 bg-[#6B1420]/[0.05] dark:border-[#E3BC55]/45 dark:bg-[#E3BC55]/[0.07]'
+                ? 'border-[#c8102e]/45 bg-[#c8102e]/[0.05] dark:border-[#facc15]/45 dark:bg-[#facc15]/[0.07]'
                 : 'border-zinc-200 bg-zinc-50 dark:border-white/10 dark:bg-white/[0.04]'
             }`}
           >
             <h3
               className={`text-[14.5px] font-semibold ${
                 iosHighlight
-                  ? 'text-[#6B1420] dark:text-[#E3BC55]'
+                  ? 'text-[#c8102e] dark:text-[#facc15]'
                   : 'text-zinc-800 dark:text-[#f3ebdc]'
               }`}
             >
@@ -149,7 +149,7 @@ export function PWAInstallModal({
         <button
           type="button"
           onClick={onClose}
-          className="mt-5 flex min-h-[48px] w-full items-center justify-center rounded-[14px] bg-[#E3BC55] px-4 py-3 text-[15px] font-bold text-[#2d0a10] transition hover:bg-[#d8ab43] active:scale-[0.99]"
+          className="mt-5 flex min-h-[48px] w-full items-center justify-center rounded-[14px] bg-[#facc15] px-4 py-3 text-[15px] font-bold text-[#0b1f3f] transition hover:bg-[#eab308] active:scale-[0.99]"
         >
           Mengerti
         </button>

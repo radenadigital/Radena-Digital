@@ -68,7 +68,7 @@ function CourseThumbnail({ course }: { course: CourseItem }) {
   const [imgFailed, setImgFailed] = useState(false);
 
   return (
-    <div className="relative aspect-[2.15/1] w-full overflow-hidden bg-[#f8ecee] dark:bg-[#231519]">
+    <div className="relative aspect-[2.15/1] w-full overflow-hidden bg-[#fde7eb] dark:bg-[#132b54]">
       {!imgFailed ? (
         <img
           src={course.image}
@@ -79,8 +79,8 @@ function CourseThumbnail({ course }: { course: CourseItem }) {
           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
         />
       ) : (
-        <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#f8ecee] to-[#fbf3e2] p-4 text-center dark:from-[#2b151a] dark:to-[#261b12]">
-          <span className="text-xs font-bold text-[#6b1420] dark:text-[#e5bc5b]">{course.title}</span>
+        <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#fde7eb] to-[#fefce8] p-4 text-center dark:from-[#17315e] dark:to-[#17253e]">
+          <span className="text-xs font-bold text-[#c8102e] dark:text-[#facc15]">{course.title}</span>
         </div>
       )}
     </div>
@@ -122,7 +122,7 @@ export function CourseGrid({
         return (
           <article
             key={course.id}
-            className="group flex flex-col overflow-hidden rounded-[16px] border border-[#e6dbc8] bg-white p-2.5 shadow-[0_2px_10px_rgba(45,10,16,0.04)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#d4be96] hover:shadow-md dark:border-[#3b2328] dark:bg-[#1b1114] dark:shadow-none dark:hover:border-[#5b4322]"
+            className="group flex flex-col overflow-hidden rounded-[16px] border border-[#c6d9f1] bg-white p-2.5 shadow-[0_2px_10px_rgba(45,10,16,0.04)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#e6c656] hover:shadow-md dark:border-[#21447a] dark:bg-[#0e2244] dark:shadow-none dark:hover:border-[#6e5508]"
           >
             <button
               type="button"
@@ -135,42 +135,42 @@ export function CourseGrid({
 
             <div className="flex flex-1 flex-col px-2.5 pt-3.5 pb-2">
               {/* Clean unboxed metadata */}
-              <div className="flex items-center gap-1.5 text-xs font-semibold text-[#6e5357] dark:text-[#cbb7ba]">
-                <span className="text-[#570d14] dark:text-[#e5bc5b]">{course.category}</span>
+              <div className="flex items-center gap-1.5 text-xs font-semibold text-[#445978] dark:text-[#a3bad8]">
+                <span className="text-[#c8102e] dark:text-[#facc15]">{course.category}</span>
                 <span aria-hidden="true">·</span>
                 <span>{course.level}</span>
                 <span aria-hidden="true">·</span>
                 {freeCourse ? (
                   <span className="text-[#246047] dark:text-emerald-300">Gratis</span>
                 ) : (
-                  <span className="inline-flex items-center gap-1 font-bold text-[#9a7414] dark:text-[#e5bc5b]">
+                  <span className="inline-flex items-center gap-1 font-bold text-[#8a6100] dark:text-[#facc15]">
                     <Crown className="h-3 w-3" />
                     Full Akses
                   </span>
                 )}
               </div>
 
-              <h3 className="font-display-serif mt-2 text-[18px] font-bold leading-snug tracking-tight text-[#2d0a10] dark:text-[#f5ece2]">
+              <h3 className="font-display-serif mt-2 text-[18px] font-bold leading-snug tracking-tight text-[#0b1f3f] dark:text-[#edf3fc]">
                 <button
                   type="button"
                   onClick={() => onOpenCourse(course.id)}
-                  className="text-left transition-colors duration-150 hover:text-[#570d14] dark:hover:text-[#e5bc5b]"
+                  className="text-left transition-colors duration-150 hover:text-[#c8102e] dark:hover:text-[#facc15]"
                 >
                   {course.title}
                 </button>
               </h3>
 
-              <p className="mt-1.5 text-[13px] leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="mt-1.5 text-[13px] leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                 {course.description}
               </p>
 
               {doneCount > 0 && (
-                <div className="mt-4 flex items-center gap-2.5 text-xs font-semibold text-[#6b1420] tabular-nums dark:text-[#e5bc5b]">
+                <div className="mt-4 flex items-center gap-2.5 text-xs font-semibold text-[#c8102e] tabular-nums dark:text-[#facc15]">
                   <progress
                     value={doneCount}
                     max={course.lessons.length}
                     aria-label="Progres kelas"
-                    className="h-1.5 w-full overflow-hidden rounded-full accent-[#6b1420] dark:accent-[#e5bc5b]"
+                    className="h-1.5 w-full overflow-hidden rounded-full accent-[#c8102e] dark:accent-[#facc15]"
                   />
                   <span className="whitespace-nowrap shrink-0">
                     {doneCount}/{course.lessons.length} selesai
@@ -178,7 +178,7 @@ export function CourseGrid({
                 </div>
               )}
 
-              <div className="mt-auto flex items-center gap-3 border-t border-[#eae0d0] pt-3.5 text-xs font-semibold text-[#6e5357] tabular-nums dark:border-[#3b2328] dark:text-[#cbb7ba]">
+              <div className="mt-auto flex items-center gap-3 border-t border-[#cfe0f5] pt-3.5 text-xs font-semibold text-[#445978] tabular-nums dark:border-[#21447a] dark:text-[#a3bad8]">
                 <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
                   <BookOpen className="h-3.5 w-3.5" />
                   {moduleCount > 0
@@ -197,7 +197,7 @@ export function CourseGrid({
                         onClick={() => onEditCourse(course)}
                         aria-label={`Edit kelas ${course.title}`}
                         title="Edit info kelas"
-                        className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#e3cc98] bg-[#fbf3e2] text-[#6b1420] transition-colors hover:bg-[#f6ebc8] dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#322316]"
+                        className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#f4d35e] bg-[#fefce8] text-[#c8102e] transition-colors hover:bg-[#fef08a] dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#1d2f4e]"
                       >
                         <Pencil className="h-3.5 w-3.5" />
                       </button>
@@ -206,7 +206,7 @@ export function CourseGrid({
                         onClick={() => onDeleteCourse(course)}
                         aria-label={`Hapus kelas ${course.title}`}
                         title="Hapus kelas"
-                        className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#eae0d0] bg-white text-[#932e4c] transition-colors hover:bg-[#fff0f2] dark:border-[#3b2328] dark:bg-[#231519] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                        className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#cfe0f5] bg-white text-[#c8102e] transition-colors hover:bg-[#feecef] dark:border-[#21447a] dark:bg-[#132b54] dark:text-rose-300 dark:hover:bg-rose-950/50"
                       >
                         <Trash2 className="h-3.5 w-3.5" />
                       </button>
@@ -223,8 +223,8 @@ export function CourseGrid({
                     }
                     className={`inline-grid h-8 w-8 place-items-center rounded-lg transition-colors duration-150 ${
                       !freeCourse && member && !unlocked
-                        ? 'bg-[#fbf3e2] text-[#9a7414] hover:bg-[#f6ebc8] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#322316]'
-                        : 'bg-[#f8ecee] text-[#6b1420] hover:bg-[#f1dce0] dark:bg-[#2b151a] dark:text-[#e5bc5b] dark:hover:bg-[#381a21]'
+                        ? 'bg-[#fefce8] text-[#8a6100] hover:bg-[#fef08a] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#1d2f4e]'
+                        : 'bg-[#fde7eb] text-[#c8102e] hover:bg-[#f1dce0] dark:bg-[#17315e] dark:text-[#facc15] dark:hover:bg-[#381a21]'
                     }`}
                   >
                     {!freeCourse && (!member || !unlocked) ? (
@@ -309,22 +309,22 @@ function LessonReader({
   const embedUrl = youtubeUrl ? getYouTubeEmbedUrl(youtubeUrl) : null;
 
   return (
-    <article className="rounded-2xl border border-[#eae0d0] bg-white p-6 sm:p-8 dark:border-[#3b2328] dark:bg-[#1b1114]">
-      <p className="text-xs font-bold tracking-wide text-[#9a7414] tabular-nums dark:text-[#e5bc5b]">
+    <article className="rounded-2xl border border-[#cfe0f5] bg-white p-6 sm:p-8 dark:border-[#21447a] dark:bg-[#0e2244]">
+      <p className="text-xs font-bold tracking-wide text-[#8a6100] tabular-nums dark:text-[#facc15]">
         {lesson.module ? `${lesson.module} · ` : ''}
         Pelajaran {index + 1} dari {course.lessons.length}
       </p>
-      <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#2d0a10] sm:text-3xl dark:text-[#f5ece2]">
+      <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#0b1f3f] sm:text-3xl dark:text-[#edf3fc]">
         {lesson.title}
       </h2>
-      <p className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-[#6e5357] tabular-nums dark:text-[#cbb7ba]">
+      <p className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-[#445978] tabular-nums dark:text-[#a3bad8]">
         <Clock className="h-3.5 w-3.5" />
         {lesson.minutes} menit · {embedUrl ? 'Video & materi' : 'Bacaan & latihan'}
       </p>
 
       {embedUrl && youtubeUrl && (
         <div className="mt-5 grid gap-2">
-          <div className="aspect-video w-full overflow-hidden rounded-xl border border-[#eae0d0] bg-[#1f060a] dark:border-[#3b2328]">
+          <div className="aspect-video w-full overflow-hidden rounded-xl border border-[#cfe0f5] bg-[#05142d] dark:border-[#21447a]">
             <iframe
               src={embedUrl}
               title={`Video ${lesson.title}`}
@@ -338,7 +338,7 @@ function LessonReader({
               href={getSafeHref(youtubeUrl)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
             >
               Buka video di YouTube
               <ExternalLink className="h-3.5 w-3.5" />
@@ -348,30 +348,30 @@ function LessonReader({
       )}
 
       {(paragraphs[0] || paragraphs[1]) && (
-        <div className={`mt-5 grid gap-4 text-[15px] leading-relaxed text-[#4d2c31] dark:text-[#dfd1c6] ${loading ? 'opacity-80' : ''}`}>
+        <div className={`mt-5 grid gap-4 text-[15px] leading-relaxed text-[#1e3a5f] dark:text-[#c9d9ee] ${loading ? 'opacity-80' : ''}`}>
           {paragraphs[0] && <p>{paragraphs[0]}</p>}
           {paragraphs[1] && <p>{paragraphs[1]}</p>}
         </div>
       )}
 
       {paragraphs[2] && (
-        <div className="mt-6 rounded-xl border border-[#e3cc98] bg-[#fbf3e2] p-4 dark:border-[#5b4322] dark:bg-[#261b12]">
-          <p className="flex items-center gap-2 text-xs font-extrabold text-[#6b1420] dark:text-[#e5bc5b]">
-            <Sparkles className="h-4 w-4 text-[#9a7414] dark:text-[#e5bc5b]" />
+        <div className="mt-6 rounded-xl border border-[#f4d35e] bg-[#fefce8] p-4 dark:border-[#6e5508] dark:bg-[#17253e]">
+          <p className="flex items-center gap-2 text-xs font-extrabold text-[#c8102e] dark:text-[#facc15]">
+            <Sparkles className="h-4 w-4 text-[#8a6100] dark:text-[#facc15]" />
             Latihan singkat
           </p>
-          <p className="mt-1.5 text-sm leading-relaxed text-[#4d2c31] dark:text-[#dfd1c6]">{paragraphs[2]}</p>
+          <p className="mt-1.5 text-sm leading-relaxed text-[#1e3a5f] dark:text-[#c9d9ee]">{paragraphs[2]}</p>
         </div>
       )}
 
-      <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#eae0d0] pt-5 dark:border-[#3b2328]">
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#cfe0f5] pt-5 dark:border-[#21447a]">
         <button
           type="button"
           onClick={onToggle}
           className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors duration-150 whitespace-nowrap ${
             isCompleted
-              ? 'border border-[#e5ced2] bg-white text-[#6b1420] hover:bg-[#f8ecee] dark:border-[#4b272e] dark:bg-[#231519] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]'
-              : 'bg-[#6b1420] text-white shadow-xs hover:bg-[#510d16]'
+              ? 'border border-[#d4e2f4] bg-white text-[#c8102e] hover:bg-[#fde7eb] dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#facc15] dark:hover:bg-[#17315e]'
+              : 'bg-[#c8102e] text-white shadow-xs hover:bg-[#a80d26]'
           }`}
         >
           <CheckCircle2 className="h-4 w-4" />
@@ -382,7 +382,7 @@ function LessonReader({
           <button
             type="button"
             onClick={onNext}
-            className="inline-flex h-10 items-center gap-1.5 text-xs font-extrabold text-[#6b1420] hover:underline whitespace-nowrap dark:text-[#e5bc5b]"
+            className="inline-flex h-10 items-center gap-1.5 text-xs font-extrabold text-[#c8102e] hover:underline whitespace-nowrap dark:text-[#facc15]"
           >
             Pelajaran selanjutnya
             <ArrowRight className="h-4 w-4" />
@@ -690,7 +690,7 @@ export function CoursesView({
           <button
             type="button"
             onClick={() => onSelectCourse(null)}
-            className="inline-flex h-10 items-center gap-1.5 text-xs font-extrabold text-[#6b1420] hover:underline whitespace-nowrap dark:text-[#e5bc5b]"
+            className="inline-flex h-10 items-center gap-1.5 text-xs font-extrabold text-[#c8102e] hover:underline whitespace-nowrap dark:text-[#facc15]"
           >
             <ArrowLeft className="h-4 w-4" />
             Kembali ke katalog kelas
@@ -701,7 +701,7 @@ export function CoursesView({
               <button
                 type="button"
                 onClick={() => openEditCourseModal(selectedCourse)}
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#e3cc98] bg-[#fbf3e2] px-3 text-xs font-bold text-[#6b1420] hover:bg-[#f6ebc8] whitespace-nowrap dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#322316]"
+                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#f4d35e] bg-[#fefce8] px-3 text-xs font-bold text-[#c8102e] hover:bg-[#fef08a] whitespace-nowrap dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#1d2f4e]"
               >
                 <Pencil className="h-3.5 w-3.5" />
                 Edit kelas
@@ -709,7 +709,7 @@ export function CoursesView({
               <button
                 type="button"
                 onClick={() => openDeleteCourseModal(selectedCourse)}
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#eae0d0] bg-white px-3 text-xs font-bold text-[#932e4c] hover:bg-[#fff0f2] whitespace-nowrap dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#cfe0f5] bg-white px-3 text-xs font-bold text-[#c8102e] hover:bg-[#feecef] whitespace-nowrap dark:border-[#21447a] dark:bg-[#0e2244] dark:text-rose-300 dark:hover:bg-rose-950/50"
               >
                 <Trash2 className="h-3.5 w-3.5" />
                 Hapus kelas
@@ -717,7 +717,7 @@ export function CoursesView({
               <button
                 type="button"
                 onClick={openCreateCourseModal}
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-[#6b1420] px-3.5 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
+                className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-[#c8102e] px-3.5 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] whitespace-nowrap"
               >
                 <Plus className="h-3.5 w-3.5" />
                 Tambah kelas baru
@@ -727,25 +727,25 @@ export function CoursesView({
         </div>
 
         {/* Course detail banner */}
-        <section className="grid grid-cols-1 items-stretch overflow-hidden rounded-2xl border border-[#e3cc98] bg-[#fbf3e2] lg:grid-cols-[1.25fr_1fr] dark:border-[#5b4322] dark:bg-[#261b12]">
+        <section className="grid grid-cols-1 items-stretch overflow-hidden rounded-2xl border border-[#f4d35e] bg-[#fefce8] lg:grid-cols-[1.25fr_1fr] dark:border-[#6e5508] dark:bg-[#17253e]">
           <div className="flex flex-col justify-center p-7 sm:p-9">
-            <div className="flex items-center gap-2 text-xs font-bold text-[#9a7414] dark:text-[#e5bc5b]">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#8a6100] dark:text-[#facc15]">
               <span>{selectedCourse.category}</span>
               <span aria-hidden="true">·</span>
               <span>{selectedCourse.level}</span>
               <span aria-hidden="true">·</span>
-              <span className={freeCourse ? 'text-[#246047] dark:text-emerald-300' : 'inline-flex items-center gap-1 text-[#9a7414] dark:text-[#e5bc5b]'}>
+              <span className={freeCourse ? 'text-[#246047] dark:text-emerald-300' : 'inline-flex items-center gap-1 text-[#8a6100] dark:text-[#facc15]'}>
                 {!freeCourse && <Crown className="h-3.5 w-3.5" />}
                 {freeCourse ? 'Gratis' : 'Full Akses'}
               </span>
             </div>
-            <h1 className="mt-2.5 text-3xl font-extrabold tracking-tight text-[#2d0a10] sm:text-4xl dark:text-[#f5ece2]">
+            <h1 className="mt-2.5 text-3xl font-extrabold tracking-tight text-[#0b1f3f] sm:text-4xl dark:text-[#edf3fc]">
               {selectedCourse.title}
             </h1>
-            <p className="mt-2.5 text-sm leading-relaxed text-[#4d2c31] dark:text-[#dfd1c6]">
+            <p className="mt-2.5 text-sm leading-relaxed text-[#1e3a5f] dark:text-[#c9d9ee]">
               {selectedCourse.description}
             </p>
-            <div className="mt-5 flex flex-wrap items-center gap-4 text-xs font-bold text-[#6b1420] tabular-nums dark:text-[#e5bc5b]">
+            <div className="mt-5 flex flex-wrap items-center gap-4 text-xs font-bold text-[#c8102e] tabular-nums dark:text-[#facc15]">
               <span className="inline-flex items-center gap-1.5">
                 <BookOpen className="h-4 w-4" />
                 {selectedCourse.lessons.length} pelajaran
@@ -757,7 +757,7 @@ export function CoursesView({
             </div>
           </div>
 
-          <div className="min-h-[210px] bg-[#f3dce0] dark:bg-[#231519]">
+          <div className="min-h-[210px] bg-[#f3dce0] dark:bg-[#132b54]">
             <img
               src={selectedCourse.image}
               alt={selectedCourse.title}
@@ -769,11 +769,11 @@ export function CoursesView({
 
         {/* Lessons + Reader */}
         <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[0.85fr_1.35fr]">
-          <section className="rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
+          <section className="rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2.5">
-                <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">Daftar pelajaran</h2>
-                <span className="font-mono-code text-xs font-semibold text-[#6e5357] tabular-nums dark:text-[#cbb7ba]">
+                <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">Daftar pelajaran</h2>
+                <span className="font-mono-code text-xs font-semibold text-[#445978] tabular-nums dark:text-[#a3bad8]">
                   {selectedCourse.lessons.length} materi
                 </span>
               </div>
@@ -782,9 +782,9 @@ export function CoursesView({
                 <button
                   type="button"
                   onClick={openCreateLessonModal}
-                  className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#e3cc98] bg-[#fbf3e2] px-2.5 text-xs font-bold text-[#6b1420] transition-colors hover:bg-[#f6ebc8] whitespace-nowrap dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#322316]"
+                  className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#f4d35e] bg-[#fefce8] px-2.5 text-xs font-bold text-[#c8102e] transition-colors hover:bg-[#fef08a] whitespace-nowrap dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#1d2f4e]"
                 >
-                  <Plus className="h-3.5 w-3.5 text-[#9a7414] dark:text-[#e5bc5b]" />
+                  <Plus className="h-3.5 w-3.5 text-[#8a6100] dark:text-[#facc15]" />
                   Tambah materi
                 </button>
               )}
@@ -815,11 +815,11 @@ export function CoursesView({
                   return (
                     <div key={`${group.name || 'umum'}-${gIdx}`} className="grid gap-2">
                       {hasNamedGroups && (
-                        <div className="flex items-center justify-between gap-2 rounded-lg bg-[#fbf3e2] px-3 py-1.5 border border-[#e3cc98] dark:border-[#5b4322] dark:bg-[#261b12]">
-                          <span className="text-xs font-extrabold text-[#6b1420] truncate dark:text-[#f5ece2]">
+                        <div className="flex items-center justify-between gap-2 rounded-lg bg-[#fefce8] px-3 py-1.5 border border-[#f4d35e] dark:border-[#6e5508] dark:bg-[#17253e]">
+                          <span className="text-xs font-extrabold text-[#c8102e] truncate dark:text-[#edf3fc]">
                             {group.name || 'Materi Lainnya'}
                           </span>
-                          <span className="font-mono-code text-[11px] font-bold text-[#9a7414] tabular-nums shrink-0 dark:text-[#e5bc5b]">
+                          <span className="font-mono-code text-[11px] font-bold text-[#8a6100] tabular-nums shrink-0 dark:text-[#facc15]">
                             {groupDone}/{group.items.length}
                           </span>
                         </div>
@@ -836,8 +836,8 @@ export function CoursesView({
                             key={lesson.id}
                             className={`flex items-center gap-2 rounded-xl border p-2 transition-colors duration-150 ${
                               isCurrent
-                                ? 'border-[#e5ced2] bg-[#f8ecee] dark:border-[#e5bc5b]/45 dark:bg-[#2b151a]'
-                                : 'border-[#eae0d0] bg-white hover:bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#1b1114] dark:hover:bg-[#231519]'
+                                ? 'border-[#d4e2f4] bg-[#fde7eb] dark:border-[#facc15]/45 dark:bg-[#17315e]'
+                                : 'border-[#cfe0f5] bg-white hover:bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#0e2244] dark:hover:bg-[#132b54]'
                             }`}
                           >
                             <button
@@ -850,7 +850,7 @@ export function CoursesView({
                               }
                               className="grid min-w-0 flex-1 grid-cols-[34px_1fr_auto] items-center gap-3 rounded-lg p-0.5 text-left"
                             >
-                              <span className="grid h-8 w-8 place-items-center rounded-lg bg-[#f8ecee] text-xs font-extrabold text-[#6b1420] tabular-nums dark:bg-[#38141c] dark:text-[#e5bc5b]">
+                              <span className="grid h-8 w-8 place-items-center rounded-lg bg-[#fde7eb] text-xs font-extrabold text-[#c8102e] tabular-nums dark:bg-[#38141c] dark:text-[#facc15]">
                                 {isDone ? (
                                   <CheckCircle2 className="h-4 w-4" />
                                 ) : (
@@ -858,15 +858,15 @@ export function CoursesView({
                                 )}
                               </span>
                               <span className="min-w-0">
-                                <strong className="block truncate text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                                <strong className="block truncate text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                                   {lesson.title}
                                 </strong>
-                                <small className="mt-0.5 flex items-center gap-1.5 text-[11px] text-[#6e5357] tabular-nums dark:text-[#cbb7ba]">
+                                <small className="mt-0.5 flex items-center gap-1.5 text-[11px] text-[#445978] tabular-nums dark:text-[#a3bad8]">
                                   <span>{lesson.minutes} menit</span>
                                   {lesson.youtubeUrl && (
                                     <>
                                       <span aria-hidden="true">·</span>
-                                      <span className="inline-flex items-center gap-1 font-semibold text-[#6b1420] dark:text-[#e5bc5b]">
+                                      <span className="inline-flex items-center gap-1 font-semibold text-[#c8102e] dark:text-[#facc15]">
                                         <PlayCircle className="h-3 w-3" />
                                         Video
                                       </span>
@@ -876,9 +876,9 @@ export function CoursesView({
                               </span>
                               {!isAdmin &&
                                 (member && courseUnlocked ? (
-                                  <ArrowRight className="h-4 w-4 text-[#6b1420] dark:text-[#e5bc5b]" />
+                                  <ArrowRight className="h-4 w-4 text-[#c8102e] dark:text-[#facc15]" />
                                 ) : (
-                                  <Lock className="h-4 w-4 text-[#8c7275] dark:text-[#9c8488]" />
+                                  <Lock className="h-4 w-4 text-[#5a7191] dark:text-[#6f86a6]" />
                                 ))}
                             </button>
 
@@ -889,7 +889,7 @@ export function CoursesView({
                                   onClick={() => openEditLessonModal(lesson)}
                                   aria-label={`Edit materi ${lesson.title}`}
                                   title="Edit materi"
-                                  className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#e3cc98] bg-[#fbf3e2] text-[#6b1420] transition-colors hover:bg-[#f6ebc8] dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#322316]"
+                                  className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#f4d35e] bg-[#fefce8] text-[#c8102e] transition-colors hover:bg-[#fef08a] dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#1d2f4e]"
                                 >
                                   <Pencil className="h-3.5 w-3.5" />
                                 </button>
@@ -898,7 +898,7 @@ export function CoursesView({
                                   onClick={() => openDeleteLessonModal(lesson)}
                                   aria-label={`Hapus materi ${lesson.title}`}
                                   title="Hapus materi"
-                                  className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#eae0d0] bg-white text-[#932e4c] transition-colors hover:bg-[#fff0f2] dark:border-[#3b2328] dark:bg-[#231519] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                                  className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#cfe0f5] bg-white text-[#c8102e] transition-colors hover:bg-[#feecef] dark:border-[#21447a] dark:bg-[#132b54] dark:text-rose-300 dark:hover:bg-rose-950/50"
                                 >
                                   <Trash2 className="h-3.5 w-3.5" />
                                 </button>
@@ -930,42 +930,42 @@ export function CoursesView({
                 }
               />
             ) : member && !courseUnlocked ? (
-              <div className="grid justify-items-center gap-3.5 rounded-2xl border border-[#e3cc98] bg-[#fbf3e2] px-6 py-12 text-center dark:border-[#5b4322] dark:bg-[#261b12]">
-                <div className="grid h-12 w-12 place-items-center rounded-xl bg-[#6b1420] text-[#e3bc55] shadow-xs">
+              <div className="grid justify-items-center gap-3.5 rounded-2xl border border-[#f4d35e] bg-[#fefce8] px-6 py-12 text-center dark:border-[#6e5508] dark:bg-[#17253e]">
+                <div className="grid h-12 w-12 place-items-center rounded-xl bg-[#c8102e] text-[#facc15] shadow-xs">
                   <Crown className="h-6 w-6" />
                 </div>
-                <h3 className="text-xl font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                <h3 className="text-xl font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   Kelas Khusus Member Full Akses
                 </h3>
-                <p className="max-w-md text-sm leading-relaxed text-[#4d2c31] dark:text-[#dfd1c6]">
+                <p className="max-w-md text-sm leading-relaxed text-[#1e3a5f] dark:text-[#c9d9ee]">
                   Pendaftaran gratis saat ini hanya membuka akses untuk{' '}
-                  <strong className="text-[#6b1420] dark:text-[#e5bc5b]">E-Course KELAS EDITING TIKTOK</strong>.
+                  <strong className="text-[#c8102e] dark:text-[#facc15]">E-Course KELAS EDITING TIKTOK</strong>.
                   Upgrade ke Full Akses untuk membuka kelas{' '}
-                  <strong className="text-[#2d0a10] dark:text-[#f5ece2]">{selectedCourse.title}</strong> beserta
+                  <strong className="text-[#0b1f3f] dark:text-[#edf3fc]">{selectedCourse.title}</strong> beserta
                   seluruh materi, video tutorial, dan semua produk digital.
                 </p>
                 <a
                   href={UPGRADE_FULL_ACCESS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-1 inline-flex h-11 items-center gap-2 rounded-lg bg-[#6b1420] px-5 text-xs font-extrabold text-white shadow-xs transition-colors hover:bg-[#510d16] whitespace-nowrap"
+                  className="mt-1 inline-flex h-11 items-center gap-2 rounded-lg bg-[#c8102e] px-5 text-xs font-extrabold text-white shadow-xs transition-colors hover:bg-[#a80d26] whitespace-nowrap"
                 >
                   Dapatkan Full Akses Sekarang
-                  <ExternalLink className="h-4 w-4 text-[#e3bc55]" />
+                  <ExternalLink className="h-4 w-4 text-[#facc15]" />
                 </a>
-                <p className="max-w-sm text-[11px] leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="max-w-sm text-[11px] leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                   Sudah membeli Full Akses? Pastikan kamu masuk dengan Google menggunakan email yang dipakai saat pemesanan agar kelas terbuka otomatis.
                 </p>
               </div>
             ) : (
-              <div className="grid justify-items-center gap-3 rounded-2xl border border-[#eae0d0] bg-white px-6 py-12 text-center dark:border-[#3b2328] dark:bg-[#1b1114]">
-                <Sparkles className="h-7 w-7 text-[#9a7414] dark:text-[#e5bc5b]" />
-                <h3 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+              <div className="grid justify-items-center gap-3 rounded-2xl border border-[#cfe0f5] bg-white px-6 py-12 text-center dark:border-[#21447a] dark:bg-[#0e2244]">
+                <Sparkles className="h-7 w-7 text-[#8a6100] dark:text-[#facc15]" />
+                <h3 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   {freeCourse
                     ? 'Kelas gratis untuk anggota'
                     : 'Kelas khusus anggota Full Akses'}
                 </h3>
-                <p className="max-w-sm text-sm leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="max-w-sm text-sm leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                   {freeCourse
                     ? 'Daftar gratis atau masuk dengan akunmu untuk membuka semua materi dan menyimpan progres belajar di E-Course KELAS EDITING TIKTOK.'
                     : 'Masuk terlebih dahulu atau beli paket Full Akses untuk membuka kelas ini beserta seluruh koleksi produk digital.'}
@@ -974,7 +974,7 @@ export function CoursesView({
                   <button
                     type="button"
                     onClick={onRequireSignup}
-                    className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#6b1420] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
+                    className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] whitespace-nowrap"
                   >
                     Masuk atau daftar gratis
                     <ArrowRight className="h-4 w-4" />
@@ -984,7 +984,7 @@ export function CoursesView({
                       href={UPGRADE_FULL_ACCESS_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-[#e3cc98] bg-[#fbf3e2] px-4 text-xs font-extrabold text-[#6b1420] hover:bg-[#f6ebc8] whitespace-nowrap dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#322316]"
+                      className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-[#f4d35e] bg-[#fefce8] px-4 text-xs font-extrabold text-[#c8102e] hover:bg-[#fef08a] whitespace-nowrap dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#1d2f4e]"
                     >
                       Beli Full Akses
                       <ExternalLink className="h-3.5 w-3.5" />
@@ -1046,7 +1046,7 @@ export function CoursesView({
   return (
     <div className="grid gap-8">
       {/* Editorial Hero */}
-      <section className="relative isolate flex min-h-[310px] flex-col justify-between overflow-hidden rounded-[20px] border border-[#6e1b22] bg-[#570d14] p-7 text-white shadow-sm sm:p-10 lg:px-11 lg:py-10">
+      <section className="relative isolate flex min-h-[310px] flex-col justify-between overflow-hidden rounded-[20px] border border-[#16448c] bg-[#c8102e] p-7 text-white shadow-sm sm:p-10 lg:px-11 lg:py-10">
         {!heroImgError && (
           <img
             src={HERO_IMAGE}
@@ -1058,17 +1058,17 @@ export function CoursesView({
         )}
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#4e0b12] via-[#570d14]/95 to-[#570d14]/40"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#8f0a1f] via-[#c8102e]/95 to-[#c8102e]/40"
         />
 
         <div className="max-w-lg">
-          <span className="inline-flex items-center rounded-full border border-[#e5bc5b]/45 bg-[#3a080d]/50 px-3.5 py-1 text-[10.5px] font-bold tracking-[0.14em] text-[#e5bc5b] uppercase">
+          <span className="inline-flex items-center rounded-full border border-[#facc15]/45 bg-[#071e44]/50 px-3.5 py-1 text-[10.5px] font-bold tracking-[0.14em] text-[#facc15] uppercase">
             Kelas Kreatif untuk Semua
           </span>
           <h1 className="font-display-serif mt-3.5 text-3xl font-bold tracking-tight text-white sm:text-5xl lg:leading-[1.08]">
-            Mulai belajar, <span className="text-[#e5bc5b]">tumbuh lebih jauh.</span>
+            Mulai belajar, <span className="text-[#facc15]">tumbuh lebih jauh.</span>
           </h1>
-          <p className="mt-3.5 max-w-md text-sm leading-relaxed text-[#f2e5d8]/90">
+          <p className="mt-3.5 max-w-md text-sm leading-relaxed text-[#e2ecfa]/90">
             Kelas praktis untuk mengasah keterampilan desain, menulis, dan produktivitas.
             Mulai gratis, belajar sesuai ritmemu.
           </p>
@@ -1078,7 +1078,7 @@ export function CoursesView({
               onClick={() =>
                 catalogRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
               }
-              className="inline-flex h-10 items-center gap-2 rounded-full bg-[#e5bc5b] px-5 text-xs font-extrabold text-[#2d0a10] shadow-xs transition-colors duration-150 hover:bg-[#d8ab43] whitespace-nowrap"
+              className="inline-flex h-10 items-center gap-2 rounded-full bg-[#facc15] px-5 text-xs font-extrabold text-[#0b1f3f] shadow-xs transition-colors duration-150 hover:bg-[#eab308] whitespace-nowrap"
             >
               Jelajahi kelas
               <ArrowDown className="h-3.5 w-3.5" />
@@ -1087,7 +1087,7 @@ export function CoursesView({
               <button
                 type="button"
                 onClick={openCreateCourseModal}
-                className="inline-flex h-10 items-center gap-2 rounded-full border border-[#e5bc5b]/50 bg-[#3a080d]/70 px-4 text-xs font-extrabold text-[#e5bc5b] transition-colors duration-150 hover:bg-[#3a080d] whitespace-nowrap"
+                className="inline-flex h-10 items-center gap-2 rounded-full border border-[#facc15]/50 bg-[#071e44]/70 px-4 text-xs font-extrabold text-[#facc15] transition-colors duration-150 hover:bg-[#071e44] whitespace-nowrap"
               >
                 <Plus className="h-4 w-4" />
                 Tambah Kelas / eCourse
@@ -1100,9 +1100,9 @@ export function CoursesView({
           <button
             type="button"
             onClick={() => onSelectCourse(featured.id)}
-            className="mt-6 grid w-fit gap-1 rounded-xl border border-[#e3bc55]/35 bg-[#2b070c]/80 px-4 py-3 text-left backdrop-blur-md transition-colors duration-150 hover:bg-[#510d16]/90 sm:absolute sm:bottom-6 sm:right-6 sm:mt-0"
+            className="mt-6 grid w-fit gap-1 rounded-xl border border-[#facc15]/35 bg-[#2b070c]/80 px-4 py-3 text-left backdrop-blur-md transition-colors duration-150 hover:bg-[#a80d26]/90 sm:absolute sm:bottom-6 sm:right-6 sm:mt-0"
           >
-            <span className="flex items-center gap-1.5 text-[11px] font-bold text-[#e3bc55]">
+            <span className="flex items-center gap-1.5 text-[11px] font-bold text-[#facc15]">
               <Sparkles className="h-3.5 w-3.5" />
               Kelas pilihan
             </span>
@@ -1118,16 +1118,16 @@ export function CoursesView({
       <section ref={catalogRef} aria-labelledby="course-catalog-title" className="scroll-mt-24">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="text-xs font-bold tracking-wide text-[#9a7414] dark:text-[#e5bc5b]">
+            <p className="text-xs font-bold tracking-wide text-[#8a6100] dark:text-[#facc15]">
               Katalog Kelas
             </p>
             <h2
               id="course-catalog-title"
-              className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#2d0a10] sm:text-3xl dark:text-[#f5ece2]"
+              className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0b1f3f] sm:text-3xl dark:text-[#edf3fc]"
             >
               {normalizedQuery ? 'Hasil pencarian kelas' : 'Temukan kelasmu'}
             </h2>
-            <p className="mt-1.5 text-sm text-[#6e5357] dark:text-[#cbb7ba]">
+            <p className="mt-1.5 text-sm text-[#445978] dark:text-[#a3bad8]">
               {normalizedQuery
                 ? `Kelas yang cocok dengan "${query.trim()}".`
                 : 'Pilih topik yang menarik dan mulai belajar hari ini.'}
@@ -1135,16 +1135,16 @@ export function CoursesView({
           </div>
 
           <div className="flex flex-wrap items-center gap-3 shrink-0">
-            <span className="text-xs font-semibold text-[#6e5357] tabular-nums whitespace-nowrap dark:text-[#cbb7ba]">
+            <span className="text-xs font-semibold text-[#445978] tabular-nums whitespace-nowrap dark:text-[#a3bad8]">
               {filteredCourses.length} kelas
             </span>
             {canManageCourses && (
               <button
                 type="button"
                 onClick={openCreateCourseModal}
-                className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-[#6b1420] px-4 text-xs font-bold text-white shadow-xs transition-colors hover:bg-[#510d16] whitespace-nowrap"
+                className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white shadow-xs transition-colors hover:bg-[#a80d26] whitespace-nowrap"
               >
-                <Plus className="h-4 w-4 text-[#e3bc55]" />
+                <Plus className="h-4 w-4 text-[#facc15]" />
                 Tambah Kelas / eCourse
               </button>
             )}
@@ -1152,7 +1152,7 @@ export function CoursesView({
         </div>
 
         {courses.length > 0 && (
-          <div className="mt-5 flex flex-wrap items-center gap-1.5 rounded-xl border border-[#eae0d0] bg-white p-1 w-fit dark:border-[#3b2328] dark:bg-[#1b1114]">
+          <div className="mt-5 flex flex-wrap items-center gap-1.5 rounded-xl border border-[#cfe0f5] bg-white p-1 w-fit dark:border-[#21447a] dark:bg-[#0e2244]">
             {availableCategories.map((category) => {
               const active = selectedCategory === category;
               return (
@@ -1163,8 +1163,8 @@ export function CoursesView({
                   onClick={() => setSelectedCategory(category)}
                   className={`h-9 rounded-lg px-3.5 text-xs font-bold transition-colors duration-150 whitespace-nowrap shrink-0 ${
                     active
-                      ? 'bg-[#f8ecee] text-[#6b1420] dark:bg-[#2b151a] dark:text-[#e5bc5b]'
-                      : 'text-[#6e5357] hover:bg-[#fbf8f3] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:bg-[#231519] dark:hover:text-[#f5ece2]'
+                      ? 'bg-[#fde7eb] text-[#c8102e] dark:bg-[#17315e] dark:text-[#facc15]'
+                      : 'text-[#445978] hover:bg-[#eef4fc] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:bg-[#132b54] dark:hover:text-[#edf3fc]'
                   }`}
                 >
                   {category === 'Semua' ? 'Semua Kelas' : category}
@@ -1176,12 +1176,12 @@ export function CoursesView({
 
         <div className="mt-5">
           {courses.length === 0 ? (
-            <div className="grid justify-items-center gap-2.5 rounded-2xl border border-[#eae0d0] bg-white px-6 py-12 text-center dark:border-[#3b2328] dark:bg-[#1b1114]">
-              <BookOpen className="h-7 w-7 text-[#6b1420] dark:text-[#e5bc5b]" />
-              <h3 className="text-lg font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+            <div className="grid justify-items-center gap-2.5 rounded-2xl border border-[#cfe0f5] bg-white px-6 py-12 text-center dark:border-[#21447a] dark:bg-[#0e2244]">
+              <BookOpen className="h-7 w-7 text-[#c8102e] dark:text-[#facc15]" />
+              <h3 className="text-lg font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Belum ada kelas tersedia
               </h3>
-              <p className="max-w-sm text-sm text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="max-w-sm text-sm text-[#445978] dark:text-[#a3bad8]">
                 Daftar kelas saat ini masih kosong dan akan ditambahkan oleh admin. Kamu tetap bisa menjelajahi koleksi produk digital terlebih dahulu.
               </p>
               <div className="mt-2 flex flex-wrap items-center justify-center gap-2.5">
@@ -1189,9 +1189,9 @@ export function CoursesView({
                   <button
                     type="button"
                     onClick={openCreateCourseModal}
-                    className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#6b1420] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
+                    className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] whitespace-nowrap"
                   >
-                    <Plus className="h-4 w-4 text-[#e3bc55]" />
+                    <Plus className="h-4 w-4 text-[#facc15]" />
                     Tambah Kelas Pertama
                   </button>
                 )}
@@ -1200,8 +1200,8 @@ export function CoursesView({
                   onClick={onNavigateProducts}
                   className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold whitespace-nowrap ${
                     canManageCourses
-                      ? 'border border-[#e5ced2] bg-white text-[#6b1420] hover:bg-[#f8ecee] dark:border-[#4b272e] dark:bg-[#231519] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]'
-                      : 'bg-[#6b1420] text-white shadow-xs hover:bg-[#510d16]'
+                      ? 'border border-[#d4e2f4] bg-white text-[#c8102e] hover:bg-[#fde7eb] dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#facc15] dark:hover:bg-[#17315e]'
+                      : 'bg-[#c8102e] text-white shadow-xs hover:bg-[#a80d26]'
                   }`}
                 >
                   Jelajahi produk digital
@@ -1221,12 +1221,12 @@ export function CoursesView({
               onDeleteCourse={openDeleteCourseModal}
             />
           ) : (
-            <div className="grid justify-items-center gap-2.5 rounded-2xl border border-[#eae0d0] bg-white px-6 py-12 text-center dark:border-[#3b2328] dark:bg-[#1b1114]">
-              <SearchX className="h-7 w-7 text-[#6b1420] dark:text-[#e5bc5b]" />
-              <h3 className="text-lg font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+            <div className="grid justify-items-center gap-2.5 rounded-2xl border border-[#cfe0f5] bg-white px-6 py-12 text-center dark:border-[#21447a] dark:bg-[#0e2244]">
+              <SearchX className="h-7 w-7 text-[#c8102e] dark:text-[#facc15]" />
+              <h3 className="text-lg font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Tidak ada kelas yang cocok
               </h3>
-              <p className="max-w-sm text-sm text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="max-w-sm text-sm text-[#445978] dark:text-[#a3bad8]">
                 Coba kata kunci atau kategori lain.
               </p>
               <button
@@ -1235,7 +1235,7 @@ export function CoursesView({
                   setSelectedCategory('Semua');
                   onClearQuery();
                 }}
-                className="mt-2 inline-flex h-10 items-center justify-center rounded-lg border border-[#e5ced2] bg-white px-4 text-xs font-bold text-[#6b1420] hover:bg-[#f8ecee] dark:border-[#4b272e] dark:bg-[#231519] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]"
+                className="mt-2 inline-flex h-10 items-center justify-center rounded-lg border border-[#d4e2f4] bg-white px-4 text-xs font-bold text-[#c8102e] hover:bg-[#fde7eb] dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#facc15] dark:hover:bg-[#17315e]"
               >
                 Lihat semua kelas
               </button>
@@ -1245,19 +1245,19 @@ export function CoursesView({
       </section>
 
       {/* Cross-link callout */}
-      <section className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#e3cc98] bg-[#fbf3e2] p-5 sm:flex-row sm:items-center dark:border-[#5b4322] dark:bg-[#261b12]">
+      <section className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#f4d35e] bg-[#fefce8] p-5 sm:flex-row sm:items-center dark:border-[#6e5508] dark:bg-[#17253e]">
         <div>
-          <h3 className="text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+          <h3 className="text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
             Cari tools, eBook, atau aset desain pendukung?
           </h3>
-          <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
-            Lihat koleksi produk digital lintas 9 kategori untuk anggota Mesin Digital.
+          <p className="mt-1 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
+            Lihat koleksi produk digital lintas 9 kategori untuk anggota Mesin Aset Digital.
           </p>
         </div>
         <button
           type="button"
           onClick={onNavigateProducts}
-          className="inline-flex h-10 items-center gap-2 rounded-lg bg-white px-4 text-xs font-extrabold text-[#6b1420] border border-[#e3cc98] transition-colors duration-150 hover:bg-[#f6ebc8] whitespace-nowrap shrink-0 dark:border-[#5b4322] dark:bg-[#1b1114] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]"
+          className="inline-flex h-10 items-center gap-2 rounded-lg bg-white px-4 text-xs font-extrabold text-[#c8102e] border border-[#f4d35e] transition-colors duration-150 hover:bg-[#fef08a] whitespace-nowrap shrink-0 dark:border-[#6e5508] dark:bg-[#0e2244] dark:text-[#facc15] dark:hover:bg-[#17315e]"
         >
           Jelajahi produk digital
           <ArrowRight className="h-4 w-4" />

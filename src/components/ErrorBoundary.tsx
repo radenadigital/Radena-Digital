@@ -25,21 +25,21 @@ export class ErrorBoundary extends React.Component<
   render() {
     if (this.state.hasError) {
       return (
-        <div className="grid min-h-screen place-items-center bg-[#fbf8f3] p-6 text-[#2d0a10] dark:bg-[#120b0d] dark:text-[#f5ece2]">
-          <div className="max-w-md rounded-2xl border border-[#eae0d0] bg-white p-7 text-center shadow-sm dark:border-[#3b2328] dark:bg-[#1b1114]">
-            <div className="mx-auto grid h-12 w-12 place-items-center rounded-xl bg-[#fff0f2] text-[#932e4c] dark:bg-rose-950/50 dark:text-rose-200">
+        <div className="grid min-h-screen place-items-center bg-[#eef4fc] p-6 text-[#0b1f3f] dark:bg-[#07142b] dark:text-[#edf3fc]">
+          <div className="max-w-md rounded-2xl border border-[#cfe0f5] bg-white p-7 text-center shadow-sm dark:border-[#21447a] dark:bg-[#0e2244]">
+            <div className="mx-auto grid h-12 w-12 place-items-center rounded-xl bg-[#feecef] text-[#c8102e] dark:bg-rose-950/50 dark:text-rose-200">
               <AlertTriangle className="h-6 w-6" />
             </div>
-            <h1 className="mt-4 text-xl font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+            <h1 className="mt-4 text-xl font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
               Terjadi Gangguan Memuat Halaman
             </h1>
-            <p className="mt-2 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+            <p className="mt-2 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
               Silakan muat ulang halaman. Jika kendala terus berulang, periksa konfigurasi atau akses akun Anda.
             </p>
             <button
               type="button"
               onClick={() => window.location.reload()}
-              className="mt-5 inline-flex h-10 items-center gap-2 rounded-lg bg-[#6b1420] px-4 text-xs font-bold text-white hover:bg-[#510d16]"
+              className="mt-5 inline-flex h-10 items-center gap-2 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white hover:bg-[#a80d26]"
             >
               <RotateCcw className="h-4 w-4" />
               Muat Ulang Halaman

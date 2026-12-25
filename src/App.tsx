@@ -176,7 +176,7 @@ export default function App() {
     const isDark = theme === 'dark';
     document.documentElement.classList.toggle('dark', isDark);
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', isDark ? '#120b0d' : '#6B1420');
+    if (meta) meta.setAttribute('content', isDark ? '#07142b' : '#0b2e66');
     try {
       localStorage.setItem('rb_theme', theme);
     } catch {
@@ -445,7 +445,7 @@ export default function App() {
         cloudAccount?.name ||
         user.displayName?.trim() ||
         user.email?.split('@')[0] ||
-        'Anggota Mesin Digital';
+        'Anggota Mesin Aset Digital';
       const resolvedEmail = (
         user.email ||
         cloudAccount?.email ||
@@ -660,7 +660,7 @@ export default function App() {
     if (firebaseUser) {
       void signOut(auth);
     }
-    setNotice('Kamu telah keluar dari akun Mesin Digital.');
+    setNotice('Kamu telah keluar dari akun Mesin Aset Digital.');
   }
 
   function handleToggleLesson(courseId: string, lessonId: string) {
@@ -732,7 +732,7 @@ export default function App() {
 
     if (activeTab === 'intro') {
       applyPageSeo({
-        title: 'Radena Digital — Jasa Digital UMKM & Portal Mesin Digital',
+        title: 'Radena Digital — Jasa Digital UMKM & Portal Mesin Aset Digital',
         description: `Radena Digital menyediakan jasa website UMKM, edukasi digital & AI, serta portal Mesin Aset Digital berisi ${formattedTotal}+ tools, eBook, dan eCourse. Jelajahi!`,
         canonicalPath: '/',
         breadcrumbs: [{ name: 'Beranda', path: '/' }],
@@ -743,7 +743,7 @@ export default function App() {
     if (activeTab === 'products') {
       if (selectedSection === 'all') {
         applyPageSeo({
-          title: 'Katalog Produk Digital — Mesin Digital',
+          title: 'Katalog Produk Digital — Mesin Aset Digital',
           description: `Jelajahi ${formattedTotal}+ koleksi Mesin Aset Digital siap pakai: tools web, eBook, eCourse, aset desain, direktori AI, dan portofolio.`,
           canonicalPath: '/produk-digital',
           breadcrumbs: [
@@ -753,8 +753,8 @@ export default function App() {
         });
       } else {
         const sectionTitle = activeSubLabel
-          ? `${activeCategoryLabel} (${activeSubLabel}) — Mesin Digital`
-          : `${activeCategoryLabel} — Mesin Digital`;
+          ? `${activeCategoryLabel} (${activeSubLabel}) — Mesin Aset Digital`
+          : `${activeCategoryLabel} — Mesin Aset Digital`;
         const canonicalParams = new URLSearchParams({ kategori: selectedSection });
         if (selectedSubIndex >= 0) canonicalParams.set('sub', String(selectedSubIndex));
         const sectionPath = `/produk-digital?${canonicalParams.toString()}`;
@@ -776,7 +776,7 @@ export default function App() {
 
     if (activeTab === 'prompts') {
       applyPageSeo({
-        title: 'Pustaka Prompt AI UMKM & Kreator — Mesin Digital',
+        title: 'Pustaka Prompt AI UMKM & Kreator — Mesin Aset Digital',
         description:
           '427 prompt AI terkurasi Bahasa Indonesia & Inggris siap salin untuk bisnis UMKM, WhatsApp marketing, funnel checkout, copywriting (AIDA/PAS/BAB), email marketing, affiliate jujur, LinkedIn, YouTube, podcast, SEO praktis, akuntansi, penjualan high-ticket, edukasi, karier, dan web development.',
         canonicalPath: '/pustaka-prompt',
@@ -790,7 +790,7 @@ export default function App() {
 
     if (activeTab === 'hooks') {
       applyPageSeo({
-        title: 'Bank Hook & Script Konten UMKM — Mesin Digital',
+        title: 'Bank Hook & Script Konten UMKM — Mesin Aset Digital',
         description:
           '68 template hook pembuka, mini-script video 30 detik, dan arahan visual dalam 8 formula copywriting terkurasi untuk TikTok, Instagram Reels, Ads, dan WhatsApp.',
         canonicalPath: '/bank-hook',
@@ -805,11 +805,11 @@ export default function App() {
     if (activeTab === 'explore') {
       applyPageSeo({
         title: activeCourse
-          ? `${activeCourse.title} — Mesin Digital`
-          : 'Jelajahi Kelas Video & Materi — Mesin Digital',
+          ? `${activeCourse.title} — Mesin Aset Digital`
+          : 'Jelajahi Kelas Video & Materi — Mesin Aset Digital',
         description:
           activeCourse?.description ||
-          'Belajar desain visual, editing video, dan produktivitas digital lewat kelas terstruktur di portal Mesin Digital.',
+          'Belajar desain visual, editing video, dan produktivitas digital lewat kelas terstruktur di portal Mesin Aset Digital.',
         canonicalPath: '/jelajahi-kelas',
         breadcrumbs: [
           { name: 'Beranda', path: '/' },
@@ -821,7 +821,7 @@ export default function App() {
 
     if (activeTab === 'help') {
       applyPageSeo({
-        title: 'Pusat Bantuan & FAQ — Mesin Digital',
+        title: 'Pusat Bantuan & FAQ — Mesin Aset Digital',
         description:
           'Panduan lengkap akses gratis, aktivasi member Full Akses, kelas video, dan penggunaan katalog Mesin Aset Digital.',
         canonicalPath: '/bantuan',
@@ -835,9 +835,9 @@ export default function App() {
 
     if (activeTab === 'disclaimer') {
       applyPageSeo({
-        title: 'Disclaimer & Ketentuan — Mesin Digital',
+        title: 'Disclaimer & Ketentuan — Mesin Aset Digital',
         description:
-          'Ketentuan penggunaan katalog aset digital, tautan eksternal, dan hak cipta di portal Mesin Digital.',
+          'Ketentuan penggunaan katalog aset digital, tautan eksternal, dan hak cipta di portal Mesin Aset Digital.',
         canonicalPath: '/disclaimer',
         breadcrumbs: [
           { name: 'Beranda', path: '/' },
@@ -848,8 +848,8 @@ export default function App() {
     }
 
     applyPageSeo({
-      title: `${topbarTitle} — Mesin Digital`,
-      description: 'Halaman pengelolaan akun dan pembelajaran anggota Mesin Digital.',
+      title: `${topbarTitle} — Mesin Aset Digital`,
+      description: 'Halaman pengelolaan akun dan pembelajaran anggota Mesin Aset Digital.',
       canonicalPath: PATH_BY_TAB[activeTab],
       noIndex: true,
     });
@@ -936,7 +936,7 @@ export default function App() {
   }));
 
   return (
-    <div className="min-h-screen bg-[#fbf7ec] text-[#2d0a10] dark:bg-[#120b0d] dark:text-[#f5ece2]">
+    <div className="min-h-screen bg-[#f3f7fd] text-[#0b1f3f] dark:bg-[#07142b] dark:text-[#edf3fc]">
       {activeTab === 'intro' ? (
         <IntroView
           totalCatalogCount={totalCatalogCount}
@@ -964,14 +964,14 @@ export default function App() {
               type="button"
               aria-label="Tutup menu samping"
               onClick={() => setMobileMenuOpen(false)}
-              className="fixed inset-0 z-30 bg-[#1f060a]/55 lg:hidden"
+              className="fixed inset-0 z-30 bg-[#05142d]/55 lg:hidden"
             />
           )}
 
-          {/* Fixed Deep Maroon Sidebar */}
+          {/* Fixed Deep Cyclops Blue Sidebar */}
           <aside
             aria-label="Navigasi utama"
-            className={`sidebar-scroll fixed inset-y-0 left-0 z-40 flex w-[min(280px,86vw)] flex-col overflow-x-hidden overflow-y-auto border-r border-[#3a070d] bg-[#4e0b12] px-2.5 py-4 text-[#f6eadc] transition-transform duration-200 lg:w-[264px] lg:translate-x-0 ${
+            className={`sidebar-scroll fixed inset-y-0 left-0 z-40 flex w-[min(280px,86vw)] flex-col overflow-x-hidden overflow-y-auto border-r border-[#16448c] bg-[#0b2e66] px-2.5 py-4 text-[#edf3fc] transition-transform duration-200 lg:w-[264px] lg:translate-x-0 ${
               mobileMenuOpen ? 'translate-x-0' : '-translate-x-full'
             }`}
           >
@@ -982,14 +982,14 @@ export default function App() {
                 onClick={() => navigateTo('intro')}
                 className="flex items-center gap-2.5 rounded-lg text-left"
               >
-                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[10px] border border-[#e5bc5b]/40 bg-[#66141d] text-[#e5bc5b] shadow-xs">
+                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[10px] border border-[#facc15]/50 bg-[#c8102e] text-[#facc15] shadow-xs">
                   <Sparkles className="h-[17px] w-[17px]" />
                 </span>
                 <span className="grid">
-                  <span className="font-display-serif text-[18px] font-bold leading-tight tracking-tight text-[#e5bc5b] whitespace-nowrap">
-                    Mesin Digital
+                  <span className="font-display-serif text-[15.5px] font-bold leading-tight tracking-tight text-[#facc15] whitespace-nowrap">
+                    Mesin Aset Digital
                   </span>
-                  <span className="text-[9.5px] font-bold tracking-[0.16em] text-[#f3e6d8]/75 uppercase whitespace-nowrap">
+                  <span className="text-[9.5px] font-bold tracking-[0.16em] text-[#e2ecfa]/75 uppercase whitespace-nowrap">
                     Digital Hub Portal
                   </span>
                 </span>
@@ -999,7 +999,7 @@ export default function App() {
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
                 aria-label="Tutup menu"
-                className="inline-grid h-9 w-9 place-items-center rounded-lg text-[#f3e6d8]/80 hover:bg-white/10 hover:text-white lg:hidden"
+                className="inline-grid h-9 w-9 place-items-center rounded-lg text-[#e2ecfa]/80 hover:bg-white/10 hover:text-white lg:hidden"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -1007,8 +1007,8 @@ export default function App() {
 
             {/* Integrated Sidebar Search Bar */}
             <div className="mt-4">
-              <div className="flex h-10 items-center gap-2 rounded-xl border border-white/20 bg-[#661921]/75 px-3 transition-colors focus-within:border-[#e5bc5b] focus-within:bg-[#6d1b24]">
-                <Search className="h-3.5 w-3.5 shrink-0 text-[#f3e6d8]/65" />
+              <div className="flex h-10 items-center gap-2 rounded-xl border border-white/20 bg-[#661921]/75 px-3 transition-colors focus-within:border-[#facc15] focus-within:bg-[#6d1b24]">
+                <Search className="h-3.5 w-3.5 shrink-0 text-[#e2ecfa]/65" />
                 <input
                   ref={searchInputRef}
                   type="search"
@@ -1016,28 +1016,28 @@ export default function App() {
                   onChange={(e) => handleSearchChange(e.target.value)}
                   placeholder={searchPlaceholder}
                   aria-label={searchPlaceholder}
-                  className="w-full min-w-0 bg-transparent text-xs text-white placeholder:text-[#f3e6d8]/55 focus:outline-none [&::-webkit-search-cancel-button]:hidden"
+                  className="w-full min-w-0 bg-transparent text-xs text-white placeholder:text-[#e2ecfa]/55 focus:outline-none [&::-webkit-search-cancel-button]:hidden"
                 />
                 {searchValue ? (
                   <button
                     type="button"
                     onClick={() => handleSearchChange('')}
                     aria-label="Hapus pencarian"
-                    className="text-[#f3e6d8]/70 hover:text-white"
+                    className="text-[#e2ecfa]/70 hover:text-white"
                   >
                     <X className="h-3.5 w-3.5" />
                   </button>
                 ) : (
-                  <kbd className="font-mono-code hidden h-5 w-5 shrink-0 place-items-center rounded border border-white/20 bg-white/10 text-[10px] text-[#f3e6d8]/70 sm:grid">
+                  <kbd className="font-mono-code hidden h-5 w-5 shrink-0 place-items-center rounded border border-white/20 bg-white/10 text-[10px] text-[#e2ecfa]/70 sm:grid">
                     /
                   </kbd>
                 )}
               </div>
             </div>
 
-            <nav className="mt-5 grid w-full min-w-0 gap-5" aria-label="Menu Mesin Digital">
+            <nav className="mt-5 grid w-full min-w-0 gap-5" aria-label="Menu Mesin Aset Digital">
               <div className="min-w-0">
-                <p className="mb-1.5 px-2.5 text-[10.5px] font-bold tracking-[0.12em] text-[#e5bc5b]/75 uppercase">
+                <p className="mb-1.5 px-2.5 text-[10.5px] font-bold tracking-[0.12em] text-[#facc15]/75 uppercase">
                   Menu
                 </p>
                 <div className="grid min-w-0 gap-1">
@@ -1056,13 +1056,13 @@ export default function App() {
                         }
                         className={`flex min-h-[38px] w-full min-w-0 items-center gap-2.5 rounded-[10px] px-2.5 text-left text-[12.5px] transition-colors duration-150 whitespace-nowrap ${
                           isActive
-                            ? 'bg-[#e5bc5b] font-extrabold text-[#2d0a10] shadow-xs'
-                            : 'font-medium text-[#f5e8da]/90 hover:bg-white/10 hover:text-white'
+                            ? 'bg-[#facc15] font-extrabold text-[#0b1f3f] shadow-xs'
+                            : 'font-medium text-[#e8f0fc]/90 hover:bg-white/10 hover:text-white'
                         }`}
                       >
                         <Icon
                           className={`h-[16px] w-[16px] shrink-0 ${
-                            isActive ? 'text-[#4e0b12]' : 'text-[#e5bc5b]/85'
+                            isActive ? 'text-[#8f0a1f]' : 'text-[#facc15]/85'
                           }`}
                         />
                         <span className="min-w-0 truncate">{label}</span>
@@ -1070,8 +1070,8 @@ export default function App() {
                           <span
                             className={`font-mono-code ml-auto shrink-0 rounded-full px-1.5 py-0.5 text-[10px] font-bold tabular-nums ${
                               isActive
-                                ? 'bg-[#4e0b12]/15 text-[#2d0a10]'
-                                : 'bg-[#38070c]/85 text-[#f3e6d8]/85'
+                                ? 'bg-[#8f0a1f]/15 text-[#0b1f3f]'
+                                : 'bg-[#071e44]/85 text-[#e2ecfa]/85'
                             }`}
                           >
                             {totalCatalogCount}
@@ -1085,7 +1085,7 @@ export default function App() {
 
               {/* Categorized Digital Products Index */}
               <div className="min-w-0">
-                <p className="mb-1.5 px-2.5 text-[10.5px] font-bold tracking-[0.12em] text-[#e5bc5b]/75 uppercase">
+                <p className="mb-1.5 px-2.5 text-[10.5px] font-bold tracking-[0.12em] text-[#facc15]/75 uppercase">
                   Kategori Produk
                 </p>
                 <div className="grid min-w-0 gap-1">
@@ -1101,8 +1101,8 @@ export default function App() {
                         <div
                           className={`flex min-h-[36px] w-full min-w-0 items-center rounded-[10px] transition-colors ${
                             isActive
-                              ? 'bg-[#e5bc5b] text-[#2d0a10] shadow-xs'
-                              : 'text-[#f5e8da]/90 hover:bg-white/10 hover:text-white'
+                              ? 'bg-[#facc15] text-[#0b1f3f] shadow-xs'
+                              : 'text-[#e8f0fc]/90 hover:bg-white/10 hover:text-white'
                           }`}
                         >
                           <button
@@ -1115,7 +1115,7 @@ export default function App() {
                           >
                             <span
                               className={`font-mono-code w-5 shrink-0 text-[10px] font-bold ${
-                                isActive ? 'text-[#4e0b12]' : 'text-[#e5bc5b]'
+                                isActive ? 'text-[#8f0a1f]' : 'text-[#facc15]'
                               }`}
                             >
                               {sec.code}
@@ -1124,7 +1124,7 @@ export default function App() {
                             {!isProductSectionFree(sec.id) && !hasFullAccess && (
                               <Lock
                                 className={`h-3 w-3 shrink-0 ${
-                                  isActive ? 'text-[#4e0b12]/80' : 'text-[#e5bc5b]/80'
+                                  isActive ? 'text-[#8f0a1f]/80' : 'text-[#facc15]/80'
                                 }`}
                                 aria-label="Khusus Member Full Akses"
                               />
@@ -1132,8 +1132,8 @@ export default function App() {
                             <span
                               className={`font-mono-code ml-auto shrink-0 rounded-full px-1.5 py-0.5 text-[10px] font-bold tabular-nums ${
                                 isActive
-                                  ? 'bg-[#4e0b12]/15 text-[#2d0a10]'
-                                  : 'bg-[#38070c]/85 text-[#f3e6d8]/85'
+                                  ? 'bg-[#8f0a1f]/15 text-[#0b1f3f]'
+                                  : 'bg-[#071e44]/85 text-[#e2ecfa]/85'
                               }`}
                             >
                               {sectionCountsMap.get(sec.id) ?? sec.count}
@@ -1152,8 +1152,8 @@ export default function App() {
                               }
                               className={`mr-1 inline-grid h-6 w-6 shrink-0 place-items-center rounded-md ${
                                 isActive
-                                  ? 'text-[#2d0a10] hover:bg-[#4e0b12]/10'
-                                  : 'text-[#f3e6d8]/75 hover:bg-white/10 hover:text-white'
+                                  ? 'text-[#0b1f3f] hover:bg-[#8f0a1f]/10'
+                                  : 'text-[#e2ecfa]/75 hover:bg-white/10 hover:text-white'
                               }`}
                             >
                               <ChevronDown
@@ -1177,8 +1177,8 @@ export default function App() {
                               onClick={() => handleSelectProductSection(sec.id, -1)}
                               className={`flex min-h-[30px] w-full min-w-0 items-center justify-between gap-2 rounded-lg px-2 text-left text-[11.5px] transition-colors ${
                                 isActive && selectedSubIndex === -1
-                                  ? 'bg-[#38070c] font-bold text-[#e5bc5b]'
-                                  : 'font-medium text-[#f3e6d8]/80 hover:bg-white/10 hover:text-white'
+                                  ? 'bg-[#071e44] font-bold text-[#facc15]'
+                                  : 'font-medium text-[#e2ecfa]/80 hover:bg-white/10 hover:text-white'
                               }`}
                             >
                               <span className="min-w-0 truncate">Semua</span>
@@ -1198,8 +1198,8 @@ export default function App() {
                                   onClick={() => handleSelectProductSection(sec.id, idx)}
                                   className={`flex min-h-[30px] w-full min-w-0 items-center justify-between gap-2 rounded-lg px-2 text-left text-[11.5px] transition-colors ${
                                     isSubActive
-                                      ? 'bg-[#38070c] font-bold text-[#e5bc5b]'
-                                      : 'font-medium text-[#f3e6d8]/80 hover:bg-white/10 hover:text-white'
+                                      ? 'bg-[#071e44] font-bold text-[#facc15]'
+                                      : 'font-medium text-[#e2ecfa]/80 hover:bg-white/10 hover:text-white'
                                   }`}
                                 >
                                   <span className="min-w-0 truncate">{subName}</span>
@@ -1218,7 +1218,7 @@ export default function App() {
               </div>
 
               <div className="min-w-0">
-                <p className="mb-1.5 px-2.5 text-[10.5px] font-bold tracking-[0.12em] text-[#e5bc5b]/75 uppercase">
+                <p className="mb-1.5 px-2.5 text-[10.5px] font-bold tracking-[0.12em] text-[#facc15]/75 uppercase">
                   Lainnya
                 </p>
                 <div className="grid min-w-0 gap-1">
@@ -1232,13 +1232,13 @@ export default function App() {
                         onClick={() => navigateTo(id)}
                         className={`flex min-h-[38px] w-full items-center gap-2.5 rounded-[10px] px-3 text-left text-[12.5px] transition-colors duration-150 whitespace-nowrap ${
                           isActive
-                            ? 'bg-[#e5bc5b] font-extrabold text-[#2d0a10] shadow-xs'
-                            : 'font-medium text-[#f5e8da]/90 hover:bg-white/10 hover:text-white'
+                            ? 'bg-[#facc15] font-extrabold text-[#0b1f3f] shadow-xs'
+                            : 'font-medium text-[#e8f0fc]/90 hover:bg-white/10 hover:text-white'
                         }`}
                       >
                         <Icon
                           className={`h-[16px] w-[16px] shrink-0 ${
-                            isActive ? 'text-[#4e0b12]' : 'text-[#e5bc5b]/85'
+                            isActive ? 'text-[#8f0a1f]' : 'text-[#facc15]/85'
                           }`}
                         />
                         <span className="truncate">{label}</span>
@@ -1252,9 +1252,9 @@ export default function App() {
                         setMobileMenuOpen(false);
                         setPwaInstallOpen(true);
                       }}
-                      className="flex min-h-[38px] w-full items-center gap-2.5 rounded-[10px] px-3 text-left text-[12.5px] font-medium text-[#f5e8da]/90 transition-colors duration-150 hover:bg-white/10 hover:text-[#e5bc5b] whitespace-nowrap"
+                      className="flex min-h-[38px] w-full items-center gap-2.5 rounded-[10px] px-3 text-left text-[12.5px] font-medium text-[#e8f0fc]/90 transition-colors duration-150 hover:bg-white/10 hover:text-[#facc15] whitespace-nowrap"
                     >
-                      <Smartphone className="h-[16px] w-[16px] shrink-0 text-[#e5bc5b]" />
+                      <Smartphone className="h-[16px] w-[16px] shrink-0 text-[#facc15]" />
                       <span className="truncate">Pasang di HP</span>
                     </button>
                   )}
@@ -1264,9 +1264,9 @@ export default function App() {
                       setMobileMenuOpen(false);
                       setTraktirOpen(true);
                     }}
-                    className="flex min-h-[38px] w-full items-center gap-2.5 rounded-[10px] px-3 text-left text-[12.5px] font-medium text-[#f5e8da]/90 transition-colors duration-150 hover:bg-white/10 hover:text-[#e5bc5b] whitespace-nowrap"
+                    className="flex min-h-[38px] w-full items-center gap-2.5 rounded-[10px] px-3 text-left text-[12.5px] font-medium text-[#e8f0fc]/90 transition-colors duration-150 hover:bg-white/10 hover:text-[#facc15] whitespace-nowrap"
                   >
-                    <Coffee className="h-[16px] w-[16px] shrink-0 text-[#e5bc5b]" />
+                    <Coffee className="h-[16px] w-[16px] shrink-0 text-[#facc15]" />
                     <span className="truncate">Traktir Kopi</span>
                   </button>
                   {member && (
@@ -1287,8 +1287,8 @@ export default function App() {
             </nav>
 
             <div className="mt-auto pt-6">
-              <div className="side-promo rounded-[14px] border border-[#e5bc5b]/30 bg-[#3a070d]/90 p-4">
-                <div className="mb-2.5 grid h-8 w-8 place-items-center rounded-lg bg-[#e5bc5b] text-[#3a070d] shadow-xs">
+              <div className="side-promo rounded-[14px] border border-[#facc15]/30 bg-[#08234d]/90 p-4">
+                <div className="mb-2.5 grid h-8 w-8 place-items-center rounded-lg bg-[#facc15] text-[#08234d] shadow-xs">
                   {member && !hasFullAccess ? (
                     <Crown className="h-4 w-4" />
                   ) : (
@@ -1302,7 +1302,7 @@ export default function App() {
                       : 'Paket Gratis Aktif'
                     : 'Akses kelas & produk'}
                 </strong>
-                <p className="mt-1 text-[11px] leading-relaxed text-[#f3e6d8]/75">
+                <p className="mt-1 text-[11px] leading-relaxed text-[#e2ecfa]/75">
                   {member
                     ? hasFullAccess
                       ? totalLessonsCount > 0
@@ -1316,7 +1316,7 @@ export default function App() {
                     href={UPGRADE_FULL_ACCESS_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-3 inline-flex items-center gap-1.5 text-xs font-extrabold text-[#e5bc5b] hover:underline whitespace-nowrap"
+                    className="mt-3 inline-flex items-center gap-1.5 text-xs font-extrabold text-[#facc15] hover:underline whitespace-nowrap"
                   >
                     Upgrade Full Akses
                     <ExternalLink className="h-3.5 w-3.5" />
@@ -1327,7 +1327,7 @@ export default function App() {
                     onClick={() =>
                       member ? navigateTo('learning') : setAuthModalMode('signup')
                     }
-                    className="mt-3 inline-flex items-center gap-1.5 text-xs font-extrabold text-[#e5bc5b] hover:underline whitespace-nowrap"
+                    className="mt-3 inline-flex items-center gap-1.5 text-xs font-extrabold text-[#facc15] hover:underline whitespace-nowrap"
                   >
                     {member ? 'Lihat progres' : 'Daftar gratis'}
                     <ArrowRight className="h-3.5 w-3.5" />
@@ -1335,8 +1335,8 @@ export default function App() {
                 )}
               </div>
 
-              <small className="mt-4 block px-1 text-[11px] text-[#f3e6d8]/55">
-                © {new Date().getFullYear()} Mesin Digital
+              <small className="mt-4 block px-1 text-[11px] text-[#e2ecfa]/55">
+                © {new Date().getFullYear()} Mesin Aset Digital
               </small>
             </div>
           </aside>
@@ -1344,18 +1344,18 @@ export default function App() {
           {/* Main Workspace */}
           <div className="lg:pl-[264px]">
             {/* Slim Warm-Cream / Elegant Dark Utility Bar */}
-            <header className="sticky top-0 z-20 border-b border-[#e6dbc8] bg-[#fbf7ec]/95 backdrop-blur-xs dark:border-[#3b2328] dark:bg-[#170e11]/95">
+            <header className="sticky top-0 z-20 border-b border-[#c6d9f1] bg-[#f3f7fd]/95 backdrop-blur-xs dark:border-[#21447a] dark:bg-[#0b1c38]/95">
               <div className="flex h-[48px] items-center justify-between gap-2 px-3 sm:h-[50px] sm:gap-4 sm:px-6">
                 <div className="flex min-w-0 items-center gap-2 sm:gap-3">
                   <button
                     type="button"
                     onClick={() => setMobileMenuOpen(true)}
                     aria-label="Buka menu navigasi"
-                    className="inline-grid h-10 w-10 shrink-0 place-items-center rounded-lg text-[#570d14] hover:bg-[#efe6d4] lg:hidden dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]"
+                    className="inline-grid h-10 w-10 shrink-0 place-items-center rounded-lg text-[#c8102e] hover:bg-[#e0ebfa] lg:hidden dark:text-[#facc15] dark:hover:bg-[#17315e]"
                   >
                     <Menu className="h-5 w-5" />
                   </button>
-                  <span className="truncate text-xs font-bold tracking-wide text-[#570d14] sm:text-[13px] dark:text-[#f5ece2]">
+                  <span className="truncate text-xs font-bold tracking-wide text-[#c8102e] sm:text-[13px] dark:text-[#edf3fc]">
                     {topbarTitle}
                   </span>
                 </div>
@@ -1368,8 +1368,8 @@ export default function App() {
                     aria-label={mobileSearchOpen ? 'Tutup pencarian' : 'Cari di portal'}
                     className={`inline-grid h-9 w-9 shrink-0 place-items-center rounded-full border transition-colors lg:hidden ${
                       mobileSearchOpen || searchValue
-                        ? 'border-[#570d14] bg-[#570d14] text-[#e5bc5b] dark:border-[#e5bc5b]/45'
-                        : 'border-[#e6dbc8] bg-white text-[#570d14] hover:bg-[#fbf3dc] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#e5bc5b]'
+                        ? 'border-[#c8102e] bg-[#c8102e] text-[#facc15] dark:border-[#facc15]/45'
+                        : 'border-[#c6d9f1] bg-white text-[#c8102e] hover:bg-[#fef9c3] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#facc15]'
                     }`}
                   >
                     {mobileSearchOpen ? (
@@ -1388,9 +1388,9 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => navigateTo('intro')}
-                    className="hidden h-8 items-center gap-1.5 rounded-full border border-[#e6dbc8] bg-white px-3 text-[11.5px] font-bold text-[#570d14] transition-colors hover:border-[#d4be96] hover:bg-[#fbf3dc] sm:inline-flex whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#e5bc5b]/45 dark:hover:bg-[#2d1b20]"
+                    className="hidden h-8 items-center gap-1.5 rounded-full border border-[#c6d9f1] bg-white px-3 text-[11.5px] font-bold text-[#c8102e] transition-colors hover:border-[#e6c656] hover:bg-[#fef9c3] sm:inline-flex whitespace-nowrap shrink-0 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-[#facc15]/45 dark:hover:bg-[#1b3664]"
                   >
-                    <Home className="h-3.5 w-3.5 text-[#9a7414] dark:text-[#e5bc5b]" />
+                    <Home className="h-3.5 w-3.5 text-[#8a6100] dark:text-[#facc15]" />
                     Beranda
                   </button>
 
@@ -1399,7 +1399,7 @@ export default function App() {
                       <button
                         type="button"
                         onClick={() => navigateTo('account')}
-                        className="flex h-9 items-center gap-2 rounded-full border border-[#e6dbc8] bg-white pl-1 pr-1 text-[11.5px] font-extrabold text-[#570d14] transition-colors duration-150 hover:border-[#d4be96] hover:bg-[#fbf3dc] whitespace-nowrap shrink-0 sm:h-8 sm:pr-2.5 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#e5bc5b]/45 dark:hover:bg-[#2d1b20]"
+                        className="flex h-9 items-center gap-2 rounded-full border border-[#c6d9f1] bg-white pl-1 pr-1 text-[11.5px] font-extrabold text-[#c8102e] transition-colors duration-150 hover:border-[#e6c656] hover:bg-[#fef9c3] whitespace-nowrap shrink-0 sm:h-8 sm:pr-2.5 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-[#facc15]/45 dark:hover:bg-[#1b3664]"
                       >
                         {memberProfile.avatarDataUrl || member.avatarDataUrl ? (
                           <img
@@ -1409,7 +1409,7 @@ export default function App() {
                             className="h-7 w-7 rounded-full object-cover sm:h-6 sm:w-6"
                           />
                         ) : (
-                          <span className="grid h-7 w-7 place-items-center rounded-full bg-[#570d14] text-[#e5bc5b] text-[10px] font-extrabold sm:h-6 sm:w-6">
+                          <span className="grid h-7 w-7 place-items-center rounded-full bg-[#c8102e] text-[#facc15] text-[10px] font-extrabold sm:h-6 sm:w-6">
                             {memberInitials || 'MD'}
                           </span>
                         )}
@@ -1422,7 +1422,7 @@ export default function App() {
                         onClick={handleLogout}
                         aria-label="Keluar dari akun"
                         title="Keluar"
-                        className="hidden h-8 items-center gap-1 rounded-full border border-[#e6dbc8] bg-white px-2.5 text-[11.5px] font-bold text-[#6e5357] transition-colors duration-150 hover:border-[#f0c7d0] hover:bg-[#fff0f2] hover:text-[#932e4c] whitespace-nowrap shrink-0 sm:inline-flex dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:border-rose-700 dark:hover:bg-rose-950/50 dark:hover:text-rose-300"
+                        className="hidden h-8 items-center gap-1 rounded-full border border-[#c6d9f1] bg-white px-2.5 text-[11.5px] font-bold text-[#445978] transition-colors duration-150 hover:border-[#f7b4be] hover:bg-[#feecef] hover:text-[#c8102e] whitespace-nowrap shrink-0 sm:inline-flex dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:border-rose-700 dark:hover:bg-rose-950/50 dark:hover:text-rose-300"
                       >
                         <LogOut className="h-3.5 w-3.5" />
                         <span>Keluar</span>
@@ -1432,7 +1432,7 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => setAuthModalMode('login')}
-                      className="inline-flex h-9 items-center justify-center rounded-full bg-[#570d14] px-3.5 text-[11.5px] font-extrabold text-[#e5bc5b] shadow-xs transition-colors duration-150 hover:bg-[#42080e] whitespace-nowrap shrink-0 sm:h-8"
+                      className="inline-flex h-9 items-center justify-center rounded-full bg-[#c8102e] px-3.5 text-[11.5px] font-extrabold text-[#facc15] shadow-xs transition-colors duration-150 hover:bg-[#9e0b22] whitespace-nowrap shrink-0 sm:h-8"
                     >
                       Masuk
                     </button>
@@ -1441,9 +1441,9 @@ export default function App() {
               </div>
 
               {mobileSearchOpen && (
-                <div className="border-t border-[#e6dbc8] px-3 py-2 lg:hidden dark:border-[#3b2328]">
-                  <div className="flex h-10 items-center gap-2 rounded-full border border-[#d4be96] bg-white px-3.5 focus-within:border-[#570d14] dark:border-[#5b4322] dark:bg-[#231519] dark:focus-within:border-[#e5bc5b]">
-                    <Search className="h-4 w-4 shrink-0 text-[#6e5357] dark:text-[#cbb7ba]" />
+                <div className="border-t border-[#c6d9f1] px-3 py-2 lg:hidden dark:border-[#21447a]">
+                  <div className="flex h-10 items-center gap-2 rounded-full border border-[#e6c656] bg-white px-3.5 focus-within:border-[#c8102e] dark:border-[#6e5508] dark:bg-[#132b54] dark:focus-within:border-[#facc15]">
+                    <Search className="h-4 w-4 shrink-0 text-[#445978] dark:text-[#a3bad8]" />
                     <input
                       ref={mobileSearchInputRef}
                       type="search"
@@ -1451,14 +1451,14 @@ export default function App() {
                       onChange={(e) => handleSearchChange(e.target.value)}
                       placeholder={searchPlaceholder}
                       aria-label={searchPlaceholder}
-                      className="w-full min-w-0 bg-transparent text-sm text-[#2d0a10] placeholder:text-[#6e5357]/70 focus:outline-none dark:text-[#f5ece2] dark:placeholder:text-[#cbb7ba]/60 [&::-webkit-search-cancel-button]:hidden"
+                      className="w-full min-w-0 bg-transparent text-sm text-[#0b1f3f] placeholder:text-[#445978]/70 focus:outline-none dark:text-[#edf3fc] dark:placeholder:text-[#a3bad8]/60 [&::-webkit-search-cancel-button]:hidden"
                     />
                     {searchValue && (
                       <button
                         type="button"
                         onClick={() => handleSearchChange('')}
                         aria-label="Hapus pencarian"
-                        className="inline-grid h-7 w-7 shrink-0 place-items-center rounded-full text-[#6e5357] hover:bg-[#efe6d4] dark:text-[#cbb7ba]"
+                        className="inline-grid h-7 w-7 shrink-0 place-items-center rounded-full text-[#445978] hover:bg-[#e0ebfa] dark:text-[#a3bad8]"
                       >
                         <X className="h-4 w-4" />
                       </button>
@@ -1473,13 +1473,13 @@ export default function App() {
               {pendingVerificationEmail && !member && (
                 <div
                   role="status"
-                  className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#e3cc98] bg-[#fbf3dc] px-4 py-3 text-xs text-[#4d2c31] dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#dfd1c6]"
+                  className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#f4d35e] bg-[#fef9c3] px-4 py-3 text-xs text-[#1e3a5f] dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#c9d9ee]"
                 >
                   <div>
-                    <p className="font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <p className="font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Aktivasi email diperlukan untuk {pendingVerificationEmail}
                     </p>
-                    <p className="mt-0.5 text-[11px] text-[#6e5357] dark:text-[#cbb7ba]">
+                    <p className="mt-0.5 text-[11px] text-[#445978] dark:text-[#a3bad8]">
                       Klik tautan aktivasi di kotak masuk emailmu (cek juga folder Spam), lalu tekan tombol Verifikasi Email.
                     </p>
                   </div>
@@ -1487,7 +1487,7 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => setAuthModalMode('verify')}
-                      className="inline-flex h-9 items-center rounded-lg bg-[#570d14] px-3.5 text-xs font-bold text-white hover:bg-[#42080e] whitespace-nowrap"
+                      className="inline-flex h-9 items-center rounded-lg bg-[#c8102e] px-3.5 text-xs font-bold text-white hover:bg-[#9e0b22] whitespace-nowrap"
                     >
                       Verifikasi Email
                     </button>
@@ -1497,7 +1497,7 @@ export default function App() {
                         void signOut(auth);
                         setPendingVerificationEmail(null);
                       }}
-                      className="inline-flex h-9 items-center rounded-lg border border-[#e3cc98] bg-white px-3 text-xs font-bold text-[#6e5357] hover:text-[#932e4c] whitespace-nowrap dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#cbb7ba]"
+                      className="inline-flex h-9 items-center rounded-lg border border-[#f4d35e] bg-white px-3 text-xs font-bold text-[#445978] hover:text-[#c8102e] whitespace-nowrap dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#a3bad8]"
                     >
                       Keluar
                     </button>
@@ -1508,7 +1508,7 @@ export default function App() {
               {notice && (
                 <div
                   role="status"
-                  className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-[#e3cc98] bg-[#fbf3dc] px-4 py-2.5 text-xs font-bold text-[#570d14] dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b]"
+                  className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-[#f4d35e] bg-[#fef9c3] px-4 py-2.5 text-xs font-bold text-[#c8102e] dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15]"
                 >
                   <span>{notice}</span>
                   <button
@@ -1647,7 +1647,7 @@ export default function App() {
           {/* Mobile Fixed Bottom Navigation Bar */}
           <nav
             aria-label="Navigasi bawah seluler"
-            className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-[#e6dbc8] bg-[#fbf7ec]/95 backdrop-blur-md lg:hidden dark:border-[#3b2328] dark:bg-[#170e11]/95"
+            className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-[#c6d9f1] bg-[#f3f7fd]/95 backdrop-blur-md lg:hidden dark:border-[#21447a] dark:bg-[#0b1c38]/95"
           >
             <div className="grid grid-cols-5 items-center">
               {(
@@ -1671,13 +1671,13 @@ export default function App() {
                     }
                     className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 px-1 text-[10.5px] transition-colors ${
                       isActive
-                        ? 'font-extrabold text-[#570d14] dark:text-[#e5bc5b]'
-                        : 'font-medium text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
+                        ? 'font-extrabold text-[#c8102e] dark:text-[#facc15]'
+                        : 'font-medium text-[#445978] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-[#edf3fc]'
                     }`}
                   >
                     <span
                       className={`grid h-7 w-11 place-items-center rounded-full transition-colors ${
-                        isActive ? 'bg-[#570d14]/12 dark:bg-[#e5bc5b]/15' : ''
+                        isActive ? 'bg-[#c8102e]/12 dark:bg-[#facc15]/15' : ''
                       }`}
                     >
                       <Icon className="h-[19px] w-[19px]" />
@@ -1699,8 +1699,8 @@ export default function App() {
                   activeTab === 'help' ||
                   activeTab === 'disclaimer' ||
                   activeTab === 'admin'
-                    ? 'font-extrabold text-[#570d14] dark:text-[#e5bc5b]'
-                    : 'font-medium text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
+                    ? 'font-extrabold text-[#c8102e] dark:text-[#facc15]'
+                    : 'font-medium text-[#445978] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-[#edf3fc]'
                 }`}
               >
                 <span className="grid h-7 w-11 place-items-center rounded-full">

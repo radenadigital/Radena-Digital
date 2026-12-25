@@ -55,7 +55,7 @@ const COPY: Record<AuthMode, { title: string; subtitle: string; submit: string }
   },
   'forgot-email': {
     title: 'Lupa Nama Email?',
-    subtitle: 'Temukan kembali email yang kamu gunakan untuk mendaftar atau masuk ke Mesin Digital.',
+    subtitle: 'Temukan kembali email yang kamu gunakan untuk mendaftar atau masuk ke Mesin Aset Digital.',
     submit: 'Lanjutkan dengan Google',
   },
   verify: {
@@ -155,7 +155,7 @@ export function AuthModal({
         name:
           user.displayName?.trim() ||
           user.email?.split('@')[0] ||
-          'Anggota Mesin Digital',
+          'Anggota Mesin Aset Digital',
         email: (user.email || '').toLowerCase(),
         joinedAt: 'Hari ini',
         avatarDataUrl: user.photoURL || undefined,
@@ -208,7 +208,7 @@ export function AuthModal({
         name:
           refreshed.displayName?.trim() ||
           refreshed.email?.split('@')[0] ||
-          'Anggota Mesin Digital',
+          'Anggota Mesin Aset Digital',
         email: (refreshed.email || pendingEmail).toLowerCase(),
         joinedAt: 'Hari ini',
         avatarDataUrl: refreshed.photoURL || undefined,
@@ -332,7 +332,7 @@ export function AuthModal({
         name:
           cred.user.displayName?.trim() ||
           cred.user.email?.split('@')[0] ||
-          'Anggota Mesin Digital',
+          'Anggota Mesin Aset Digital',
         email: (cred.user.email || trimmedEmail).toLowerCase(),
         joinedAt: 'Hari ini',
         avatarDataUrl: cred.user.photoURL || undefined,
@@ -356,10 +356,10 @@ export function AuthModal({
         e.preventDefault();
         if (!busy) onClose();
       }}
-      className="m-auto w-[min(430px,calc(100%-32px))] max-h-[90dvh] rounded-2xl border border-[#eae0d0] bg-white p-6 text-[#2d0a10] shadow-2xl backdrop:bg-[#1f060a]/60 backdrop:backdrop-blur-xs dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2]"
+      className="m-auto w-[min(430px,calc(100%-32px))] max-h-[90dvh] rounded-2xl border border-[#cfe0f5] bg-white p-6 text-[#0b1f3f] shadow-2xl backdrop:bg-[#05142d]/60 backdrop:backdrop-blur-xs dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc]"
     >
       <div className="flex items-start justify-between gap-4">
-        <div className="grid h-11 w-11 place-items-center rounded-xl bg-[#6b1420] text-[#e3bc55] shadow-xs">
+        <div className="grid h-11 w-11 place-items-center rounded-xl bg-[#c8102e] text-[#facc15] shadow-xs">
           {mode === 'verify' ? (
             <MailCheck className="h-5 w-5" />
           ) : (
@@ -371,7 +371,7 @@ export function AuthModal({
           onClick={onClose}
           disabled={busy}
           aria-label="Tutup jendela akun"
-          className="inline-grid h-10 w-10 place-items-center rounded-lg text-[#6e5357] transition-colors duration-150 hover:bg-[#f8ecee] hover:text-[#6b1420] dark:text-[#cbb7ba] dark:hover:bg-[#2b151a] dark:hover:text-[#e5bc5b]"
+          className="inline-grid h-10 w-10 place-items-center rounded-lg text-[#445978] transition-colors duration-150 hover:bg-[#fde7eb] hover:text-[#c8102e] dark:text-[#a3bad8] dark:hover:bg-[#17315e] dark:hover:text-[#facc15]"
         >
           <X className="h-5 w-5" />
         </button>
@@ -379,26 +379,26 @@ export function AuthModal({
 
       <h2
         id="auth-dialog-title"
-        className="mt-4 text-2xl font-extrabold tracking-tight text-[#2d0a10] dark:text-[#f5ece2]"
+        className="mt-4 text-2xl font-extrabold tracking-tight text-[#0b1f3f] dark:text-[#edf3fc]"
       >
         {copy.title}
       </h2>
-      <p className="mt-1.5 text-sm leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+      <p className="mt-1.5 text-sm leading-relaxed text-[#445978] dark:text-[#a3bad8]">
         {copy.subtitle}
       </p>
 
       {mode === 'verify' ? (
         <div className="mt-5 grid gap-3.5">
-          <div className="rounded-xl border border-[#e3cc98] bg-[#fbf3e2] p-4 text-xs leading-relaxed text-[#4d2c31] dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#dfd1c6]">
-            <p className="font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+          <div className="rounded-xl border border-[#f4d35e] bg-[#fefce8] p-4 text-xs leading-relaxed text-[#1e3a5f] dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#c9d9ee]">
+            <p className="font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
               Email menunggu aktivasi:
             </p>
-            <p className="mt-0.5 break-all font-extrabold text-[#6b1420] dark:text-[#e5bc5b]">
+            <p className="mt-0.5 break-all font-extrabold text-[#c8102e] dark:text-[#facc15]">
               {pendingEmail || auth.currentUser?.email || email}
             </p>
             <p className="mt-2">
               1. Buka kotak masuk atau folder <strong>Spam / Promosi</strong>.<br />
-              2. Klik tautan verifikasi dari Firebase / Mesin Digital.<br />
+              2. Klik tautan verifikasi dari Firebase / Mesin Aset Digital.<br />
               3. Kembali ke sini dan tekan tombol aktivasi di bawah.
             </p>
           </div>
@@ -406,7 +406,7 @@ export function AuthModal({
           {error && (
             <p
               role="alert"
-              className="rounded-lg border border-[#f0c7d0] bg-[#fff0f2] px-3 py-2.5 text-xs font-medium text-[#932e4c] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
+              className="rounded-lg border border-[#f7b4be] bg-[#feecef] px-3 py-2.5 text-xs font-medium text-[#c8102e] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
             >
               {error}
             </p>
@@ -425,7 +425,7 @@ export function AuthModal({
             type="button"
             disabled={busy}
             onClick={handleCheckVerification}
-            className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#6b1420] px-4 text-sm font-bold text-white shadow-xs transition-colors duration-150 hover:bg-[#510d16] disabled:opacity-60 whitespace-nowrap"
+            className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#c8102e] px-4 text-sm font-bold text-white shadow-xs transition-colors duration-150 hover:bg-[#a80d26] disabled:opacity-60 whitespace-nowrap"
           >
             <RefreshCw className={`h-4 w-4 ${busy ? 'animate-spin' : ''}`} />
             {busy ? 'Memeriksa status...' : 'Saya Sudah Aktivasi Email'}
@@ -436,7 +436,7 @@ export function AuthModal({
               type="button"
               disabled={busy}
               onClick={handleResendVerification}
-              className="inline-flex h-10 items-center justify-center rounded-lg border border-[#dfd2bd] bg-white px-3 text-xs font-bold text-[#2d0a10] hover:bg-[#fbf8f3] disabled:opacity-60 whitespace-nowrap dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:bg-[#2d1b20]"
+              className="inline-flex h-10 items-center justify-center rounded-lg border border-[#bcd1ed] bg-white px-3 text-xs font-bold text-[#0b1f3f] hover:bg-[#eef4fc] disabled:opacity-60 whitespace-nowrap dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:bg-[#1b3664]"
             >
               Kirim Ulang Link
             </button>
@@ -444,7 +444,7 @@ export function AuthModal({
               type="button"
               disabled={busy}
               onClick={handleCancelVerification}
-              className="inline-flex h-10 items-center justify-center rounded-lg border border-[#eae0d0] bg-white px-3 text-xs font-bold text-[#6e5357] hover:bg-[#fff0f2] hover:text-[#932e4c] disabled:opacity-60 whitespace-nowrap dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:bg-rose-950/50 dark:hover:text-rose-300"
+              className="inline-flex h-10 items-center justify-center rounded-lg border border-[#cfe0f5] bg-white px-3 text-xs font-bold text-[#445978] hover:bg-[#feecef] hover:text-[#c8102e] disabled:opacity-60 whitespace-nowrap dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:bg-rose-950/50 dark:hover:text-rose-300"
             >
               Ganti Email
             </button>
@@ -452,17 +452,17 @@ export function AuthModal({
         </div>
       ) : mode === 'forgot-email' ? (
         <div className="mt-5 grid gap-3.5">
-          <div className="grid gap-2.5 rounded-xl border border-[#e3cc98] bg-[#fbf7ec] p-4 text-xs leading-relaxed text-[#4d2c31] dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#dfd1c6]">
-            <p className="font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+          <div className="grid gap-2.5 rounded-xl border border-[#f4d35e] bg-[#f3f7fd] p-4 text-xs leading-relaxed text-[#1e3a5f] dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#c9d9ee]">
+            <p className="font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
               Cara menemukan email akunmu:
             </p>
             <p>
               <strong>1. Cek Kotak Masuk Gmail / Email:</strong> Ketik kata kunci{' '}
-              <span className="font-semibold text-[#6b1420] dark:text-[#e5bc5b]">
-                Mesin Digital
+              <span className="font-semibold text-[#c8102e] dark:text-[#facc15]">
+                Mesin Aset Digital
               </span>{' '}
               atau{' '}
-              <span className="font-semibold text-[#6b1420] dark:text-[#e5bc5b]">
+              <span className="font-semibold text-[#c8102e] dark:text-[#facc15]">
                 noreply
               </span>{' '}
               di pencarian email untuk melihat email aktivasi yang pernah dikirim.
@@ -478,7 +478,7 @@ export function AuthModal({
           {error && (
             <p
               role="alert"
-              className="rounded-lg border border-[#f0c7d0] bg-[#fff0f2] px-3 py-2.5 text-xs font-medium text-[#932e4c] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
+              className="rounded-lg border border-[#f7b4be] bg-[#feecef] px-3 py-2.5 text-xs font-medium text-[#c8102e] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
             >
               {error}
             </p>
@@ -488,7 +488,7 @@ export function AuthModal({
             type="button"
             disabled={busy}
             onClick={handleGoogleSignIn}
-            className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#6b1420] px-4 text-xs font-bold text-white shadow-xs transition-colors duration-150 hover:bg-[#510d16] disabled:opacity-60 whitespace-nowrap"
+            className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white shadow-xs transition-colors duration-150 hover:bg-[#a80d26] disabled:opacity-60 whitespace-nowrap"
           >
             {busy ? 'Membuka Google...' : 'Cek & Lanjutkan dengan Google'}
           </button>
@@ -497,7 +497,7 @@ export function AuthModal({
             type="button"
             disabled={busy}
             onClick={() => switchMode('login')}
-            className="inline-flex h-10 w-full items-center justify-center rounded-lg border border-[#dfd2bd] bg-white px-4 text-xs font-bold text-[#2d0a10] hover:bg-[#fbf8f3] whitespace-nowrap dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:bg-[#2d1b20]"
+            className="inline-flex h-10 w-full items-center justify-center rounded-lg border border-[#bcd1ed] bg-white px-4 text-xs font-bold text-[#0b1f3f] hover:bg-[#eef4fc] whitespace-nowrap dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:bg-[#1b3664]"
           >
             Kembali ke masuk
           </button>
@@ -506,7 +506,7 @@ export function AuthModal({
         <>
           <form onSubmit={handleSubmit} className="mt-5 grid gap-3.5">
             {mode === 'signup' && (
-              <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+              <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Nama lengkap
                 <input
                   type="text"
@@ -518,12 +518,12 @@ export function AuthModal({
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Nama lengkap kamu"
-                  className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                  className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                 />
               </label>
             )}
 
-            <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+            <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
               Email aktif
               <input
                 type="email"
@@ -533,12 +533,12 @@ export function AuthModal({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="nama@email.com"
-                className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
               />
             </label>
 
             {mode !== 'forgot' && (
-              <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+              <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Kata sandi
                 <input
                   type="password"
@@ -549,7 +549,7 @@ export function AuthModal({
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Minimal 6 karakter"
-                  className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                  className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                 />
               </label>
             )}
@@ -559,14 +559,14 @@ export function AuthModal({
                 <button
                   type="button"
                   onClick={() => switchMode('forgot-email')}
-                  className="text-xs font-bold text-[#9a7414] hover:underline dark:text-[#e5bc5b]"
+                  className="text-xs font-bold text-[#8a6100] hover:underline dark:text-[#facc15]"
                 >
                   Lupa nama email?
                 </button>
                 <button
                   type="button"
                   onClick={() => switchMode('forgot')}
-                  className="text-xs font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+                  className="text-xs font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
                 >
                   Lupa kata sandi?
                 </button>
@@ -576,11 +576,11 @@ export function AuthModal({
             {error && (
               <div
                 role="alert"
-                className="grid gap-2 rounded-lg border border-[#f0c7d0] bg-[#fff0f2] px-3 py-2.5 text-xs text-[#932e4c] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
+                className="grid gap-2 rounded-lg border border-[#f7b4be] bg-[#feecef] px-3 py-2.5 text-xs text-[#c8102e] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
               >
                 <p className="font-medium">{error}</p>
                 {providerDisabled && (
-                  <div className="grid gap-1.5 border-t border-[#f0c7d0] pt-2 text-[11px] text-[#4d2c31] dark:border-rose-800 dark:text-rose-100">
+                  <div className="grid gap-1.5 border-t border-[#f7b4be] pt-2 text-[11px] text-[#1e3a5f] dark:border-rose-800 dark:text-rose-100">
                     <p>
                       Aktifkan provider <strong>Email/Password</strong> di Firebase Console agar pendaftaran email berjalan.
                     </p>
@@ -588,7 +588,7 @@ export function AuthModal({
                       href={`https://console.firebase.google.com/project/${FIREBASE_PROJECT_ID}/authentication/providers`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex w-fit items-center gap-1 font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+                      className="inline-flex w-fit items-center gap-1 font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
                     >
                       Buka Sign-in Method di Firebase Console
                       <ExternalLink className="h-3 w-3" />
@@ -596,15 +596,15 @@ export function AuthModal({
                   </div>
                 )}
                 {unauthorizedHost && (
-                  <div className="grid gap-2 border-t border-[#f0c7d0] pt-2 text-[11px] text-[#4d2c31] dark:border-rose-800 dark:text-rose-100">
+                  <div className="grid gap-2 border-t border-[#f7b4be] pt-2 text-[11px] text-[#1e3a5f] dark:border-rose-800 dark:text-rose-100">
                     <div className="flex items-center gap-2">
-                      <code className="font-mono-code min-w-0 flex-1 truncate rounded-md border border-[#e5ced2] bg-white px-2 py-1 font-semibold text-[#2d0a10] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2]">
+                      <code className="font-mono-code min-w-0 flex-1 truncate rounded-md border border-[#d4e2f4] bg-white px-2 py-1 font-semibold text-[#0b1f3f] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc]">
                         {unauthorizedHost}
                       </code>
                       <button
                         type="button"
                         onClick={handleCopyUnauthorizedHost}
-                        className="inline-flex h-7 items-center gap-1 rounded-md border border-[#e5ced2] bg-white px-2 text-[11px] font-bold text-[#6b1420] hover:bg-[#f8ecee] whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#e5bc5b]"
+                        className="inline-flex h-7 items-center gap-1 rounded-md border border-[#d4e2f4] bg-white px-2 text-[11px] font-bold text-[#c8102e] hover:bg-[#fde7eb] whitespace-nowrap shrink-0 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#facc15]"
                       >
                         {copiedHost ? (
                           <>
@@ -623,7 +623,7 @@ export function AuthModal({
                       href={`https://console.firebase.google.com/project/${FIREBASE_PROJECT_ID}/authentication/settings`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex w-fit items-center gap-1 font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+                      className="inline-flex w-fit items-center gap-1 font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
                     >
                       Buka Authorized Domains di Firebase Console
                       <ExternalLink className="h-3 w-3" />
@@ -645,33 +645,33 @@ export function AuthModal({
             <button
               type="submit"
               disabled={busy || (mode === 'forgot' && Boolean(successMsg))}
-              className="mt-1 inline-flex h-11 w-full items-center justify-center rounded-lg bg-[#6b1420] px-4 text-sm font-bold text-white shadow-xs transition-colors duration-150 hover:bg-[#510d16] disabled:opacity-60 whitespace-nowrap"
+              className="mt-1 inline-flex h-11 w-full items-center justify-center rounded-lg bg-[#c8102e] px-4 text-sm font-bold text-white shadow-xs transition-colors duration-150 hover:bg-[#a80d26] disabled:opacity-60 whitespace-nowrap"
             >
               {busy ? 'Memproses...' : copy.submit}
             </button>
           </form>
 
           {mode !== 'forgot' && (
-            <div className="mt-4 grid gap-2 border-t border-[#eae0d0] pt-4 dark:border-[#3b2328]">
+            <div className="mt-4 grid gap-2 border-t border-[#cfe0f5] pt-4 dark:border-[#21447a]">
               <button
                 type="button"
                 disabled={busy}
                 onClick={handleGoogleSignIn}
-                className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-lg border border-[#dfd2bd] bg-white px-4 text-xs font-bold text-[#2d0a10] transition-colors duration-150 hover:bg-[#fbf8f3] disabled:opacity-60 whitespace-nowrap dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:bg-[#2d1b20]"
+                className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-lg border border-[#bcd1ed] bg-white px-4 text-xs font-bold text-[#0b1f3f] transition-colors duration-150 hover:bg-[#eef4fc] disabled:opacity-60 whitespace-nowrap dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:bg-[#1b3664]"
               >
                 Lanjutkan dengan Google (Otomatis Terverifikasi)
               </button>
             </div>
           )}
 
-          <p className="mt-4 text-center text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+          <p className="mt-4 text-center text-xs text-[#445978] dark:text-[#a3bad8]">
             {mode === 'login' ? (
               <>
                 Belum punya akun?{' '}
                 <button
                   type="button"
                   onClick={() => switchMode('signup')}
-                  className="font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+                  className="font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
                 >
                   Daftar gratis
                 </button>
@@ -682,7 +682,7 @@ export function AuthModal({
                 <button
                   type="button"
                   onClick={() => switchMode('login')}
-                  className="font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+                  className="font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
                 >
                   Kembali ke masuk
                 </button>

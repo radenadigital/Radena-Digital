@@ -59,18 +59,18 @@ export function MyLearningView({
   return (
     <section className="grid gap-8">
       <div>
-        <p className="text-xs font-bold tracking-wide text-[#9a7414] dark:text-[#e5bc5b]">Ruang Anggota</p>
-        <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#2d0a10] sm:text-4xl dark:text-[#f5ece2]">
+        <p className="text-xs font-bold tracking-wide text-[#8a6100] dark:text-[#facc15]">Ruang Anggota</p>
+        <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#0b1f3f] sm:text-4xl dark:text-[#edf3fc]">
           Pembelajaran Saya
         </h1>
-        <p className="mt-2 text-sm text-[#6e5357] dark:text-[#cbb7ba]">
+        <p className="mt-2 text-sm text-[#445978] dark:text-[#a3bad8]">
           Pantau kelas yang sedang berjalan dan pelajaran yang sudah kamu selesaikan.
         </p>
       </div>
 
       {!member ? (
         <div
-          className="grid overflow-hidden rounded-[20px] border border-[#e5bc5b]/40 bg-[#570d14] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch"
+          className="grid overflow-hidden rounded-[20px] border border-[#facc15]/40 bg-[#c8102e] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch"
           style={{
             backgroundImage:
               'radial-gradient(circle at 14% 16%, rgba(229, 188, 91, 0.34) 0%, rgba(114, 22, 29, 0.24) 42%, rgba(54, 7, 11, 0.96) 86%)',
@@ -78,30 +78,30 @@ export function MyLearningView({
         >
           <div className="flex flex-col justify-between gap-6 p-7 sm:p-10">
             <div className="grid gap-3.5">
-              <p className="text-xs font-bold tracking-wide text-[#e5bc5b]">
+              <p className="text-xs font-bold tracking-wide text-[#facc15]">
                 Kelas &amp; Progres Belajar
               </p>
               <h2 className="font-display-serif text-2xl font-bold leading-[1.15] text-white sm:text-3xl">
                 Ruang belajarmu{' '}
-                <span className="text-[#e5bc5b]">menunggu.</span>
+                <span className="text-[#facc15]">menunggu.</span>
               </h2>
-              <p className="max-w-lg text-sm leading-relaxed text-[#f2e5d8]/90">
+              <p className="max-w-lg text-sm leading-relaxed text-[#e2ecfa]/90">
                 Masuk dengan akun anggota untuk melihat progres kelas interaktif, menandai pelajaran
-                yang sudah selesai, dan menyimpan riwayat belajarmu di Mesin Digital.
+                yang sudah selesai, dan menyimpan riwayat belajarmu di Mesin Aset Digital.
               </p>
             </div>
 
-            <div className="grid gap-3 border-t border-[#e5bc5b]/20 pt-5 text-xs text-[#f2e5d8]/90 sm:grid-cols-3">
+            <div className="grid gap-3 border-t border-[#facc15]/20 pt-5 text-xs text-[#e2ecfa]/90 sm:grid-cols-3">
               <div className="flex items-start gap-2">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#facc15]" />
                 <span>Pantau progres kelas &amp; pelajaran selesai</span>
               </div>
               <div className="flex items-start gap-2">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#facc15]" />
                 <span>Lanjutkan materi video kapan saja</span>
               </div>
               <div className="flex items-start gap-2">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#facc15]" />
                 <span>Terhubung dengan produk digital &amp; prompt AI</span>
               </div>
             </div>
@@ -110,7 +110,7 @@ export function MyLearningView({
               <button
                 type="button"
                 onClick={onLogin}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#e5bc5b] px-6 text-xs font-extrabold text-[#2d0a10] shadow-xs transition-colors duration-150 hover:bg-[#d8ab43] whitespace-nowrap shrink-0"
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#facc15] px-6 text-xs font-extrabold text-[#0b1f3f] shadow-xs transition-colors duration-150 hover:bg-[#eab308] whitespace-nowrap shrink-0"
               >
                 <Lock className="h-4 w-4" />
                 Masuk ke Akun
@@ -118,15 +118,15 @@ export function MyLearningView({
               <button
                 type="button"
                 onClick={onExploreCourses}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-[#e5bc5b]/45 bg-white/10 px-5 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-[#facc15]/45 bg-white/10 px-5 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
               >
                 Jelajahi Kelas
-                <ArrowRight className="h-3.5 w-3.5 text-[#e5bc5b]" />
+                <ArrowRight className="h-3.5 w-3.5 text-[#facc15]" />
               </button>
             </div>
           </div>
 
-          <div className="relative min-h-[240px] bg-gradient-to-br from-[#570d14] via-[#3d080e] to-[#230408] lg:min-h-full">
+          <div className="relative min-h-[240px] bg-gradient-to-br from-[#c8102e] via-[#3d080e] to-[#230408] lg:min-h-full">
             {!learningImgError ? (
               <>
                 <img
@@ -144,9 +144,9 @@ export function MyLearningView({
             ) : (
               <div className="grid h-full w-full place-items-center p-8 text-center">
                 <div className="grid justify-items-center gap-3">
-                  <GraduationCap className="h-10 w-10 text-[#e5bc5b]" />
+                  <GraduationCap className="h-10 w-10 text-[#facc15]" />
                   <p className="font-display-serif text-base font-bold text-white">
-                    Ruang Belajar Mesin Digital
+                    Ruang Belajar Mesin Aset Digital
                   </p>
                 </div>
               </div>
@@ -157,7 +157,7 @@ export function MyLearningView({
         <div className="grid gap-8">
           {/* Course Progress */}
           <div>
-            <h2 className="mb-4 text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">Progres Kelas</h2>
+            <h2 className="mb-4 text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">Progres Kelas</h2>
             {activeCourses.length > 0 ? (
               <CourseGrid
                 courses={activeCourses}
@@ -167,12 +167,12 @@ export function MyLearningView({
                 hasFullAccess={hasFullAccess}
               />
             ) : (
-              <div className="grid justify-items-center gap-3 rounded-2xl border border-[#eae0d0] bg-white px-6 py-10 text-center dark:border-[#3b2328] dark:bg-[#1b1114]">
-                <GraduationCap className="h-7 w-7 text-[#6b1420] dark:text-[#e5bc5b]" />
-                <h3 className="text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+              <div className="grid justify-items-center gap-3 rounded-2xl border border-[#cfe0f5] bg-white px-6 py-10 text-center dark:border-[#21447a] dark:bg-[#0e2244]">
+                <GraduationCap className="h-7 w-7 text-[#c8102e] dark:text-[#facc15]" />
+                <h3 className="text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   {courses.length === 0 ? 'Belum ada kelas tersedia' : 'Belum ada pelajaran selesai'}
                 </h3>
-                <p className="max-w-sm text-sm text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="max-w-sm text-sm text-[#445978] dark:text-[#a3bad8]">
                   {courses.length === 0
                     ? 'Admin belum menambahkan materi kelas. Kamu dapat menjelajahi katalog produk digital terlebih dahulu.'
                     : 'Buka salah satu kelas dan tandai pelajaran pertamamu selesai untuk melihat progresnya di sini.'}
@@ -180,7 +180,7 @@ export function MyLearningView({
                 <button
                   type="button"
                   onClick={onExploreCourses}
-                  className="mt-1 inline-flex h-10 items-center gap-2 rounded-lg bg-[#6b1420] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
+                  className="mt-1 inline-flex h-10 items-center gap-2 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] whitespace-nowrap"
                 >
                   Jelajahi kelas
                   <ArrowRight className="h-4 w-4" />
@@ -190,12 +190,12 @@ export function MyLearningView({
           </div>
 
           {/* Katalog Produk Digital */}
-          <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#eae0d0] bg-white p-5 sm:flex-row sm:items-center dark:border-[#3b2328] dark:bg-[#1b1114]">
+          <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#cfe0f5] bg-white p-5 sm:flex-row sm:items-center dark:border-[#21447a] dark:bg-[#0e2244]">
             <div>
-              <p className="text-sm font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+              <p className="text-sm font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Jelajahi Katalog Produk Digital
               </p>
-              <p className="mt-1 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="mt-1 text-xs text-[#445978] dark:text-[#a3bad8]">
                 {hasFullAccess
                   ? 'Akses 9 kategori tools, eBook, eCourse Download, aset desain, dan direktori AI yang sudah terbuka untuk akunmu.'
                   : 'Akun gratis membuka 3 kategori (Portofolio, Affiliate & Referensi, dan Direktori AI). Upgrade ke Full Akses untuk membuka semua 9 kategori.'}
@@ -207,16 +207,16 @@ export function MyLearningView({
                   href={UPGRADE_FULL_ACCESS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-[#6b1420] px-4 text-xs font-extrabold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
+                  className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-[#c8102e] px-4 text-xs font-extrabold text-white shadow-xs hover:bg-[#a80d26] whitespace-nowrap"
                 >
-                  <Crown className="h-3.5 w-3.5 text-[#e3bc55]" />
+                  <Crown className="h-3.5 w-3.5 text-[#facc15]" />
                   Upgrade Full Akses
                 </a>
               )}
               <button
                 type="button"
                 onClick={onExploreProducts}
-                className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#e5ced2] bg-white px-4 text-xs font-bold text-[#6b1420] hover:bg-[#f8ecee] whitespace-nowrap dark:border-[#4b272e] dark:bg-[#231519] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]"
+                className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#d4e2f4] bg-white px-4 text-xs font-bold text-[#c8102e] hover:bg-[#fde7eb] whitespace-nowrap dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#facc15] dark:hover:bg-[#17315e]"
               >
                 Buka Produk Digital
                 <ArrowRight className="h-4 w-4" />
@@ -385,12 +385,12 @@ export function AccountView({
   return (
     <section className="grid gap-6">
       <div>
-        <p className="text-xs font-bold tracking-wide text-[#9a7414] dark:text-[#e5bc5b]">Pengaturan Akun</p>
-        <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#2d0a10] sm:text-4xl dark:text-[#f5ece2]">
+        <p className="text-xs font-bold tracking-wide text-[#8a6100] dark:text-[#facc15]">Pengaturan Akun</p>
+        <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#0b1f3f] sm:text-4xl dark:text-[#edf3fc]">
           Akun Saya
         </h1>
-        <p className="mt-2 text-sm text-[#6e5357] dark:text-[#cbb7ba]">
-          Lengkapi profil pribadi, profesi, minat kategori, dan target belajarmu di Mesin Digital.
+        <p className="mt-2 text-sm text-[#445978] dark:text-[#a3bad8]">
+          Lengkapi profil pribadi, profesi, minat kategori, dan target belajarmu di Mesin Aset Digital.
         </p>
       </div>
 
@@ -398,14 +398,14 @@ export function AccountView({
         <div className="grid gap-6">
           {/* Identity Header Card — Maroon & Gold */}
           <div
-            className="flex flex-col gap-5 rounded-2xl border border-[#e5bc5b]/35 bg-[#570d14] p-6 text-white shadow-sm sm:flex-row sm:items-center"
+            className="flex flex-col gap-5 rounded-2xl border border-[#facc15]/35 bg-[#c8102e] p-6 text-white shadow-sm sm:flex-row sm:items-center"
             style={{
               backgroundImage:
                 'radial-gradient(circle at 88% 18%, rgba(229, 188, 91, 0.34) 0%, rgba(114, 22, 29, 0.32) 44%, rgba(56, 7, 12, 0.96) 88%)',
             }}
           >
             <div className="flex items-center gap-4">
-              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-[#e5bc5b]/50 bg-[#3a070c]">
+              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-[#facc15]/50 bg-[#3a070c]">
                 {avatarPreview ? (
                   <img
                     src={avatarPreview}
@@ -414,7 +414,7 @@ export function AccountView({
                     className="h-full w-full object-cover"
                   />
                 ) : (
-                  <div className="grid h-full w-full place-items-center text-lg font-extrabold text-[#e5bc5b]">
+                  <div className="grid h-full w-full place-items-center text-lg font-extrabold text-[#facc15]">
                     {initials || 'MD'}
                   </div>
                 )}
@@ -425,10 +425,10 @@ export function AccountView({
                   {name.trim() || member.name}
                   {draft.nickname.trim() ? ` (${draft.nickname.trim()})` : ''}
                 </h2>
-                <p className="mt-0.5 text-sm text-[#f2e5d8]/85 break-all">
+                <p className="mt-0.5 text-sm text-[#e2ecfa]/85 break-all">
                   {email.trim() || member.email}
                 </p>
-                <p className="mt-1.5 text-xs font-semibold text-[#e5bc5b]">
+                <p className="mt-1.5 text-xs font-semibold text-[#facc15]">
                   {summaryMetaParts.join(' · ')}
                 </p>
               </div>
@@ -446,9 +446,9 @@ export function AccountView({
                 type="button"
                 onClick={() => fileInputRef.current?.click()}
                 disabled={uploadingPhoto}
-                className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#e5bc5b]/40 bg-white/10 px-3.5 text-xs font-bold text-white transition-colors hover:bg-white/15 whitespace-nowrap shrink-0"
+                className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#facc15]/40 bg-white/10 px-3.5 text-xs font-bold text-white transition-colors hover:bg-white/15 whitespace-nowrap shrink-0"
               >
-                <Camera className="h-3.5 w-3.5 text-[#e5bc5b]" />
+                <Camera className="h-3.5 w-3.5 text-[#facc15]" />
                 {uploadingPhoto ? 'Memproses...' : avatarPreview ? 'Ganti Foto' : 'Unggah Foto'}
               </button>
 
@@ -456,7 +456,7 @@ export function AccountView({
                 <button
                   type="button"
                   onClick={() => updateDraft('avatarDataUrl', '')}
-                  className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-white/20 bg-white/5 px-3 text-xs font-bold text-[#f2e5d8] transition-colors hover:bg-rose-950/60 hover:text-rose-200 whitespace-nowrap shrink-0"
+                  className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-white/20 bg-white/5 px-3 text-xs font-bold text-[#e2ecfa] transition-colors hover:bg-rose-950/60 hover:text-rose-200 whitespace-nowrap shrink-0"
                 >
                   <Trash2 className="h-3.5 w-3.5" />
                   Hapus Foto
@@ -466,7 +466,7 @@ export function AccountView({
               <button
                 type="button"
                 onClick={onLogout}
-                className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#e5bc5b] px-4 text-xs font-extrabold text-[#2d0a10] transition-colors duration-150 hover:bg-[#d8ab43] whitespace-nowrap shrink-0"
+                className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#facc15] px-4 text-xs font-extrabold text-[#0b1f3f] transition-colors duration-150 hover:bg-[#eab308] whitespace-nowrap shrink-0"
               >
                 <LogOut className="h-4 w-4" />
                 Keluar
@@ -479,22 +479,22 @@ export function AccountView({
             {/* Profile Form */}
             <form
               onSubmit={handleSubmit}
-              className="grid gap-6 rounded-2xl border border-[#eae0d0] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]"
+              className="grid gap-6 rounded-2xl border border-[#cfe0f5] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]"
             >
               {/* Section 1: Informasi Pribadi */}
               <div className="grid gap-4">
                 <div>
-                  <h3 className="text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <h3 className="text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Informasi Pribadi
                   </h3>
-                  <p className="mt-0.5 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                  <p className="mt-0.5 text-xs text-[#445978] dark:text-[#a3bad8]">
                     Data dasar yang tampil pada akun anggota dan aktivitas belajarmu.
                   </p>
                 </div>
 
                 <div className="grid gap-4 sm:grid-cols-2">
-                  <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
-                    Nama Lengkap <span className="text-[#932e4c] dark:text-rose-300">*</span>
+                  <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
+                    Nama Lengkap <span className="text-[#c8102e] dark:text-rose-300">*</span>
                     <input
                       type="text"
                       required
@@ -506,11 +506,11 @@ export function AccountView({
                         if (error) setError('');
                       }}
                       placeholder="Contoh: Raka Pratama"
-                      className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                      className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                     />
                   </label>
 
-                  <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Nama Panggilan
                     <input
                       type="text"
@@ -518,12 +518,12 @@ export function AccountView({
                       value={draft.nickname}
                       onChange={(e) => updateDraft('nickname', e.target.value)}
                       placeholder="Contoh: Raka"
-                      className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                      className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                     />
                   </label>
 
-                  <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
-                    Email Terverifikasi <span className="text-[#932e4c] dark:text-rose-300">*</span>
+                  <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
+                    Email Terverifikasi <span className="text-[#c8102e] dark:text-rose-300">*</span>
                     <input
                       type="email"
                       required
@@ -536,15 +536,15 @@ export function AccountView({
                         if (error) setError('');
                       }}
                       placeholder="nama@email.com"
-                      className={`h-11 w-full rounded-lg border border-[#dfd2bd] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] ${
+                      className={`h-11 w-full rounded-lg border border-[#bcd1ed] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] ${
                         member?.authSource === 'google' || member?.authSource === 'email'
-                          ? 'bg-[#f3ede2] text-[#6e5357] cursor-not-allowed dark:bg-[#160d10] dark:text-[#9c8488]'
-                          : 'bg-[#fbf8f3] focus:bg-white dark:bg-[#231519] dark:focus:bg-[#1b1114]'
+                          ? 'bg-[#f3ede2] text-[#445978] cursor-not-allowed dark:bg-[#091933] dark:text-[#6f86a6]'
+                          : 'bg-[#eef4fc] focus:bg-white dark:bg-[#132b54] dark:focus:bg-[#0e2244]'
                       }`}
                     />
                   </label>
 
-                  <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Nomor WhatsApp
                     <input
                       type="tel"
@@ -552,11 +552,11 @@ export function AccountView({
                       value={draft.phone}
                       onChange={(e) => updateDraft('phone', e.target.value)}
                       placeholder="Contoh: 081234567890"
-                      className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none tabular-nums dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                      className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none tabular-nums dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                     />
                   </label>
 
-                  <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2] sm:col-span-2">
+                  <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc] sm:col-span-2">
                     Kota / Domisili
                     <input
                       type="text"
@@ -564,26 +564,26 @@ export function AccountView({
                       value={draft.city}
                       onChange={(e) => updateDraft('city', e.target.value)}
                       placeholder="Contoh: Bandung, Jawa Barat"
-                      className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                      className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                     />
                   </label>
                 </div>
               </div>
 
               {/* Section 2: Profesi & Bio */}
-              <div className="grid gap-4 border-t border-[#eae0d0] pt-6 dark:border-[#3b2328]">
+              <div className="grid gap-4 border-t border-[#cfe0f5] pt-6 dark:border-[#21447a]">
                 <div>
-                  <h3 className="text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <h3 className="text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Profesi &amp; Latar Belakang
                   </h3>
-                  <p className="mt-0.5 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                  <p className="mt-0.5 text-xs text-[#445978] dark:text-[#a3bad8]">
                     Membantu menyesuaikan kebutuhan materi, tools, dan aset digital yang kamu gunakan.
                   </p>
                 </div>
 
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div className="grid gap-2 sm:col-span-2">
-                    <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Profesi / Peran Saat Ini
                       <input
                         type="text"
@@ -591,7 +591,7 @@ export function AccountView({
                         value={draft.role}
                         onChange={(e) => updateDraft('role', e.target.value)}
                         placeholder="Ketik profesi atau pilih saran di bawah"
-                        className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                        className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                       />
                     </label>
                     <div className="flex flex-wrap gap-1.5">
@@ -605,8 +605,8 @@ export function AccountView({
                             onClick={() => updateDraft('role', suggestion)}
                             className={`h-8 rounded-lg border px-2.5 text-[11.5px] font-semibold transition-colors whitespace-nowrap ${
                               selected
-                                ? 'border-[#2d0a10] bg-[#2d0a10] text-[#e3bc55] dark:border-[#e5bc5b]/45 dark:bg-[#570d14]'
-                                : 'border-[#eae0d0] bg-[#fbf8f3] text-[#6e5357] hover:border-[#d5c3a7] hover:text-[#2d0a10] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:border-[#5b4322] dark:hover:text-[#f5ece2]'
+                                ? 'border-[#0b1f3f] bg-[#0b1f3f] text-[#facc15] dark:border-[#facc15]/45 dark:bg-[#c8102e]'
+                                : 'border-[#cfe0f5] bg-[#eef4fc] text-[#445978] hover:border-[#d5c3a7] hover:text-[#0b1f3f] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:border-[#6e5508] dark:hover:text-[#edf3fc]'
                             }`}
                           >
                             {suggestion}
@@ -616,7 +616,7 @@ export function AccountView({
                     </div>
                   </div>
 
-                  <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Nama Bisnis / Studio / Instansi
                     <input
                       type="text"
@@ -624,15 +624,15 @@ export function AccountView({
                       value={draft.company}
                       onChange={(e) => updateDraft('company', e.target.value)}
                       placeholder="Opsional, contoh: Studio Karya"
-                      className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                      className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                     />
                   </label>
 
                   <div className="grid gap-1.5">
-                    <span className="text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <span className="text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Tingkat Pengalaman Digital
                     </span>
-                    <div className="grid grid-cols-1 gap-1.5 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] p-1 sm:grid-cols-3 dark:border-[#3b2328] dark:bg-[#231519]">
+                    <div className="grid grid-cols-1 gap-1.5 rounded-lg border border-[#cfe0f5] bg-[#eef4fc] p-1 sm:grid-cols-3 dark:border-[#21447a] dark:bg-[#132b54]">
                       {EXPERIENCE_LEVELS.map((lvl) => {
                         const active = draft.experienceLevel === lvl;
                         return (
@@ -642,8 +642,8 @@ export function AccountView({
                             onClick={() => updateDraft('experienceLevel', lvl)}
                             className={`h-10 rounded-md px-2 text-xs font-bold transition-colors whitespace-nowrap sm:h-9 ${
                               active
-                                ? 'bg-[#6b1420] text-white shadow-xs'
-                                : 'text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
+                                ? 'bg-[#c8102e] text-white shadow-xs'
+                                : 'text-[#445978] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-[#edf3fc]'
                             }`}
                           >
                             {lvl}
@@ -653,10 +653,10 @@ export function AccountView({
                     </div>
                   </div>
 
-                  <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2] sm:col-span-2">
+                  <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc] sm:col-span-2">
                     <span className="flex items-center justify-between gap-2">
                       <span>Bio Singkat</span>
-                      <span className="font-mono-code text-[11px] font-medium text-[#8c7275] tabular-nums dark:text-[#9c8488]">
+                      <span className="font-mono-code text-[11px] font-medium text-[#5a7191] tabular-nums dark:text-[#6f86a6]">
                         {draft.bio.length}/280
                       </span>
                     </span>
@@ -666,25 +666,25 @@ export function AccountView({
                       value={draft.bio}
                       onChange={(e) => updateDraft('bio', e.target.value)}
                       placeholder="Ceritakan singkat fokus karyamu, bisnis, atau hal yang sedang kamu kembangkan."
-                      className="w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] p-3.5 text-sm font-medium leading-relaxed text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                      className="w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] p-3.5 text-sm font-medium leading-relaxed text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                     />
                   </label>
                 </div>
               </div>
 
               {/* Section 3: Kebutuhan Belajar & Minat Katalog */}
-              <div className="grid gap-4 border-t border-[#eae0d0] pt-6 dark:border-[#3b2328]">
+              <div className="grid gap-4 border-t border-[#cfe0f5] pt-6 dark:border-[#21447a]">
                 <div>
-                  <h3 className="text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <h3 className="text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Target Belajar &amp; Minat Kategori
                   </h3>
-                  <p className="mt-0.5 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                  <p className="mt-0.5 text-xs text-[#445978] dark:text-[#a3bad8]">
                     Tentukan fokus utama serta topik produk digital yang paling kamu butuhkan.
                   </p>
                 </div>
 
-                <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
-                  Target Utama di Mesin Digital
+                <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
+                  Target Utama di Mesin Aset Digital
                   <select
                     value={LEARNING_GOAL_OPTIONS.includes(draft.learningGoal) ? draft.learningGoal : draft.learningGoal ? '__custom__' : ''}
                     onChange={(e) => {
@@ -693,7 +693,7 @@ export function AccountView({
                         updateDraft('learningGoal', val);
                       }
                     }}
-                    className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3 text-sm font-medium text-[#2d0a10] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                    className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3 text-sm font-medium text-[#0b1f3f] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                   >
                     <option value="">Pilih target belajar atau ketik di bawah</option>
                     {LEARNING_GOAL_OPTIONS.map((goal) => (
@@ -714,11 +714,11 @@ export function AccountView({
                   onChange={(e) => updateDraft('learningGoal', e.target.value)}
                   placeholder="Atau tuliskan target belajarmu secara spesifik..."
                   aria-label="Target belajar spesifik"
-                  className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                  className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                 />
 
                 <div className="grid gap-2">
-                  <span className="text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <span className="text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Minat Kategori Produk &amp; Kelas
                   </span>
                   <div className="flex flex-wrap gap-2">
@@ -732,11 +732,11 @@ export function AccountView({
                           aria-pressed={active}
                           className={`inline-flex h-9 items-center gap-1.5 rounded-lg border px-3 text-xs font-bold transition-colors whitespace-nowrap ${
                             active
-                              ? 'border-[#6b1420] bg-[#6b1420] text-white'
-                              : 'border-[#eae0d0] bg-[#fbf8f3] text-[#6e5357] hover:border-[#d5c3a7] hover:text-[#2d0a10] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:border-[#5b4322] dark:hover:text-[#f5ece2]'
+                              ? 'border-[#c8102e] bg-[#c8102e] text-white'
+                              : 'border-[#cfe0f5] bg-[#eef4fc] text-[#445978] hover:border-[#d5c3a7] hover:text-[#0b1f3f] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:border-[#6e5508] dark:hover:text-[#edf3fc]'
                           }`}
                         >
-                          {active && <Check className="h-3.5 w-3.5 text-[#e3bc55]" />}
+                          {active && <Check className="h-3.5 w-3.5 text-[#facc15]" />}
                           {topic}
                         </button>
                       );
@@ -746,18 +746,18 @@ export function AccountView({
               </div>
 
               {/* Section 4: Tautan & Portofolio */}
-              <div className="grid gap-4 border-t border-[#eae0d0] pt-6 dark:border-[#3b2328]">
+              <div className="grid gap-4 border-t border-[#cfe0f5] pt-6 dark:border-[#21447a]">
                 <div>
-                  <h3 className="text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <h3 className="text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Tautan &amp; Portofolio
                   </h3>
-                  <p className="mt-0.5 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                  <p className="mt-0.5 text-xs text-[#445978] dark:text-[#a3bad8]">
                     Simpan tautan website, landing page, atau akun profesionalmu.
                   </p>
                 </div>
 
                 <div className="grid gap-4 sm:grid-cols-2">
-                  <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Website / Portofolio
                     <input
                       type="url"
@@ -765,11 +765,11 @@ export function AccountView({
                       value={draft.website}
                       onChange={(e) => updateDraft('website', e.target.value)}
                       placeholder="https://portofoliomu.com"
-                      className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                      className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                     />
                   </label>
 
-                  <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Instagram / LinkedIn / TikTok
                     <input
                       type="url"
@@ -777,7 +777,7 @@ export function AccountView({
                       value={draft.socialUrl}
                       onChange={(e) => updateDraft('socialUrl', e.target.value)}
                       placeholder="https://instagram.com/username"
-                      className="h-11 w-full rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3.5 text-sm font-medium text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#1b1114]"
+                      className="h-11 w-full rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3.5 text-sm font-medium text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#0e2244]"
                     />
                   </label>
                 </div>
@@ -786,7 +786,7 @@ export function AccountView({
               {error && (
                 <div
                   role="alert"
-                  className="rounded-lg border border-[#f0c7d0] bg-[#fff0f2] px-4 py-3 text-xs font-semibold text-[#932e4c] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
+                  className="rounded-lg border border-[#f7b4be] bg-[#feecef] px-4 py-3 text-xs font-semibold text-[#c8102e] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
                 >
                   {error}
                 </div>
@@ -802,8 +802,8 @@ export function AccountView({
                 </div>
               )}
 
-              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#eae0d0] pt-5 dark:border-[#3b2328]">
-                <p className="text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#cfe0f5] pt-5 dark:border-[#21447a]">
+                <p className="text-xs text-[#445978] dark:text-[#a3bad8]">
                   {isDirty
                     ? 'Ada perubahan yang belum disimpan.'
                     : draft.updatedAt
@@ -820,14 +820,14 @@ export function AccountView({
                     type="button"
                     onClick={handleReset}
                     disabled={!isDirty}
-                    className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-[#eae0d0] bg-white px-4 text-xs font-bold text-[#6e5357] transition-colors hover:bg-[#fbf8f3] hover:text-[#2d0a10] disabled:opacity-45 whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:bg-[#2b151a] dark:hover:text-[#f5ece2]"
+                    className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-[#cfe0f5] bg-white px-4 text-xs font-bold text-[#445978] transition-colors hover:bg-[#eef4fc] hover:text-[#0b1f3f] disabled:opacity-45 whitespace-nowrap shrink-0 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:bg-[#17315e] dark:hover:text-[#edf3fc]"
                   >
                     <RotateCcw className="h-3.5 w-3.5" />
                     Reset
                   </button>
                   <button
                     type="submit"
-                    className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#6b1420] px-5 text-xs font-extrabold text-white shadow-xs transition-colors hover:bg-[#510d16] whitespace-nowrap shrink-0"
+                    className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#c8102e] px-5 text-xs font-extrabold text-white shadow-xs transition-colors hover:bg-[#a80d26] whitespace-nowrap shrink-0"
                   >
                     <Check className="h-4 w-4" />
                     Simpan Profil
@@ -839,36 +839,36 @@ export function AccountView({
             {/* Right Summary Column */}
             <aside className="grid gap-5">
               {/* Profile Completion */}
-              <div className="grid gap-4 rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
+              <div className="grid gap-4 rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
                 <div className="flex items-baseline justify-between gap-2">
-                  <h3 className="text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <h3 className="text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Kelengkapan Profil
                   </h3>
-                  <span className="font-mono-code text-sm font-bold text-[#6b1420] tabular-nums dark:text-[#e5bc5b]">
+                  <span className="font-mono-code text-sm font-bold text-[#c8102e] tabular-nums dark:text-[#facc15]">
                     {completion.percent}%
                   </span>
                 </div>
 
-                <div className="h-2 overflow-hidden rounded-full bg-[#f3eadb] dark:bg-[#2b151a]">
+                <div className="h-2 overflow-hidden rounded-full bg-[#f3eadb] dark:bg-[#17315e]">
                   <div
-                    className="h-full rounded-full bg-[#6b1420] transition-all duration-200 dark:bg-[#e5bc5b]"
+                    className="h-full rounded-full bg-[#c8102e] transition-all duration-200 dark:bg-[#facc15]"
                     style={{ width: `${completion.percent}%` }}
                   />
                 </div>
 
-                <p className="text-xs text-[#6e5357] tabular-nums dark:text-[#cbb7ba]">
+                <p className="text-xs text-[#445978] tabular-nums dark:text-[#a3bad8]">
                   {completion.filled} dari {completion.total} informasi profil terisi.
                 </p>
 
                 {completion.missingLabels.length > 0 ? (
-                  <div className="border-t border-[#eae0d0] pt-3 dark:border-[#3b2328]">
-                    <p className="text-[11px] font-bold text-[#8c7275] dark:text-[#9c8488]">Belum dilengkapi</p>
-                    <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                  <div className="border-t border-[#cfe0f5] pt-3 dark:border-[#21447a]">
+                    <p className="text-[11px] font-bold text-[#5a7191] dark:text-[#6f86a6]">Belum dilengkapi</p>
+                    <p className="mt-1 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                       {completion.missingLabels.join(' · ')}
                     </p>
                   </div>
                 ) : (
-                  <div className="flex items-center gap-2 border-t border-[#eae0d0] pt-3 text-xs font-bold text-[#246047] dark:border-[#3b2328] dark:text-emerald-300">
+                  <div className="flex items-center gap-2 border-t border-[#cfe0f5] pt-3 text-xs font-bold text-[#246047] dark:border-[#21447a] dark:text-emerald-300">
                     <CheckCircle2 className="h-4 w-4 shrink-0" />
                     <span>Profil kamu sudah lengkap.</span>
                   </div>
@@ -876,81 +876,81 @@ export function AccountView({
               </div>
 
               {/* Membership & Learning Summary */}
-              <div className="grid gap-4 rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
-                <h3 className="text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+              <div className="grid gap-4 rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
+                <h3 className="text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   Ringkasan Anggota
                 </h3>
 
-                <dl className="grid gap-3 border-t border-[#eae0d0] pt-3 text-xs dark:border-[#3b2328]">
+                <dl className="grid gap-3 border-t border-[#cfe0f5] pt-3 text-xs dark:border-[#21447a]">
                   <div className="flex items-center justify-between gap-2">
-                    <dt className="text-[#6e5357] dark:text-[#cbb7ba]">Status Keanggotaan</dt>
+                    <dt className="text-[#445978] dark:text-[#a3bad8]">Status Keanggotaan</dt>
                     {isAdmin ? (
-                      <dd className="font-bold text-[#6b1420] dark:text-[#e5bc5b]">Admin</dd>
+                      <dd className="font-bold text-[#c8102e] dark:text-[#facc15]">Admin</dd>
                     ) : hasFullAccess ? (
                       <dd className="inline-flex items-center gap-1 font-bold text-[#246047] dark:text-emerald-300">
                         <Crown className="h-3.5 w-3.5" />
                         Member Full Akses
                       </dd>
                     ) : (
-                      <dd className="font-bold text-[#9a7414] dark:text-[#e5bc5b]">Member Gratis</dd>
+                      <dd className="font-bold text-[#8a6100] dark:text-[#facc15]">Member Gratis</dd>
                     )}
                   </div>
                   <div className="flex items-center justify-between gap-2">
-                    <dt className="text-[#6e5357] dark:text-[#cbb7ba]">Level Pengalaman</dt>
-                    <dd className="font-bold text-[#2d0a10] dark:text-[#f5ece2]">{draft.experienceLevel}</dd>
+                    <dt className="text-[#445978] dark:text-[#a3bad8]">Level Pengalaman</dt>
+                    <dd className="font-bold text-[#0b1f3f] dark:text-[#edf3fc]">{draft.experienceLevel}</dd>
                   </div>
                   <div className="flex items-center justify-between gap-2">
-                    <dt className="text-[#6e5357] dark:text-[#cbb7ba]">Pelajaran Selesai</dt>
-                    <dd className="font-bold text-[#2d0a10] tabular-nums dark:text-[#f5ece2]">
+                    <dt className="text-[#445978] dark:text-[#a3bad8]">Pelajaran Selesai</dt>
+                    <dd className="font-bold text-[#0b1f3f] tabular-nums dark:text-[#edf3fc]">
                       {completedLessonsCount} pelajaran
                     </dd>
                   </div>
                   {draft.company.trim() && (
                     <div className="flex items-center justify-between gap-2">
-                      <dt className="text-[#6e5357] dark:text-[#cbb7ba]">Brand / Usaha</dt>
-                      <dd className="truncate font-bold text-[#2d0a10] dark:text-[#f5ece2]">{draft.company}</dd>
+                      <dt className="text-[#445978] dark:text-[#a3bad8]">Brand / Usaha</dt>
+                      <dd className="truncate font-bold text-[#0b1f3f] dark:text-[#edf3fc]">{draft.company}</dd>
                     </div>
                   )}
                 </dl>
 
                 {!hasFullAccess && !isAdmin && (
-                  <div className="grid gap-2.5 rounded-xl border border-[#e3cc98] bg-[#fbf3e2] p-3.5 dark:border-[#5b4322] dark:bg-[#261b12]">
-                    <p className="text-xs font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <div className="grid gap-2.5 rounded-xl border border-[#f4d35e] bg-[#fefce8] p-3.5 dark:border-[#6e5508] dark:bg-[#17253e]">
+                    <p className="text-xs font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Upgrade ke Full Akses
                     </p>
-                    <p className="text-[11px] leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                    <p className="text-[11px] leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                       Buka seluruh kelas premium dan 9 kategori Produk Digital tanpa batas.
                     </p>
                     <a
                       href={UPGRADE_FULL_ACCESS_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg bg-[#6b1420] px-3 text-xs font-extrabold text-white hover:bg-[#510d16] whitespace-nowrap"
+                      className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg bg-[#c8102e] px-3 text-xs font-extrabold text-white hover:bg-[#a80d26] whitespace-nowrap"
                     >
                       Beli Full Akses
-                      <ExternalLink className="h-3.5 w-3.5 text-[#e3bc55]" />
+                      <ExternalLink className="h-3.5 w-3.5 text-[#facc15]" />
                     </a>
                   </div>
                 )}
 
                 {draft.interests.length > 0 && (
-                  <div className="border-t border-[#eae0d0] pt-3 dark:border-[#3b2328]">
-                    <p className="text-[11px] font-bold text-[#8c7275] dark:text-[#9c8488]">Minat Terpilih</p>
-                    <p className="mt-1 text-xs leading-relaxed font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <div className="border-t border-[#cfe0f5] pt-3 dark:border-[#21447a]">
+                    <p className="text-[11px] font-bold text-[#5a7191] dark:text-[#6f86a6]">Minat Terpilih</p>
+                    <p className="mt-1 text-xs leading-relaxed font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                       {draft.interests.join(' · ')}
                     </p>
                   </div>
                 )}
 
                 {(safeWebsite !== '#' || safeSocial !== '#') && (
-                  <div className="grid gap-1.5 border-t border-[#eae0d0] pt-3 dark:border-[#3b2328]">
-                    <p className="text-[11px] font-bold text-[#8c7275] dark:text-[#9c8488]">Tautan Aktif</p>
+                  <div className="grid gap-1.5 border-t border-[#cfe0f5] pt-3 dark:border-[#21447a]">
+                    <p className="text-[11px] font-bold text-[#5a7191] dark:text-[#6f86a6]">Tautan Aktif</p>
                     {safeWebsite !== '#' && (
                       <a
                         href={safeWebsite}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#6b1420] hover:underline truncate dark:text-[#e5bc5b]"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#c8102e] hover:underline truncate dark:text-[#facc15]"
                       >
                         <ExternalLink className="h-3.5 w-3.5 shrink-0" />
                         <span className="truncate">Website / Portofolio</span>
@@ -961,7 +961,7 @@ export function AccountView({
                         href={safeSocial}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#6b1420] hover:underline truncate dark:text-[#e5bc5b]"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#c8102e] hover:underline truncate dark:text-[#facc15]"
                       >
                         <ExternalLink className="h-3.5 w-3.5 shrink-0" />
                         <span className="truncate">Media Sosial</span>
@@ -970,22 +970,22 @@ export function AccountView({
                   </div>
                 )}
 
-                <div className="grid gap-2 border-t border-[#eae0d0] pt-3 dark:border-[#3b2328]">
+                <div className="grid gap-2 border-t border-[#cfe0f5] pt-3 dark:border-[#21447a]">
                   <button
                     type="button"
                     onClick={onNavigateLearning}
-                    className="inline-flex h-10 w-full items-center justify-between rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3.5 text-xs font-bold text-[#2d0a10] transition-colors hover:border-[#d5c3a7] hover:bg-[#f6eedf] whitespace-nowrap dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#5b4322] dark:hover:bg-[#2b151a]"
+                    className="inline-flex h-10 w-full items-center justify-between rounded-lg border border-[#cfe0f5] bg-[#eef4fc] px-3.5 text-xs font-bold text-[#0b1f3f] transition-colors hover:border-[#d5c3a7] hover:bg-[#f6eedf] whitespace-nowrap dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-[#6e5508] dark:hover:bg-[#17315e]"
                   >
                     <span>Pembelajaran Saya</span>
-                    <ArrowRight className="h-3.5 w-3.5 text-[#6b1420] dark:text-[#e5bc5b]" />
+                    <ArrowRight className="h-3.5 w-3.5 text-[#c8102e] dark:text-[#facc15]" />
                   </button>
                   <button
                     type="button"
                     onClick={onNavigateProducts}
-                    className="inline-flex h-10 w-full items-center justify-between rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3.5 text-xs font-bold text-[#2d0a10] transition-colors hover:border-[#d5c3a7] hover:bg-[#f6eedf] whitespace-nowrap dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#5b4322] dark:hover:bg-[#2b151a]"
+                    className="inline-flex h-10 w-full items-center justify-between rounded-lg border border-[#cfe0f5] bg-[#eef4fc] px-3.5 text-xs font-bold text-[#0b1f3f] transition-colors hover:border-[#d5c3a7] hover:bg-[#f6eedf] whitespace-nowrap dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-[#6e5508] dark:hover:bg-[#17315e]"
                   >
                     <span>Jelajahi Produk Digital</span>
-                    <ArrowRight className="h-3.5 w-3.5 text-[#6b1420] dark:text-[#e5bc5b]" />
+                    <ArrowRight className="h-3.5 w-3.5 text-[#c8102e] dark:text-[#facc15]" />
                   </button>
                 </div>
               </div>
@@ -994,7 +994,7 @@ export function AccountView({
         </div>
       ) : (
         <div
-          className="grid overflow-hidden rounded-[20px] border border-[#e5bc5b]/40 bg-[#570d14] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch"
+          className="grid overflow-hidden rounded-[20px] border border-[#facc15]/40 bg-[#c8102e] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch"
           style={{
             backgroundImage:
               'radial-gradient(circle at 14% 16%, rgba(229, 188, 91, 0.34) 0%, rgba(114, 22, 29, 0.24) 42%, rgba(54, 7, 11, 0.96) 86%)',
@@ -1002,30 +1002,30 @@ export function AccountView({
         >
           <div className="flex flex-col justify-between gap-6 p-7 sm:p-10">
             <div className="grid gap-3.5">
-              <p className="text-xs font-bold tracking-wide text-[#e5bc5b]">
-                Ruang Anggota Mesin Digital
+              <p className="text-xs font-bold tracking-wide text-[#facc15]">
+                Ruang Anggota Mesin Aset Digital
               </p>
               <h2 className="font-display-serif text-2xl font-bold leading-[1.15] text-white sm:text-3xl">
                 Kamu belum masuk ke{' '}
-                <span className="text-[#e5bc5b]">Akun Anggota.</span>
+                <span className="text-[#facc15]">Akun Anggota.</span>
               </h2>
-              <p className="max-w-lg text-sm leading-relaxed text-[#f2e5d8]/90">
+              <p className="max-w-lg text-sm leading-relaxed text-[#e2ecfa]/90">
                 Masuk dengan akun anggota untuk mengisi profil pribadi, mengelola portofolio bisnis,
                 mengunduh aset produk digital, serta menyimpan progres kelas belajarmu.
               </p>
             </div>
 
-            <div className="grid gap-3 border-t border-[#e5bc5b]/20 pt-5 text-xs text-[#f2e5d8]/90 sm:grid-cols-3">
+            <div className="grid gap-3 border-t border-[#facc15]/20 pt-5 text-xs text-[#e2ecfa]/90 sm:grid-cols-3">
               <div className="flex items-start gap-2">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#facc15]" />
                 <span>Simpan profil usaha, profesi &amp; portofolio</span>
               </div>
               <div className="flex items-start gap-2">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#facc15]" />
                 <span>Akses katalog produk digital &amp; prompt AI</span>
               </div>
               <div className="flex items-start gap-2">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#e5bc5b]" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#facc15]" />
                 <span>Sinkronkan progres materi kelas interaktif</span>
               </div>
             </div>
@@ -1034,7 +1034,7 @@ export function AccountView({
               <button
                 type="button"
                 onClick={onLogin}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#e5bc5b] px-6 text-xs font-extrabold text-[#2d0a10] shadow-xs transition-colors duration-150 hover:bg-[#d8ab43] whitespace-nowrap shrink-0"
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#facc15] px-6 text-xs font-extrabold text-[#0b1f3f] shadow-xs transition-colors duration-150 hover:bg-[#eab308] whitespace-nowrap shrink-0"
               >
                 <User className="h-4 w-4" />
                 Masuk ke Akun
@@ -1042,15 +1042,15 @@ export function AccountView({
               <button
                 type="button"
                 onClick={onNavigateProducts}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-[#e5bc5b]/45 bg-white/10 px-5 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-[#facc15]/45 bg-white/10 px-5 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
               >
                 Jelajahi Produk Digital
-                <ArrowRight className="h-3.5 w-3.5 text-[#e5bc5b]" />
+                <ArrowRight className="h-3.5 w-3.5 text-[#facc15]" />
               </button>
             </div>
           </div>
 
-          <div className="relative min-h-[240px] bg-gradient-to-br from-[#570d14] via-[#3d080e] to-[#230408] lg:min-h-full">
+          <div className="relative min-h-[240px] bg-gradient-to-br from-[#c8102e] via-[#3d080e] to-[#230408] lg:min-h-full">
             {!showcaseImgError ? (
               <>
                 <img
@@ -1068,9 +1068,9 @@ export function AccountView({
             ) : (
               <div className="grid h-full w-full place-items-center p-8 text-center">
                 <div className="grid justify-items-center gap-3">
-                  <User className="h-10 w-10 text-[#e5bc5b]" />
+                  <User className="h-10 w-10 text-[#facc15]" />
                   <p className="font-display-serif text-base font-bold text-white">
-                    Portal Anggota Mesin Digital
+                    Portal Anggota Mesin Aset Digital
                   </p>
                 </div>
               </div>
@@ -1091,41 +1091,41 @@ export function HelpView({
 }) {
   return (
     <section className="grid gap-6">
-      <div className="border-b border-[#eae0d0] pb-5 dark:border-[#3b2328]">
-        <p className="text-xs font-bold tracking-wide text-[#9a7414] dark:text-[#e5bc5b]">Pusat Bantuan</p>
-        <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#2d0a10] sm:text-4xl dark:text-[#f5ece2]">
+      <div className="border-b border-[#cfe0f5] pb-5 dark:border-[#21447a]">
+        <p className="text-xs font-bold tracking-wide text-[#8a6100] dark:text-[#facc15]">Pusat Bantuan</p>
+        <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#0b1f3f] sm:text-4xl dark:text-[#edf3fc]">
           Ada yang bisa dibantu?
         </h1>
-        <p className="mt-2 text-sm text-[#6e5357] dark:text-[#cbb7ba]">
-          Panduan lengkap mengenai akses Gratis vs Full Akses, aktivasi pembeli lewat Google, kelas, dan katalog Produk Digital di Mesin Digital.
+        <p className="mt-2 text-sm text-[#445978] dark:text-[#a3bad8]">
+          Panduan lengkap mengenai akses Gratis vs Full Akses, aktivasi pembeli lewat Google, kelas, dan katalog Produk Digital di Mesin Aset Digital.
         </p>
       </div>
 
       {/* Quick Access Summary */}
       <div className="grid max-w-4xl grid-cols-1 gap-4 md:grid-cols-2">
-        <div className="rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
+        <div className="rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
           <p className="text-xs font-bold text-[#246047] dark:text-emerald-300">Akun Daftar Gratis</p>
-          <h2 className="mt-1 text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+          <h2 className="mt-1 text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
             Akses 1 Kelas &amp; 3 Kategori Produk
           </h2>
-          <p className="mt-2 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+          <p className="mt-2 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
             Langsung terbuka setelah daftar atau masuk: kelas{' '}
-            <strong className="text-[#2d0a10] dark:text-[#f5ece2]">E-Course KELAS EDITING TIKTOK</strong> serta
-            kategori <strong className="text-[#2d0a10] dark:text-[#f5ece2]">Portofolio</strong>,{' '}
-            <strong className="text-[#2d0a10] dark:text-[#f5ece2]">Affiliate &amp; Referensi</strong>, dan{' '}
-            <strong className="text-[#2d0a10] dark:text-[#f5ece2]">Direktori AI</strong>.
+            <strong className="text-[#0b1f3f] dark:text-[#edf3fc]">E-Course KELAS EDITING TIKTOK</strong> serta
+            kategori <strong className="text-[#0b1f3f] dark:text-[#edf3fc]">Portofolio</strong>,{' '}
+            <strong className="text-[#0b1f3f] dark:text-[#edf3fc]">Affiliate &amp; Referensi</strong>, dan{' '}
+            <strong className="text-[#0b1f3f] dark:text-[#edf3fc]">Direktori AI</strong>.
           </p>
         </div>
 
-        <div className="rounded-2xl border border-[#e3cc98] bg-[#fbf3e2] p-5 dark:border-[#5b4322] dark:bg-[#261b12]">
-          <p className="inline-flex items-center gap-1.5 text-xs font-bold text-[#9a7414] dark:text-[#e5bc5b]">
+        <div className="rounded-2xl border border-[#f4d35e] bg-[#fefce8] p-5 dark:border-[#6e5508] dark:bg-[#17253e]">
+          <p className="inline-flex items-center gap-1.5 text-xs font-bold text-[#8a6100] dark:text-[#facc15]">
             <Crown className="h-3.5 w-3.5" />
             Member Full Akses
           </p>
-          <h2 className="mt-1 text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+          <h2 className="mt-1 text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
             Buka Semua Kelas &amp; 9 Kategori Penuh
           </h2>
-          <p className="mt-2 text-xs leading-relaxed text-[#4d2c31] dark:text-[#dfd1c6]">
+          <p className="mt-2 text-xs leading-relaxed text-[#1e3a5f] dark:text-[#c9d9ee]">
             Membuka semua kelas interaktif beserta 6 kategori premium lainnya. Aktif otomatis saat masuk dengan akun Google yang terdaftar setelah pemesanan.
           </p>
         </div>
@@ -1136,26 +1136,26 @@ export function HelpView({
         {FAQS.map((faq) => (
           <details
             key={faq.question}
-            className="group rounded-2xl border border-[#eae0d0] bg-white px-5 dark:border-[#3b2328] dark:bg-[#1b1114]"
+            className="group rounded-2xl border border-[#cfe0f5] bg-white px-5 dark:border-[#21447a] dark:bg-[#0e2244]"
           >
-            <summary className="flex min-h-[54px] cursor-pointer list-none items-center justify-between gap-4 py-3 text-sm font-extrabold text-[#2d0a10] [&::-webkit-details-marker]:hidden dark:text-[#f5ece2]">
+            <summary className="flex min-h-[54px] cursor-pointer list-none items-center justify-between gap-4 py-3 text-sm font-extrabold text-[#0b1f3f] [&::-webkit-details-marker]:hidden dark:text-[#edf3fc]">
               <span>{faq.question}</span>
-              <ChevronDown className="h-4 w-4 shrink-0 text-[#6e5357] transition-transform duration-150 group-open:rotate-180 dark:text-[#cbb7ba]" />
+              <ChevronDown className="h-4 w-4 shrink-0 text-[#445978] transition-transform duration-150 group-open:rotate-180 dark:text-[#a3bad8]" />
             </summary>
-            <p className="pb-4 text-sm leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">{faq.answer}</p>
+            <p className="pb-4 text-sm leading-relaxed text-[#445978] dark:text-[#a3bad8]">{faq.answer}</p>
           </details>
         ))}
       </div>
 
       {/* Bottom Action Callout */}
-      <div className="flex max-w-4xl flex-col items-start justify-between gap-4 rounded-2xl border border-[#e3cc98] bg-[#fbf3e2] p-5 sm:flex-row sm:items-center dark:border-[#5b4322] dark:bg-[#261b12]">
+      <div className="flex max-w-4xl flex-col items-start justify-between gap-4 rounded-2xl border border-[#f4d35e] bg-[#fefce8] p-5 sm:flex-row sm:items-center dark:border-[#6e5508] dark:bg-[#17253e]">
         <div>
-          <p className="text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+          <p className="text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
             {hasFullAccess
               ? 'Status akunmu sudah Full Akses'
               : 'Ingin membuka semua kelas & 9 kategori Produk Digital?'}
           </p>
-          <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+          <p className="mt-1 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
             {hasFullAccess
               ? 'Pelajari juga ketentuan penggunaan materi dan tautan pihak ketiga pada halaman Disclaimer.'
               : 'Lakukan pemesanan Full Akses melalui Lynk.id menggunakan email Google aktifmu, atau baca ketentuan di Disclaimer.'}
@@ -1167,17 +1167,17 @@ export function HelpView({
               href={UPGRADE_FULL_ACCESS_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-[#6b1420] px-4 text-xs font-extrabold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
+              className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-[#c8102e] px-4 text-xs font-extrabold text-white shadow-xs hover:bg-[#a80d26] whitespace-nowrap"
             >
               Beli Full Akses
-              <ExternalLink className="h-3.5 w-3.5 text-[#e3bc55]" />
+              <ExternalLink className="h-3.5 w-3.5 text-[#facc15]" />
             </a>
           )}
           {onNavigateDisclaimer && (
             <button
               type="button"
               onClick={onNavigateDisclaimer}
-              className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#e3cc98] bg-white px-4 text-xs font-extrabold text-[#6b1420] transition-colors hover:bg-[#f6ebc8] whitespace-nowrap dark:border-[#5b4322] dark:bg-[#1b1114] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]"
+              className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#f4d35e] bg-white px-4 text-xs font-extrabold text-[#c8102e] transition-colors hover:bg-[#fef08a] whitespace-nowrap dark:border-[#6e5508] dark:bg-[#0e2244] dark:text-[#facc15] dark:hover:bg-[#17315e]"
             >
               Baca Disclaimer
               <ArrowRight className="h-4 w-4" />
@@ -1193,7 +1193,7 @@ const DISCLAIMER_ITEMS: Array<{ number: string; title: string; body: string }> =
   {
     number: '01.',
     title: 'Bukan jaminan kesuksesan.',
-    body: 'Semua materi dan produk di Mesin Digital (kelas, eCourse, tools, eBook, template, direktori AI, dan aset digital) hanyalah alat bantu belajar dan kerja. Tidak ada satu pun produk yang menjamin kesuksesan, penghasilan, atau hasil tertentu. Berhasil atau tidaknya kembali kepada usaha, konsistensi, strategi, dan keputusan masing-masing pengguna.',
+    body: 'Semua materi dan produk di Mesin Aset Digital (kelas, eCourse, tools, eBook, template, direktori AI, dan aset digital) hanyalah alat bantu belajar dan kerja. Tidak ada satu pun produk yang menjamin kesuksesan, penghasilan, atau hasil tertentu. Berhasil atau tidaknya kembali kepada usaha, konsistensi, strategi, dan keputusan masing-masing pengguna.',
   },
   {
     number: '02.',
@@ -1213,7 +1213,7 @@ const DISCLAIMER_ITEMS: Array<{ number: string; title: string; body: string }> =
   {
     number: '05.',
     title: 'Penyalahgunaan adalah tanggung jawab pengguna.',
-    body: 'Segala bentuk penyalahgunaan produk, alat, maupun materi yang tersedia di portal ini bukan merupakan tanggung jawab Mesin Digital, melainkan sepenuhnya menjadi tanggung jawab pengguna.',
+    body: 'Segala bentuk penyalahgunaan produk, alat, maupun materi yang tersedia di portal ini bukan merupakan tanggung jawab Mesin Aset Digital, melainkan sepenuhnya menjadi tanggung jawab pengguna.',
   },
   {
     number: '06.',
@@ -1239,16 +1239,16 @@ export function DisclaimerView({
 }) {
   return (
     <section className="grid gap-6">
-      <div className="border-b border-[#eae0d0] pb-5 dark:border-[#3b2328]">
-        <p className="text-xs font-bold tracking-wide text-[#9a7414] dark:text-[#e5bc5b]">
+      <div className="border-b border-[#cfe0f5] pb-5 dark:border-[#21447a]">
+        <p className="text-xs font-bold tracking-wide text-[#8a6100] dark:text-[#facc15]">
           Penafian &amp; Ketentuan Penggunaan
         </p>
-        <h1 className="mt-1.5 flex items-center gap-2.5 text-3xl font-extrabold tracking-tight text-[#2d0a10] sm:text-4xl dark:text-[#f5ece2]">
-          <AlertTriangle className="h-7 w-7 shrink-0 text-[#d97706] dark:text-[#e5bc5b]" aria-hidden="true" />
+        <h1 className="mt-1.5 flex items-center gap-2.5 text-3xl font-extrabold tracking-tight text-[#0b1f3f] sm:text-4xl dark:text-[#edf3fc]">
+          <AlertTriangle className="h-7 w-7 shrink-0 text-[#d97706] dark:text-[#facc15]" aria-hidden="true" />
           <span>Disclaimer (Penafian)</span>
         </h1>
-        <p className="mt-2 text-sm text-[#6e5357] dark:text-[#cbb7ba]">
-          Mohon dibaca sebentar ya, supaya kita sama-sama paham sebelum menggunakan materi dan produk di Mesin Digital.
+        <p className="mt-2 text-sm text-[#445978] dark:text-[#a3bad8]">
+          Mohon dibaca sebentar ya, supaya kita sama-sama paham sebelum menggunakan materi dan produk di Mesin Aset Digital.
         </p>
       </div>
 
@@ -1256,33 +1256,33 @@ export function DisclaimerView({
         {DISCLAIMER_ITEMS.map((item) => (
           <article
             key={item.number}
-            className="flex flex-col rounded-2xl border border-[#eae0d0] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]"
+            className="flex flex-col rounded-2xl border border-[#cfe0f5] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]"
           >
-            <h2 className="flex items-baseline gap-2 text-base font-extrabold tracking-tight text-[#2d0a10] dark:text-[#f5ece2]">
-              <span className="font-mono-code text-xs font-bold text-[#9a7414] tabular-nums shrink-0 dark:text-[#e5bc5b]">
+            <h2 className="flex items-baseline gap-2 text-base font-extrabold tracking-tight text-[#0b1f3f] dark:text-[#edf3fc]">
+              <span className="font-mono-code text-xs font-bold text-[#8a6100] tabular-nums shrink-0 dark:text-[#facc15]">
                 {item.number}
               </span>
               <span>{item.title}</span>
             </h2>
-            <p className="mt-2.5 text-sm leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">{item.body}</p>
+            <p className="mt-2.5 text-sm leading-relaxed text-[#445978] dark:text-[#a3bad8]">{item.body}</p>
           </article>
         ))}
       </div>
 
       {onNavigateHelp && (
-        <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#e3cc98] bg-[#fbf3e2] p-5 sm:flex-row sm:items-center dark:border-[#5b4322] dark:bg-[#261b12]">
+        <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#f4d35e] bg-[#fefce8] p-5 sm:flex-row sm:items-center dark:border-[#6e5508] dark:bg-[#17253e]">
           <div>
-            <p className="text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+            <p className="text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
               Ada pertanyaan atau menemukan tautan bermasalah?
             </p>
-            <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+            <p className="mt-1 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
               Cek panduan penggunaan, info aktivasi Full Akses, dan pertanyaan umum di Pusat Bantuan.
             </p>
           </div>
           <button
             type="button"
             onClick={onNavigateHelp}
-            className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#e3cc98] bg-white px-4 text-xs font-extrabold text-[#6b1420] transition-colors hover:bg-[#f6ebc8] whitespace-nowrap shrink-0 dark:border-[#5b4322] dark:bg-[#1b1114] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]"
+            className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#f4d35e] bg-white px-4 text-xs font-extrabold text-[#c8102e] transition-colors hover:bg-[#fef08a] whitespace-nowrap shrink-0 dark:border-[#6e5508] dark:bg-[#0e2244] dark:text-[#facc15] dark:hover:bg-[#17315e]"
           >
             Buka Pusat Bantuan
             <ArrowRight className="h-4 w-4" />

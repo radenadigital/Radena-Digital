@@ -96,7 +96,7 @@ export function applyPageSeo({
   upsertMeta('name', 'googlebot', noIndex ? 'noindex, nofollow' : 'index, follow');
 
   upsertMeta('property', 'og:type', 'website');
-  upsertMeta('property', 'og:site_name', 'Radena Digital · Mesin Digital');
+  upsertMeta('property', 'og:site_name', 'Radena Digital · Mesin Aset Digital');
   upsertMeta('property', 'og:title', title);
   upsertMeta('property', 'og:description', description);
   upsertMeta('property', 'og:url', resolvedUrl);

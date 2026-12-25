@@ -970,7 +970,7 @@ export function AdminView({
   if (!authReady) {
     return (
       <div className="mx-auto grid min-h-[calc(100vh-180px)] w-full max-w-md place-items-center py-8">
-        <section className="w-full rounded-2xl border border-[#eae0d0] bg-white p-8 text-center text-sm text-[#6e5357] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#cbb7ba]">
+        <section className="w-full rounded-2xl border border-[#cfe0f5] bg-white p-8 text-center text-sm text-[#445978] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#a3bad8]">
           Memeriksa status Panel Admin...
         </section>
       </div>
@@ -981,31 +981,31 @@ export function AdminView({
     return (
       <section className="mx-auto grid min-h-[calc(100vh-180px)] w-full max-w-md place-content-center gap-6 py-8">
         <div className="text-center">
-          <p className="text-xs font-bold tracking-wide text-[#9a7414] dark:text-[#e5bc5b]">Manajemen Konten</p>
-          <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#2d0a10] dark:text-[#f5ece2] sm:text-4xl">
+          <p className="text-xs font-bold tracking-wide text-[#8a6100] dark:text-[#facc15]">Manajemen Konten</p>
+          <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#0b1f3f] dark:text-[#edf3fc] sm:text-4xl">
             Panel Admin
           </h1>
-          <p className="mt-2 text-sm text-[#6e5357] dark:text-[#cbb7ba]">
+          <p className="mt-2 text-sm text-[#445978] dark:text-[#a3bad8]">
             Kelola dan tambahkan kursus interaktif baru maupun tautan eCourse / produk digital sesuai kategorinya.
           </p>
         </div>
 
-        <div className="w-full rounded-2xl border border-[#eae0d0] bg-white p-6 text-center shadow-xs dark:border-[#3b2328] dark:bg-[#1b1114] sm:p-7">
-          <div className="mx-auto grid h-11 w-11 place-items-center rounded-xl border border-[#e5ced2] bg-[#f8ecee] text-[#6b1420] dark:border-[#4b272e] dark:bg-[#2b151a] dark:text-[#f0b4bc]">
+        <div className="w-full rounded-2xl border border-[#cfe0f5] bg-white p-6 text-center shadow-xs dark:border-[#21447a] dark:bg-[#0e2244] sm:p-7">
+          <div className="mx-auto grid h-11 w-11 place-items-center rounded-xl border border-[#d4e2f4] bg-[#fde7eb] text-[#c8102e] dark:border-[#2b528c] dark:bg-[#17315e] dark:text-[#f49aa8]">
             <KeyRound className="h-5 w-5" />
           </div>
 
-          <h2 className="mt-4 text-xl font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+          <h2 className="mt-4 text-xl font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
             Masuk sebagai Admin
           </h2>
-          <p className="mt-1.5 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+          <p className="mt-1.5 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
             Masuk menggunakan akun Google Admin yang berwenang untuk mengelola kursus, katalog produk, dan data pengguna di cloud.
           </p>
 
           {firebaseUser && !isAdmin && (
             <div
               role="alert"
-              className="mt-4 grid gap-1.5 rounded-xl border border-[#f0c7d0] bg-[#fff0f2] p-3.5 text-left text-xs text-[#932e4c] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
+              className="mt-4 grid gap-1.5 rounded-xl border border-[#f7b4be] bg-[#feecef] p-3.5 text-left text-xs text-[#c8102e] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
             >
               <p className="font-bold">Akun Google ini belum memiliki izin Admin.</p>
               <p className="break-all text-[11px]">
@@ -1020,26 +1020,26 @@ export function AdminView({
           {authError && (
             <div
               role="alert"
-              className="mt-4 grid gap-2.5 rounded-xl border border-[#f0c7d0] bg-[#fff0f2] p-3.5 text-left text-xs text-[#932e4c] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
+              className="mt-4 grid gap-2.5 rounded-xl border border-[#f7b4be] bg-[#feecef] p-3.5 text-left text-xs text-[#c8102e] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
             >
               <p className="font-semibold">{authError}</p>
               {unauthorizedHost && (
-                <div className="grid gap-2 border-t border-[#f0c7d0] pt-2.5 text-[11px] text-[#4d2c31] dark:border-rose-800 dark:text-rose-100">
+                <div className="grid gap-2 border-t border-[#f7b4be] pt-2.5 text-[11px] text-[#1e3a5f] dark:border-rose-800 dark:text-rose-100">
                   <p>
                     Salin domain berikut lalu tambahkan ke{' '}
-                    <strong className="text-[#2d0a10] dark:text-white">
+                    <strong className="text-[#0b1f3f] dark:text-white">
                       Authentication → Settings → Authorized domains
                     </strong>
                     :
                   </p>
                   <div className="flex items-center gap-2">
-                    <code className="font-mono-code min-w-0 flex-1 truncate rounded-md border border-[#e5ced2] bg-white px-2.5 py-1.5 font-semibold text-[#2d0a10] dark:border-[#4b272e] dark:bg-[#1b1114] dark:text-[#f5ece2]">
+                    <code className="font-mono-code min-w-0 flex-1 truncate rounded-md border border-[#d4e2f4] bg-white px-2.5 py-1.5 font-semibold text-[#0b1f3f] dark:border-[#2b528c] dark:bg-[#0e2244] dark:text-[#edf3fc]">
                       {unauthorizedHost}
                     </code>
                     <button
                       type="button"
                       onClick={handleCopyUnauthorizedHost}
-                      className="inline-flex h-8 items-center gap-1 rounded-md border border-[#e5ced2] bg-white px-2.5 text-[11px] font-bold text-[#6b1420] hover:bg-[#f8ecee] dark:border-[#4b272e] dark:bg-[#231519] dark:text-[#f0b4bc] dark:hover:bg-[#2b151a] whitespace-nowrap shrink-0"
+                      className="inline-flex h-8 items-center gap-1 rounded-md border border-[#d4e2f4] bg-white px-2.5 text-[11px] font-bold text-[#c8102e] hover:bg-[#fde7eb] dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#f49aa8] dark:hover:bg-[#17315e] whitespace-nowrap shrink-0"
                     >
                       {copiedHost ? (
                         <>
@@ -1058,7 +1058,7 @@ export function AdminView({
                     href={`https://console.firebase.google.com/project/${FIREBASE_PROJECT_ID}/authentication/settings`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex w-fit items-center gap-1 font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+                    className="inline-flex w-fit items-center gap-1 font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
                   >
                     Buka Authorized Domains di Firebase Console
                     <ExternalLink className="h-3 w-3" />
@@ -1073,7 +1073,7 @@ export function AdminView({
               <button
                 type="button"
                 onClick={handleAdminSignOut}
-                className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#6b1420] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
+                className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] whitespace-nowrap"
               >
                 <LogOut className="h-4 w-4" />
                 Keluar & Ganti Akun Google
@@ -1083,7 +1083,7 @@ export function AdminView({
                 type="button"
                 disabled={authBusy}
                 onClick={handleAdminGoogleLogin}
-                className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#6b1420] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] disabled:opacity-60 whitespace-nowrap"
+                className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] disabled:opacity-60 whitespace-nowrap"
               >
                 <ShieldCheck className="h-4 w-4" />
                 {authBusy ? 'Menghubungkan Google...' : 'Masuk Admin dengan Google'}
@@ -1096,17 +1096,17 @@ export function AdminView({
                 setShowForgotAdminEmail((prev) => !prev);
                 setAdminHintFeedback(null);
               }}
-              className="mx-auto mt-1 text-xs font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+              className="mx-auto mt-1 text-xs font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
             >
               {showForgotAdminEmail ? 'Tutup bantuan Lupa Nama Email' : 'Lupa Nama Email?'}
             </button>
           </div>
 
           {showForgotAdminEmail && (
-            <div className="mt-4 grid gap-3 rounded-xl border border-[#e3cc98] bg-[#fbf7ec] p-4 text-left text-xs text-[#4d2c31] dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#dfd1c6]">
+            <div className="mt-4 grid gap-3 rounded-xl border border-[#f4d35e] bg-[#f3f7fd] p-4 text-left text-xs text-[#1e3a5f] dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#c9d9ee]">
               <div>
-                <p className="font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">Lupa Nama Email Admin?</p>
-                <p className="mt-1 text-[11px] leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">Lupa Nama Email Admin?</p>
+                <p className="mt-1 text-[11px] leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                   Demi keamanan, alamat email Admin tidak ditampilkan secara terbuka. Jika kamu mengingat sebagian huruf awal atau nama depan emailnya, cek kecocokannya di bawah:
                 </p>
               </div>
@@ -1145,11 +1145,11 @@ export function AdminView({
                   onChange={(e) => setAdminHintQuery(e.target.value)}
                   placeholder="Ketik 3+ huruf awal email..."
                   aria-label="Cek petunjuk nama email admin"
-                  className="h-9 min-w-0 flex-1 rounded-lg border border-[#dfd2bd] bg-white px-3 text-xs text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                  className="h-9 min-w-0 flex-1 rounded-lg border border-[#bcd1ed] bg-white px-3 text-xs text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                 />
                 <button
                   type="submit"
-                  className="inline-flex h-9 items-center rounded-lg bg-[#570d14] px-3 text-[11px] font-bold text-[#e5bc5b] hover:bg-[#42080e] whitespace-nowrap shrink-0"
+                  className="inline-flex h-9 items-center rounded-lg bg-[#c8102e] px-3 text-[11px] font-bold text-[#facc15] hover:bg-[#9e0b22] whitespace-nowrap shrink-0"
                 >
                   Cek Petunjuk
                 </button>
@@ -1161,16 +1161,16 @@ export function AdminView({
                   className={`rounded-lg px-3 py-2 text-[11px] font-semibold ${
                     adminHintFeedback.matched
                       ? 'border border-[#c7e2cf] bg-[#eaf6ee] text-[#246047] dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-300'
-                      : 'border border-[#f0c7d0] bg-[#fff0f2] text-[#932e4c] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200'
+                      : 'border border-[#f7b4be] bg-[#feecef] text-[#c8102e] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200'
                   }`}
                 >
                   {adminHintFeedback.message}
                 </p>
               )}
 
-              <div className="grid gap-1 border-t border-[#e3cc98]/70 pt-2.5 text-[11px] leading-relaxed text-[#6e5357] dark:border-[#5b4322] dark:text-[#cbb7ba]">
+              <div className="grid gap-1 border-t border-[#f4d35e]/70 pt-2.5 text-[11px] leading-relaxed text-[#445978] dark:border-[#6e5508] dark:text-[#a3bad8]">
                 <p>
-                  • Atau cari kata kunci <strong className="text-[#2d0a10] dark:text-[#f5ece2]">Mesin Digital</strong> / <strong className="text-[#2d0a10] dark:text-[#f5ece2]">firebase</strong> di kotak masuk Gmail kamu.
+                  • Atau cari kata kunci <strong className="text-[#0b1f3f] dark:text-[#edf3fc]">Mesin Aset Digital</strong> / <strong className="text-[#0b1f3f] dark:text-[#edf3fc]">firebase</strong> di kotak masuk Gmail kamu.
                 </p>
                 <p>
                   • Pemilik project juga bisa mengecek daftar akun langsung di{' '}
@@ -1178,7 +1178,7 @@ export function AdminView({
                     href={`https://console.firebase.google.com/project/${FIREBASE_PROJECT_ID}/authentication/users`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-0.5 font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+                    className="inline-flex items-center gap-0.5 font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
                   >
                     Firebase Authentication Users
                     <ExternalLink className="h-3 w-3" />
@@ -1202,10 +1202,10 @@ export function AdminView({
             <ShieldCheck className="h-4 w-4" />
             Sesi Admin Aktif · {firebaseUser.email}
           </p>
-          <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#2d0a10] dark:text-[#f5ece2] sm:text-4xl">
+          <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#0b1f3f] dark:text-[#edf3fc] sm:text-4xl">
             Kelola Kursus & Katalog
           </h1>
-          <p className="mt-1.5 text-sm text-[#6e5357] dark:text-[#cbb7ba]">
+          <p className="mt-1.5 text-sm text-[#445978] dark:text-[#a3bad8]">
             Tambahkan kursus interaktif lengkap dengan materi pelajaran, atau tambahkan eCourse & aset baru ke kategori Produk Digital.
           </p>
         </div>
@@ -1213,7 +1213,7 @@ export function AdminView({
         <button
           type="button"
           onClick={handleAdminSignOut}
-          className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#eae0d0] bg-white px-4 text-xs font-bold text-[#6e5357] hover:border-[#f0c7d0] hover:bg-[#fff0f2] hover:text-[#932e4c] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#cbb7ba] dark:hover:border-rose-800 dark:hover:bg-rose-950/50 dark:hover:text-rose-200 whitespace-nowrap shrink-0"
+          className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#cfe0f5] bg-white px-4 text-xs font-bold text-[#445978] hover:border-[#f7b4be] hover:bg-[#feecef] hover:text-[#c8102e] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#a3bad8] dark:hover:border-rose-800 dark:hover:bg-rose-950/50 dark:hover:text-rose-200 whitespace-nowrap shrink-0"
         >
           <LogOut className="h-4 w-4" />
           Keluar Admin
@@ -1224,7 +1224,7 @@ export function AdminView({
       <div
         role="tablist"
         aria-label="Jenis input admin"
-        className="flex flex-wrap items-center gap-1.5 rounded-xl border border-[#eae0d0] bg-white p-1.5 w-fit dark:border-[#3b2328] dark:bg-[#1b1114]"
+        className="flex flex-wrap items-center gap-1.5 rounded-xl border border-[#cfe0f5] bg-white p-1.5 w-fit dark:border-[#21447a] dark:bg-[#0e2244]"
       >
         <button
           type="button"
@@ -1233,8 +1233,8 @@ export function AdminView({
           onClick={() => setAdminTab('course')}
           className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
             adminTab === 'course'
-              ? 'bg-[#6b1420] text-white'
-              : 'text-[#6e5357] hover:bg-[#fbf8f3] dark:text-[#cbb7ba] dark:hover:bg-[#231519]'
+              ? 'bg-[#c8102e] text-white'
+              : 'text-[#445978] hover:bg-[#eef4fc] dark:text-[#a3bad8] dark:hover:bg-[#132b54]'
           }`}
         >
           <BookPlus className="h-4 w-4" />
@@ -1247,8 +1247,8 @@ export function AdminView({
           onClick={() => setAdminTab('ecourse')}
           className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
             adminTab === 'ecourse'
-              ? 'bg-[#6b1420] text-white'
-              : 'text-[#6e5357] hover:bg-[#fbf8f3] dark:text-[#cbb7ba] dark:hover:bg-[#231519]'
+              ? 'bg-[#c8102e] text-white'
+              : 'text-[#445978] hover:bg-[#eef4fc] dark:text-[#a3bad8] dark:hover:bg-[#132b54]'
           }`}
         >
           <FolderPlus className="h-4 w-4" />
@@ -1261,8 +1261,8 @@ export function AdminView({
           onClick={() => setAdminTab('users')}
           className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
             adminTab === 'users'
-              ? 'bg-[#6b1420] text-white'
-              : 'text-[#6e5357] hover:bg-[#fbf8f3] dark:text-[#cbb7ba] dark:hover:bg-[#231519]'
+              ? 'bg-[#c8102e] text-white'
+              : 'text-[#445978] hover:bg-[#eef4fc] dark:text-[#a3bad8] dark:hover:bg-[#132b54]'
           }`}
         >
           <Users className="h-4 w-4" />
@@ -1275,8 +1275,8 @@ export function AdminView({
           onClick={() => setAdminTab('consultations')}
           className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
             adminTab === 'consultations'
-              ? 'bg-[#6b1420] text-white'
-              : 'text-[#6e5357] hover:bg-[#fbf8f3] dark:text-[#cbb7ba] dark:hover:bg-[#231519]'
+              ? 'bg-[#c8102e] text-white'
+              : 'text-[#445978] hover:bg-[#eef4fc] dark:text-[#a3bad8] dark:hover:bg-[#132b54]'
           }`}
         >
           <MessageCircle className="h-4 w-4" />
@@ -1289,8 +1289,8 @@ export function AdminView({
           onClick={() => setAdminTab('members')}
           className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
             adminTab === 'members'
-              ? 'bg-[#6b1420] text-white'
-              : 'text-[#6e5357] hover:bg-[#fbf8f3] dark:text-[#cbb7ba] dark:hover:bg-[#231519]'
+              ? 'bg-[#c8102e] text-white'
+              : 'text-[#445978] hover:bg-[#eef4fc] dark:text-[#a3bad8] dark:hover:bg-[#132b54]'
           }`}
         >
           <Crown className="h-4 w-4" />
@@ -1303,8 +1303,8 @@ export function AdminView({
           onClick={() => setAdminTab('promo')}
           className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
             adminTab === 'promo'
-              ? 'bg-[#6b1420] text-white'
-              : 'text-[#6e5357] hover:bg-[#fbf8f3] dark:text-[#cbb7ba] dark:hover:bg-[#231519]'
+              ? 'bg-[#c8102e] text-white'
+              : 'text-[#445978] hover:bg-[#eef4fc] dark:text-[#a3bad8] dark:hover:bg-[#132b54]'
           }`}
         >
           <ImageIcon className="h-4 w-4" />
@@ -1317,8 +1317,8 @@ export function AdminView({
           onClick={() => setAdminTab('export')}
           className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
             adminTab === 'export'
-              ? 'bg-[#6b1420] text-white'
-              : 'text-[#6e5357] hover:bg-[#fbf8f3] dark:text-[#cbb7ba] dark:hover:bg-[#231519]'
+              ? 'bg-[#c8102e] text-white'
+              : 'text-[#445978] hover:bg-[#eef4fc] dark:text-[#a3bad8] dark:hover:bg-[#132b54]'
           }`}
         >
           <FileCode2 className="h-4 w-4" />
@@ -1332,16 +1332,16 @@ export function AdminView({
           <form
             ref={courseFormRef}
             onSubmit={handleSubmitCourse}
-            className="scroll-mt-24 grid gap-5 rounded-2xl border border-[#eae0d0] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]"
+            className="scroll-mt-24 grid gap-5 rounded-2xl border border-[#cfe0f5] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]"
           >
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
-                <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   {editingCourseId
                     ? 'Edit Kursus'
                     : 'Tambah Kursus Baru (Jelajahi Kelas)'}
                 </h2>
-                <p className="mt-1 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="mt-1 text-xs text-[#445978] dark:text-[#a3bad8]">
                   {editingCourseId
                     ? 'Perbarui judul, kategori, materi pelajaran, atau tautan YouTube kursus terpilih.'
                     : 'Kursus yang disimpan langsung tampil di menu Jelajahi Kelas lengkap dengan pembaca materi dan pelacak progres.'}
@@ -1351,7 +1351,7 @@ export function AdminView({
                 <button
                   type="button"
                   onClick={cancelEditCourse}
-                  className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3 text-xs font-bold text-[#6e5357] hover:border-[#d6be90] hover:text-[#6b1420] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:border-[#5b4322] dark:hover:text-[#e5bc5b] whitespace-nowrap shrink-0"
+                  className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#cfe0f5] bg-[#eef4fc] px-3 text-xs font-bold text-[#445978] hover:border-[#e6c656] hover:text-[#c8102e] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:border-[#6e5508] dark:hover:text-[#facc15] whitespace-nowrap shrink-0"
                 >
                   <X className="h-3.5 w-3.5" />
                   Batal edit
@@ -1360,7 +1360,7 @@ export function AdminView({
             </div>
 
             <div className="grid gap-4 sm:grid-cols-2">
-              <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2] sm:col-span-2">
+              <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc] sm:col-span-2">
                 Judul kursus
                 <input
                   type="text"
@@ -1370,7 +1370,7 @@ export function AdminView({
                   value={courseTitle}
                   onChange={(e) => setCourseTitle(e.target.value)}
                   placeholder="Contoh: Strategi Konten Instagram untuk Kreator"
-                  className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                  className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                 />
               </label>
 
@@ -1378,7 +1378,7 @@ export function AdminView({
                 <div className="flex items-center justify-between gap-2">
                   <label
                     htmlFor="course-category-input"
-                    className="text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]"
+                    className="text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]"
                   >
                     Kategori
                   </label>
@@ -1389,7 +1389,7 @@ export function AdminView({
                       setAddingCategory((prev) => !prev);
                       setNewCategoryName('');
                     }}
-                    className="inline-flex items-center gap-1 text-[11px] font-bold text-[#6b1420] hover:underline dark:text-[#e5bc5b]"
+                    className="inline-flex items-center gap-1 text-[11px] font-bold text-[#c8102e] hover:underline dark:text-[#facc15]"
                   >
                     {addingCategory ? 'Pilih dari daftar' : '+ Tambah kategori'}
                   </button>
@@ -1411,12 +1411,12 @@ export function AdminView({
                         }
                       }}
                       placeholder="Nama kategori baru"
-                      className="h-11 min-w-0 flex-1 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                      className="h-11 min-w-0 flex-1 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                     />
                     <button
                       type="button"
                       onClick={handleConfirmNewCategory}
-                      className="inline-flex h-11 items-center rounded-lg bg-[#6b1420] px-3.5 text-xs font-bold text-white hover:bg-[#510d16] whitespace-nowrap shrink-0"
+                      className="inline-flex h-11 items-center rounded-lg bg-[#c8102e] px-3.5 text-xs font-bold text-white hover:bg-[#a80d26] whitespace-nowrap shrink-0"
                     >
                       Pakai
                     </button>
@@ -1434,7 +1434,7 @@ export function AdminView({
                         setCourseCategory(e.target.value);
                       }
                     }}
-                    className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                    className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                   >
                     {availableCategories.map((cat) => (
                       <option key={cat} value={cat}>
@@ -1446,12 +1446,12 @@ export function AdminView({
                 )}
               </div>
 
-              <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+              <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Tingkat
                 <select
                   value={courseLevel}
                   onChange={(e) => setCourseLevel(e.target.value)}
-                  className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                  className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                 >
                   <option value="Pemula">Pemula</option>
                   <option value="Menengah">Menengah</option>
@@ -1459,7 +1459,7 @@ export function AdminView({
                 </select>
               </label>
 
-              <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2] sm:col-span-2">
+              <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc] sm:col-span-2">
                 Deskripsi singkat
                 <textarea
                   required
@@ -1469,19 +1469,19 @@ export function AdminView({
                   value={courseDesc}
                   onChange={(e) => setCourseDesc(e.target.value)}
                   placeholder="Ringkas manfaat utama kursus ini dalam 1–2 kalimat."
-                  className="rounded-lg border border-[#dfd2bd] bg-white p-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                  className="rounded-lg border border-[#bcd1ed] bg-white p-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                 />
               </label>
             </div>
 
             {/* Lessons builder */}
-            <div className="grid gap-3 border-t border-[#eae0d0] pt-5 dark:border-[#3b2328]">
+            <div className="grid gap-3 border-t border-[#cfe0f5] pt-5 dark:border-[#21447a]">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <h3 className="text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <h3 className="text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Daftar Materi / Pelajaran ({lessons.length}/50)
                   </h3>
-                  <p className="text-[11px] text-[#6e5357] dark:text-[#cbb7ba]">
+                  <p className="text-[11px] text-[#445978] dark:text-[#a3bad8]">
                     Semua materi di bawah ini tergabung dalam kursus di atas. Kamu juga bisa mengelompokkannya per Bab/Modul.
                   </p>
                 </div>
@@ -1496,7 +1496,7 @@ export function AdminView({
                           setExpandedLessons(new Set(lessons.map((_, i) => i)));
                         }
                       }}
-                      className="inline-flex h-9 items-center rounded-lg border border-[#eae0d0] bg-white px-2.5 text-[11px] font-bold text-[#6e5357] hover:bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:bg-[#2b151a] whitespace-nowrap"
+                      className="inline-flex h-9 items-center rounded-lg border border-[#cfe0f5] bg-white px-2.5 text-[11px] font-bold text-[#445978] hover:bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:bg-[#17315e] whitespace-nowrap"
                     >
                       {expandedLessons.size === lessons.length ? 'Ringkas semua' : 'Buka semua'}
                     </button>
@@ -1505,9 +1505,9 @@ export function AdminView({
                     <button
                       type="button"
                       onClick={addLessonDraft}
-                      className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#e3cc98] bg-[#fbf3e2] px-3 text-xs font-bold text-[#6b1420] hover:bg-[#f6ebc8] dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#332418] whitespace-nowrap"
+                      className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#f4d35e] bg-[#fefce8] px-3 text-xs font-bold text-[#c8102e] hover:bg-[#fef08a] dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#332418] whitespace-nowrap"
                     >
-                      <Plus className="h-3.5 w-3.5 text-[#9a7414] dark:text-[#e5bc5b]" />
+                      <Plus className="h-3.5 w-3.5 text-[#8a6100] dark:text-[#facc15]" />
                       Tambah materi
                     </button>
                   )}
@@ -1525,7 +1525,7 @@ export function AdminView({
                 return (
                   <div
                     key={idx}
-                    className="rounded-xl border border-[#eae0d0] bg-[#fbf8f3] overflow-hidden dark:border-[#3b2328] dark:bg-[#231519]"
+                    className="rounded-xl border border-[#cfe0f5] bg-[#eef4fc] overflow-hidden dark:border-[#21447a] dark:bg-[#132b54]"
                   >
                     <div className="flex items-center justify-between gap-2 px-4 py-3">
                       <button
@@ -1534,23 +1534,23 @@ export function AdminView({
                         aria-expanded={isExpanded}
                         className="flex min-w-0 flex-1 items-center gap-2.5 text-left"
                       >
-                        <span className="font-mono-code rounded bg-[#f8ecee] px-2 py-0.5 text-[11px] font-bold text-[#6b1420] dark:bg-[#2b151a] dark:text-[#f0b4bc] shrink-0">
+                        <span className="font-mono-code rounded bg-[#fde7eb] px-2 py-0.5 text-[11px] font-bold text-[#c8102e] dark:bg-[#17315e] dark:text-[#f49aa8] shrink-0">
                           {String(idx + 1).padStart(2, '0')}
                         </span>
                         <span className="min-w-0 flex-1">
-                          <span className="block truncate text-xs font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                          <span className="block truncate text-xs font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                             {lesson.title.trim() || `Materi ke-${idx + 1}`}
                           </span>
-                          <span className="block truncate text-[11px] text-[#6e5357] dark:text-[#cbb7ba]">
+                          <span className="block truncate text-[11px] text-[#445978] dark:text-[#a3bad8]">
                             {lesson.module.trim() ? `${lesson.module.trim()} · ` : ''}
                             {lesson.minutes} menit
                             {lesson.youtubeUrl.trim() ? ' · Video' : ''}
                           </span>
                         </span>
                         {isExpanded ? (
-                          <ChevronUp className="h-4 w-4 shrink-0 text-[#6e5357] dark:text-[#cbb7ba]" />
+                          <ChevronUp className="h-4 w-4 shrink-0 text-[#445978] dark:text-[#a3bad8]" />
                         ) : (
-                          <ChevronDown className="h-4 w-4 shrink-0 text-[#6e5357] dark:text-[#cbb7ba]" />
+                          <ChevronDown className="h-4 w-4 shrink-0 text-[#445978] dark:text-[#a3bad8]" />
                         )}
                       </button>
 
@@ -1562,7 +1562,7 @@ export function AdminView({
                               disabled={idx === 0}
                               onClick={() => moveLessonDraft(idx, -1)}
                               aria-label={`Pindah materi ${idx + 1} ke atas`}
-                              className="inline-grid h-7 w-7 place-items-center rounded border border-[#eae0d0] bg-white text-[#6e5357] hover:text-[#2d0a10] disabled:opacity-35 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]"
+                              className="inline-grid h-7 w-7 place-items-center rounded border border-[#cfe0f5] bg-white text-[#445978] hover:text-[#0b1f3f] disabled:opacity-35 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#a3bad8] dark:hover:text-[#edf3fc]"
                             >
                               <ChevronUp className="h-3.5 w-3.5" />
                             </button>
@@ -1571,7 +1571,7 @@ export function AdminView({
                               disabled={idx === lessons.length - 1}
                               onClick={() => moveLessonDraft(idx, 1)}
                               aria-label={`Pindah materi ${idx + 1} ke bawah`}
-                              className="inline-grid h-7 w-7 place-items-center rounded border border-[#eae0d0] bg-white text-[#6e5357] hover:text-[#2d0a10] disabled:opacity-35 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]"
+                              className="inline-grid h-7 w-7 place-items-center rounded border border-[#cfe0f5] bg-white text-[#445978] hover:text-[#0b1f3f] disabled:opacity-35 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#a3bad8] dark:hover:text-[#edf3fc]"
                             >
                               <ChevronDown className="h-3.5 w-3.5" />
                             </button>
@@ -1579,7 +1579,7 @@ export function AdminView({
                               type="button"
                               onClick={() => removeLessonDraft(idx)}
                               aria-label={`Hapus materi ${idx + 1}`}
-                              className="inline-grid h-7 w-7 place-items-center rounded border border-[#eae0d0] bg-white text-[#932e4c] hover:bg-[#fff0f2] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                              className="inline-grid h-7 w-7 place-items-center rounded border border-[#cfe0f5] bg-white text-[#c8102e] hover:bg-[#feecef] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-rose-300 dark:hover:bg-rose-950/50"
                             >
                               <Trash2 className="h-3.5 w-3.5" />
                             </button>
@@ -1589,7 +1589,7 @@ export function AdminView({
                     </div>
 
                     {isExpanded && (
-                      <div className="grid gap-3 border-t border-[#eae0d0] p-4 dark:border-[#3b2328]">
+                      <div className="grid gap-3 border-t border-[#cfe0f5] p-4 dark:border-[#21447a]">
                         <div className="grid gap-3 sm:grid-cols-[1fr_110px]">
                           <input
                             type="text"
@@ -1597,7 +1597,7 @@ export function AdminView({
                             value={lesson.title}
                             onChange={(e) => updateLesson(idx, { title: e.target.value })}
                             placeholder="Judul pelajaran (mis. Pengenalan HTML & Struktur)"
-                            className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                            className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                           />
                           <input
                             type="number"
@@ -1609,13 +1609,13 @@ export function AdminView({
                               updateLesson(idx, { minutes: Number(e.target.value) || 5 })
                             }
                             aria-label="Durasi menit"
-                            className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] tabular-nums focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                            className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] tabular-nums focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                           />
                         </div>
 
                         <div className="grid gap-3 sm:grid-cols-2">
                           <div className="grid gap-1">
-                            <label className="text-[11px] font-semibold text-[#6e5357] dark:text-[#cbb7ba]">
+                            <label className="text-[11px] font-semibold text-[#445978] dark:text-[#a3bad8]">
                               Kelompok / Bab (opsional)
                             </label>
                             <input
@@ -1625,12 +1625,12 @@ export function AdminView({
                               value={lesson.module}
                               onChange={(e) => updateLesson(idx, { module: e.target.value })}
                               placeholder="Contoh: Bab 1 · Dasar Website"
-                              className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                              className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                             />
                           </div>
 
                           <div className="grid gap-1">
-                            <label className="text-[11px] font-semibold text-[#6e5357] dark:text-[#cbb7ba]">
+                            <label className="text-[11px] font-semibold text-[#445978] dark:text-[#a3bad8]">
                               Link YouTube materi (opsional)
                             </label>
                             <input
@@ -1638,7 +1638,7 @@ export function AdminView({
                               value={lesson.youtubeUrl}
                               onChange={(e) => updateLesson(idx, { youtubeUrl: e.target.value })}
                               placeholder="https://www.youtube.com/watch?v=..."
-                              className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                              className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                             />
                           </div>
                         </div>
@@ -1649,7 +1649,7 @@ export function AdminView({
                           value={lesson.paragraph1}
                           onChange={(e) => updateLesson(idx, { paragraph1: e.target.value })}
                           placeholder="Materi / ringkasan utama (wajib jika tanpa link YouTube)"
-                          className="rounded-lg border border-[#dfd2bd] bg-white p-2.5 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                          className="rounded-lg border border-[#bcd1ed] bg-white p-2.5 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                         />
 
                         <textarea
@@ -1657,7 +1657,7 @@ export function AdminView({
                           value={lesson.paragraph2}
                           onChange={(e) => updateLesson(idx, { paragraph2: e.target.value })}
                           placeholder="Paragraf materi lanjutan / catatan praktik (opsional)"
-                          className="rounded-lg border border-[#dfd2bd] bg-white p-2.5 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                          className="rounded-lg border border-[#bcd1ed] bg-white p-2.5 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                         />
 
                         <input
@@ -1665,7 +1665,7 @@ export function AdminView({
                           value={lesson.exercise}
                           onChange={(e) => updateLesson(idx, { exercise: e.target.value })}
                           placeholder="Latihan singkat untuk pembaca (opsional)"
-                          className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                          className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                         />
                       </div>
                     )}
@@ -1677,16 +1677,16 @@ export function AdminView({
                 <button
                   type="button"
                   onClick={addLessonDraft}
-                  className="inline-flex h-10 items-center justify-center gap-1.5 rounded-xl border border-dashed border-[#d6be90] bg-[#fbf8f3] text-xs font-bold text-[#6b1420] hover:border-[#6b1420] hover:bg-[#f8ecee] dark:border-[#5b4322] dark:bg-[#231519] dark:text-[#e5bc5b] dark:hover:border-[#e5bc5b] dark:hover:bg-[#2b151a]"
+                  className="inline-flex h-10 items-center justify-center gap-1.5 rounded-xl border border-dashed border-[#e6c656] bg-[#eef4fc] text-xs font-bold text-[#c8102e] hover:border-[#c8102e] hover:bg-[#fde7eb] dark:border-[#6e5508] dark:bg-[#132b54] dark:text-[#facc15] dark:hover:border-[#facc15] dark:hover:bg-[#17315e]"
                 >
-                  <Plus className="h-4 w-4 text-[#9a7414] dark:text-[#e5bc5b]" />
+                  <Plus className="h-4 w-4 text-[#8a6100] dark:text-[#facc15]" />
                   Tambah materi ke-{lessons.length + 1}
                 </button>
               )}
             </div>
 
             {courseError && (
-              <p role="alert" className="rounded-lg bg-[#fff0f2] px-3 py-2 text-xs font-medium text-[#932e4c] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
+              <p role="alert" className="rounded-lg bg-[#feecef] px-3 py-2 text-xs font-medium text-[#c8102e] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
                 {courseError}
               </p>
             )}
@@ -1712,7 +1712,7 @@ export function AdminView({
               <button
                 type="submit"
                 disabled={courseBusy}
-                className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-lg bg-[#6b1420] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] disabled:opacity-60 whitespace-nowrap"
+                className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-lg bg-[#c8102e] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] disabled:opacity-60 whitespace-nowrap"
               >
                 <BookPlus className="h-4 w-4" />
                 {courseBusy
@@ -1725,7 +1725,7 @@ export function AdminView({
                 <button
                   type="button"
                   onClick={cancelEditCourse}
-                  className="inline-flex h-11 items-center justify-center rounded-lg border border-[#eae0d0] bg-white px-4 text-xs font-bold text-[#6e5357] hover:bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:bg-[#2b151a] whitespace-nowrap"
+                  className="inline-flex h-11 items-center justify-center rounded-lg border border-[#cfe0f5] bg-white px-4 text-xs font-bold text-[#445978] hover:bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:bg-[#17315e] whitespace-nowrap"
                 >
                   Batal
                 </button>
@@ -1734,24 +1734,24 @@ export function AdminView({
           </form>
 
           {/* List of Admin-Created Interactive Courses */}
-          <div className="grid gap-3 rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
+          <div className="grid gap-3 rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
             <div className="flex items-center justify-between gap-2">
-              <h3 className="text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+              <h3 className="text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Daftar Kursus ({customCourses.length})
               </h3>
               {editingCourseId && (
                 <button
                   type="button"
                   onClick={cancelEditCourse}
-                  className="inline-flex h-8 items-center gap-1 rounded-lg bg-[#6b1420] px-2.5 text-xs font-bold text-white hover:bg-[#510d16] whitespace-nowrap"
+                  className="inline-flex h-8 items-center gap-1 rounded-lg bg-[#c8102e] px-2.5 text-xs font-bold text-white hover:bg-[#a80d26] whitespace-nowrap"
                 >
-                  <Plus className="h-3.5 w-3.5 text-[#e3bc55]" />
+                  <Plus className="h-3.5 w-3.5 text-[#facc15]" />
                   Buat Kursus Baru
                 </button>
               )}
             </div>
             {customCourses.length === 0 ? (
-              <p className="text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                 Belum ada kursus yang diinput. Kursus yang kamu tambahkan lewat formulir di samping akan langsung muncul di sini dan di halaman Jelajahi Kelas.
               </p>
             ) : (
@@ -1763,15 +1763,15 @@ export function AdminView({
                       key={course.id}
                       className={`flex items-start justify-between gap-3 rounded-xl border p-3.5 transition-colors ${
                         isBeingEdited
-                          ? 'border-[#6b1420] bg-[#f8ecee] dark:border-[#e5bc5b] dark:bg-[#2b151a]'
-                          : 'border-[#eae0d0] bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#231519]'
+                          ? 'border-[#c8102e] bg-[#fde7eb] dark:border-[#facc15] dark:bg-[#17315e]'
+                          : 'border-[#cfe0f5] bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#132b54]'
                       }`}
                     >
                       <div className="min-w-0">
-                        <p className="text-[11px] font-bold text-[#9a7414] dark:text-[#e5bc5b]">
+                        <p className="text-[11px] font-bold text-[#8a6100] dark:text-[#facc15]">
                           {course.category} · {course.lessons.length} pelajaran
                         </p>
-                        <p className="mt-0.5 truncate text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                        <p className="mt-0.5 truncate text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                           {course.title}
                         </p>
                       </div>
@@ -1779,7 +1779,7 @@ export function AdminView({
                         <button
                           type="button"
                           onClick={() => onOpenCourse(course.id)}
-                          className="inline-flex h-8 items-center rounded-lg border border-[#eae0d0] bg-white px-2.5 text-xs font-bold text-[#6b1420] hover:bg-[#f8ecee] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f0b4bc] dark:hover:bg-[#2b151a]"
+                          className="inline-flex h-8 items-center rounded-lg border border-[#cfe0f5] bg-white px-2.5 text-xs font-bold text-[#c8102e] hover:bg-[#fde7eb] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#f49aa8] dark:hover:bg-[#17315e]"
                         >
                           Buka
                         </button>
@@ -1787,7 +1787,7 @@ export function AdminView({
                           type="button"
                           onClick={() => startEditCourse(course)}
                           aria-label={`Edit ${course.title}`}
-                          className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#e3cc98] bg-[#fbf3e2] px-2.5 text-xs font-bold text-[#6b1420] hover:bg-[#f6ebc8] dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#332418]"
+                          className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#f4d35e] bg-[#fefce8] px-2.5 text-xs font-bold text-[#c8102e] hover:bg-[#fef08a] dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#332418]"
                         >
                           <Pencil className="h-3 w-3" />
                           Edit
@@ -1796,7 +1796,7 @@ export function AdminView({
                           type="button"
                           onClick={() => handleDeleteCourse(course.id, course.title)}
                           aria-label={`Hapus ${course.title}`}
-                          className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#eae0d0] bg-white text-[#932e4c] hover:bg-[#fff0f2] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                          className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#cfe0f5] bg-white text-[#c8102e] hover:bg-[#feecef] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-rose-300 dark:hover:bg-rose-950/50"
                         >
                           <Trash2 className="h-3.5 w-3.5" />
                         </button>
@@ -1813,19 +1813,19 @@ export function AdminView({
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.9fr] lg:items-start">
           <form
             onSubmit={handleCreateCatalogItem}
-            className="grid gap-4 rounded-2xl border border-[#eae0d0] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]"
+            className="grid gap-4 rounded-2xl border border-[#cfe0f5] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]"
           >
             <div>
-              <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+              <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Tambah eCourse / Item Produk Digital
               </h2>
-              <p className="mt-1 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="mt-1 text-xs text-[#445978] dark:text-[#a3bad8]">
                 Cocok untuk menambahkan tautan eCourse (Google Drive, Notion, halaman kelas), web tools, eBook, atau aset desain ke kategori tertentu.
               </p>
             </div>
 
             <div className="grid gap-4 sm:grid-cols-2">
-              <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+              <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Kategori utama
                 <select
                   value={sectionId}
@@ -1833,7 +1833,7 @@ export function AdminView({
                     setSectionId(e.target.value);
                     setSubIndex(0);
                   }}
-                  className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                  className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                 >
                   {CATALOG_SECTIONS.map((sec) => (
                     <option key={sec.id} value={sec.id}>
@@ -1843,12 +1843,12 @@ export function AdminView({
                 </select>
               </label>
 
-              <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+              <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Sub-kategori
                 <select
                   value={subIndex}
                   onChange={(e) => setSubIndex(Number(e.target.value))}
-                  className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                  className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                 >
                   {selectedSectionMeta.subs.map((sub, idx) => (
                     <option key={sub} value={idx}>
@@ -1859,7 +1859,7 @@ export function AdminView({
               </label>
             </div>
 
-            <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+            <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
               Judul item / eCourse
               <input
                 type="text"
@@ -1869,11 +1869,11 @@ export function AdminView({
                 value={itemTitle}
                 onChange={(e) => setItemTitle(e.target.value)}
                 placeholder="Contoh: Meta Ads Mastery 2026"
-                className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
               />
             </label>
 
-            <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+            <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
               Deskripsi singkat
               <textarea
                 required
@@ -1883,11 +1883,11 @@ export function AdminView({
                 value={itemDesc}
                 onChange={(e) => setItemDesc(e.target.value)}
                 placeholder="Jelaskan isi materi, format folder, atau kegunaan produk ini."
-                className="rounded-lg border border-[#dfd2bd] bg-white p-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                className="rounded-lg border border-[#bcd1ed] bg-white p-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
               />
             </label>
 
-            <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+            <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
               Tautan sumber (URL https://)
               <input
                 type="url"
@@ -1895,12 +1895,12 @@ export function AdminView({
                 value={itemUrl}
                 onChange={(e) => setItemUrl(e.target.value)}
                 placeholder="https://drive.google.com/drive/folders/..."
-                className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
               />
             </label>
 
             {itemError && (
-              <p role="alert" className="rounded-lg bg-[#fff0f2] px-3 py-2 text-xs font-medium text-[#932e4c] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
+              <p role="alert" className="rounded-lg bg-[#feecef] px-3 py-2 text-xs font-medium text-[#c8102e] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
                 {itemError}
               </p>
             )}
@@ -1925,7 +1925,7 @@ export function AdminView({
             <button
               type="submit"
               disabled={itemBusy}
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-[#6b1420] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] disabled:opacity-60"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-[#c8102e] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] disabled:opacity-60"
             >
               <FolderPlus className="h-4 w-4" />
               {itemBusy ? 'Menyimpan item...' : 'Tambahkan ke Kategori'}
@@ -1933,12 +1933,12 @@ export function AdminView({
           </form>
 
           {/* List of Admin-Created Catalog Items */}
-          <div className="grid gap-3 rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
-            <h3 className="text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+          <div className="grid gap-3 rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
+            <h3 className="text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
               Item Tambahan Admin ({customCatalogItems.length})
             </h3>
             {customCatalogItems.length === 0 ? (
-              <p className="text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                 Belum ada item katalog tambahan. Setiap item yang kamu input akan langsung muncul di kategori terkait pada menu Produk Digital.
               </p>
             ) : (
@@ -1946,13 +1946,13 @@ export function AdminView({
                 {customCatalogItems.map((item) => (
                   <div
                     key={item.id}
-                    className="flex items-start justify-between gap-3 rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-3.5 dark:border-[#3b2328] dark:bg-[#231519]"
+                    className="flex items-start justify-between gap-3 rounded-xl border border-[#cfe0f5] bg-[#eef4fc] p-3.5 dark:border-[#21447a] dark:bg-[#132b54]"
                   >
                     <div className="min-w-0">
-                      <p className="text-[11px] font-bold text-[#9a7414] dark:text-[#e5bc5b]">
+                      <p className="text-[11px] font-bold text-[#8a6100] dark:text-[#facc15]">
                         {item.sectionName} · {item.subName}
                       </p>
-                      <p className="mt-0.5 truncate text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                      <p className="mt-0.5 truncate text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                         {item.title}
                       </p>
                     </div>
@@ -1962,7 +1962,7 @@ export function AdminView({
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`Buka ${item.title}`}
-                        className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#eae0d0] bg-white text-[#6b1420] hover:bg-[#f8ecee] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a]"
+                        className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#cfe0f5] bg-white text-[#c8102e] hover:bg-[#fde7eb] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#facc15] dark:hover:bg-[#17315e]"
                       >
                         <ExternalLink className="h-3.5 w-3.5" />
                       </a>
@@ -1970,7 +1970,7 @@ export function AdminView({
                         type="button"
                         onClick={() => handleDeleteCatalogItem(item.id, item.title)}
                         aria-label={`Hapus ${item.title}`}
-                        className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#eae0d0] bg-white text-[#932e4c] hover:bg-[#fff0f2] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                        className="inline-grid h-8 w-8 place-items-center rounded-lg border border-[#cfe0f5] bg-white text-[#c8102e] hover:bg-[#feecef] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-rose-300 dark:hover:bg-rose-950/50"
                       >
                         <Trash2 className="h-3.5 w-3.5" />
                       </button>
@@ -2012,24 +2012,24 @@ export function AdminView({
             <div className="grid gap-6">
               {/* Summary Row */}
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-                <div className="rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
-                  <p className="text-xs font-bold text-[#6e5357] dark:text-[#cbb7ba]">Total Terdaftar &amp; Aktif</p>
-                  <p className="mt-1.5 text-2xl font-extrabold text-[#2d0a10] tabular-nums dark:text-[#f5ece2]">
+                <div className="rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
+                  <p className="text-xs font-bold text-[#445978] dark:text-[#a3bad8]">Total Terdaftar &amp; Aktif</p>
+                  <p className="mt-1.5 text-2xl font-extrabold text-[#0b1f3f] tabular-nums dark:text-[#edf3fc]">
                     {enrichedUsers.length}
                   </p>
                 </div>
-                <div className="rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
+                <div className="rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
                   <p className="text-xs font-bold text-[#246047] dark:text-emerald-300">Pengguna Gratis</p>
                   <p className="mt-1.5 text-2xl font-extrabold text-[#246047] tabular-nums dark:text-emerald-300">
                     {freeCount}
                   </p>
                 </div>
-                <div className="rounded-2xl border border-[#e3cc98] bg-[#fbf3e2] p-5 dark:border-[#5b4322] dark:bg-[#261b12]">
-                  <p className="inline-flex items-center gap-1.5 text-xs font-bold text-[#9a7414] dark:text-[#e5bc5b]">
+                <div className="rounded-2xl border border-[#f4d35e] bg-[#fefce8] p-5 dark:border-[#6e5508] dark:bg-[#17253e]">
+                  <p className="inline-flex items-center gap-1.5 text-xs font-bold text-[#8a6100] dark:text-[#facc15]">
                     <Crown className="h-3.5 w-3.5" />
                     Member Full Akses
                   </p>
-                  <p className="mt-1.5 text-2xl font-extrabold text-[#6b1420] tabular-nums dark:text-[#f5ece2]">
+                  <p className="mt-1.5 text-2xl font-extrabold text-[#c8102e] tabular-nums dark:text-[#edf3fc]">
                     {fullCount}
                   </p>
                 </div>
@@ -2040,14 +2040,14 @@ export function AdminView({
                 <form
                   ref={userFormRef}
                   onSubmit={handleSubmitUserForm}
-                  className="scroll-mt-24 grid gap-4 rounded-2xl border border-[#d6be90] bg-white p-5 dark:border-[#5b4322] dark:bg-[#1b1114] sm:p-6"
+                  className="scroll-mt-24 grid gap-4 rounded-2xl border border-[#e6c656] bg-white p-5 dark:border-[#6e5508] dark:bg-[#0e2244] sm:p-6"
                 >
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
-                      <h3 className="text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                      <h3 className="text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                         {editingUserUid ? 'Edit Data Pengguna' : 'Tambah Pengguna Baru'}
                       </h3>
-                      <p className="mt-0.5 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                      <p className="mt-0.5 text-xs text-[#445978] dark:text-[#a3bad8]">
                         {editingUserUid
                           ? 'Perbarui nama, email, profil, metode masuk, atau status paket pengguna.'
                           : 'Tambahkan data pengguna baru ke direktori Admin sekaligus tentukan paket Gratis atau Full Akses.'}
@@ -2056,7 +2056,7 @@ export function AdminView({
                     <button
                       type="button"
                       onClick={closeUserForm}
-                      className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3 text-xs font-bold text-[#6e5357] hover:text-[#6b1420] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:text-[#e5bc5b] whitespace-nowrap"
+                      className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#cfe0f5] bg-[#eef4fc] px-3 text-xs font-bold text-[#445978] hover:text-[#c8102e] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:text-[#facc15] whitespace-nowrap"
                     >
                       <X className="h-3.5 w-3.5" />
                       Tutup
@@ -2064,7 +2064,7 @@ export function AdminView({
                   </div>
 
                   <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
-                    <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Nama lengkap
                       <input
                         type="text"
@@ -2074,11 +2074,11 @@ export function AdminView({
                         value={userFormName}
                         onChange={(e) => setUserFormName(e.target.value)}
                         placeholder="Contoh: Budi Santoso"
-                        className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                        className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                       />
                     </label>
 
-                    <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Alamat email
                       <input
                         type="email"
@@ -2088,11 +2088,11 @@ export function AdminView({
                         value={userFormEmail}
                         onChange={(e) => setUserFormEmail(e.target.value)}
                         placeholder="nama@email.com"
-                        className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none disabled:bg-[#fbf8f3] disabled:text-[#6e5357] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:disabled:bg-[#160d10] dark:disabled:text-[#9c8488]"
+                        className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none disabled:bg-[#eef4fc] disabled:text-[#445978] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:disabled:bg-[#091933] dark:disabled:text-[#6f86a6]"
                       />
                     </label>
 
-                    <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Paket akses
                       <select
                         disabled={editingUserIsAdmin}
@@ -2100,14 +2100,14 @@ export function AdminView({
                         onChange={(e) =>
                           setUserFormAccess(e.target.value === 'full' ? 'full' : 'free')
                         }
-                        className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] focus:border-[#6b1420] focus:outline-none disabled:bg-[#fbf8f3] disabled:text-[#6e5357] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b] dark:disabled:bg-[#160d10] dark:disabled:text-[#9c8488]"
+                        className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none disabled:bg-[#eef4fc] disabled:text-[#445978] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15] dark:disabled:bg-[#091933] dark:disabled:text-[#6f86a6]"
                       >
                         <option value="free">Gratis</option>
                         <option value="full">Full Akses</option>
                       </select>
                     </label>
 
-                    <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Metode login
                       <select
                         value={userFormProvider}
@@ -2116,14 +2116,14 @@ export function AdminView({
                             e.target.value === 'google' ? 'google' : 'password'
                           )
                         }
-                        className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                        className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                       >
                         <option value="password">Email &amp; Password</option>
                         <option value="google">Google</option>
                       </select>
                     </label>
 
-                    <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Status verifikasi email
                       <select
                         disabled={editingUserIsAdmin}
@@ -2131,14 +2131,14 @@ export function AdminView({
                         onChange={(e) =>
                           setUserFormVerified(e.target.value === 'verified')
                         }
-                        className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] focus:border-[#6b1420] focus:outline-none disabled:bg-[#fbf8f3] disabled:text-[#6e5357] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b] dark:disabled:bg-[#160d10] dark:disabled:text-[#9c8488]"
+                        className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none disabled:bg-[#eef4fc] disabled:text-[#445978] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15] dark:disabled:bg-[#091933] dark:disabled:text-[#6f86a6]"
                       >
                         <option value="verified">Aktif (Terverifikasi)</option>
                         <option value="pending">Belum Aktivasi</option>
                       </select>
                     </label>
 
-                    <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                       No. HP / WhatsApp (opsional)
                       <input
                         type="text"
@@ -2146,11 +2146,11 @@ export function AdminView({
                         value={userFormPhone}
                         onChange={(e) => setUserFormPhone(e.target.value)}
                         placeholder="08123456789"
-                        className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                        className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                       />
                     </label>
 
-                    <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Peran / Profesi (opsional)
                       <input
                         type="text"
@@ -2158,11 +2158,11 @@ export function AdminView({
                         value={userFormRole}
                         onChange={(e) => setUserFormRole(e.target.value)}
                         placeholder="Contoh: Kreator Konten / UMKM"
-                        className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                        className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                       />
                     </label>
 
-                    <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2] sm:col-span-2">
+                    <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc] sm:col-span-2">
                       Kota / Domisili (opsional)
                       <input
                         type="text"
@@ -2170,13 +2170,13 @@ export function AdminView({
                         value={userFormCity}
                         onChange={(e) => setUserFormCity(e.target.value)}
                         placeholder="Contoh: Bandung"
-                        className="h-10 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                        className="h-10 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
                       />
                     </label>
                   </div>
 
                   {userFormError && (
-                    <p role="alert" className="rounded-lg bg-[#fff0f2] px-3 py-2 text-xs font-medium text-[#932e4c] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
+                    <p role="alert" className="rounded-lg bg-[#feecef] px-3 py-2 text-xs font-medium text-[#c8102e] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
                       {userFormError}
                     </p>
                   )}
@@ -2185,9 +2185,9 @@ export function AdminView({
                     <button
                       type="submit"
                       disabled={userFormBusy}
-                      className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#6b1420] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] disabled:opacity-60 whitespace-nowrap"
+                      className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#c8102e] px-4 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] disabled:opacity-60 whitespace-nowrap"
                     >
-                      <UserPlus className="h-4 w-4 text-[#e3bc55]" />
+                      <UserPlus className="h-4 w-4 text-[#facc15]" />
                       {userFormBusy
                         ? 'Menyimpan...'
                         : editingUserUid
@@ -2197,7 +2197,7 @@ export function AdminView({
                     <button
                       type="button"
                       onClick={closeUserForm}
-                      className="inline-flex h-10 items-center rounded-lg border border-[#eae0d0] bg-white px-4 text-xs font-bold text-[#6e5357] hover:bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:bg-[#2b151a] whitespace-nowrap"
+                      className="inline-flex h-10 items-center rounded-lg border border-[#cfe0f5] bg-white px-4 text-xs font-bold text-[#445978] hover:bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:bg-[#17315e] whitespace-nowrap"
                     >
                       Batal
                     </button>
@@ -2206,13 +2206,13 @@ export function AdminView({
               )}
 
               {/* Filter + Search Bar */}
-              <div className="grid gap-4 rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
+              <div className="grid gap-4 rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div>
-                    <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Daftar Pengguna Terverifikasi
                     </h2>
-                    <p className="mt-0.5 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                    <p className="mt-0.5 text-xs text-[#445978] dark:text-[#a3bad8]">
                       Semua akun yang sudah melewati aktivasi email, login Google, atau ditambahkan admin tercatat di sini.
                     </p>
                   </div>
@@ -2221,9 +2221,9 @@ export function AdminView({
                     <button
                       type="button"
                       onClick={openAddUserForm}
-                      className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-[#6b1420] px-3.5 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
+                      className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-[#c8102e] px-3.5 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] whitespace-nowrap"
                     >
-                      <UserPlus className="h-3.5 w-3.5 text-[#e3bc55]" />
+                      <UserPlus className="h-3.5 w-3.5 text-[#facc15]" />
                       Tambah Pengguna
                     </button>
 
@@ -2231,7 +2231,7 @@ export function AdminView({
                       type="button"
                       onClick={handleRefreshUsersList}
                       disabled={usersRefreshing}
-                      className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3 text-xs font-bold text-[#6b1420] hover:bg-[#f6ebc8] disabled:opacity-60 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a] whitespace-nowrap"
+                      className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#cfe0f5] bg-[#eef4fc] px-3 text-xs font-bold text-[#c8102e] hover:bg-[#fef08a] disabled:opacity-60 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#facc15] dark:hover:bg-[#17315e] whitespace-nowrap"
                     >
                       <RefreshCw className={`h-3.5 w-3.5 ${usersRefreshing ? 'animate-spin' : ''}`} />
                       {usersRefreshing ? 'Memuat...' : 'Muat ulang'}
@@ -2239,8 +2239,8 @@ export function AdminView({
                   </div>
                 </div>
 
-                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#eae0d0] pt-4 dark:border-[#3b2328]">
-                  <div className="flex flex-wrap items-center gap-1 rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-1 dark:border-[#3b2328] dark:bg-[#231519]">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#cfe0f5] pt-4 dark:border-[#21447a]">
+                  <div className="flex flex-wrap items-center gap-1 rounded-xl border border-[#cfe0f5] bg-[#eef4fc] p-1 dark:border-[#21447a] dark:bg-[#132b54]">
                     {(
                       [
                         { id: 'all', label: `Semua (${enrichedUsers.length})` },
@@ -2254,8 +2254,8 @@ export function AdminView({
                         onClick={() => setUserFilter(tab.id)}
                         className={`h-8 rounded-lg px-3 text-xs font-bold transition-colors whitespace-nowrap ${
                           userFilter === tab.id
-                            ? 'bg-white text-[#6b1420] shadow-xs dark:bg-[#1b1114] dark:text-[#e5bc5b]'
-                            : 'text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
+                            ? 'bg-white text-[#c8102e] shadow-xs dark:bg-[#0e2244] dark:text-[#facc15]'
+                            : 'text-[#445978] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-[#edf3fc]'
                         }`}
                       >
                         {tab.label}
@@ -2263,26 +2263,26 @@ export function AdminView({
                     ))}
                   </div>
 
-                  <div className="flex h-10 w-full items-center gap-2 rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3 focus-within:border-[#6b1420] dark:border-[#3b2328] dark:bg-[#231519] dark:focus-within:border-[#e5bc5b] sm:w-72">
-                    <Search className="h-4 w-4 shrink-0 text-[#8c7275] dark:text-[#9c8488]" />
+                  <div className="flex h-10 w-full items-center gap-2 rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3 focus-within:border-[#c8102e] dark:border-[#21447a] dark:bg-[#132b54] dark:focus-within:border-[#facc15] sm:w-72">
+                    <Search className="h-4 w-4 shrink-0 text-[#5a7191] dark:text-[#6f86a6]" />
                     <input
                       type="search"
                       value={userSearch}
                       onChange={(e) => setUserSearch(e.target.value)}
                       placeholder="Cari nama atau email..."
-                      className="w-full min-w-0 bg-transparent text-xs text-[#2d0a10] placeholder:text-[#8c7275] focus:outline-none dark:text-[#f5ece2] dark:placeholder:text-[#9c8488]"
+                      className="w-full min-w-0 bg-transparent text-xs text-[#0b1f3f] placeholder:text-[#5a7191] focus:outline-none dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6]"
                     />
                   </div>
                 </div>
 
                 {userListError && (
-                  <p role="alert" className="rounded-lg bg-[#fff0f2] px-3 py-2 text-xs font-medium text-[#932e4c] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
+                  <p role="alert" className="rounded-lg bg-[#feecef] px-3 py-2 text-xs font-medium text-[#c8102e] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
                     {userListError}
                   </p>
                 )}
 
                 {filteredUsers.length === 0 ? (
-                  <div className="rounded-xl border border-dashed border-[#eae0d0] bg-[#fbf8f3] px-5 py-10 text-center text-xs text-[#6e5357] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba]">
+                  <div className="rounded-xl border border-dashed border-[#cfe0f5] bg-[#eef4fc] px-5 py-10 text-center text-xs text-[#445978] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8]">
                     {enrichedUsers.length === 0
                       ? 'Belum ada data pengguna terverifikasi yang tersimpan di cloud.'
                       : 'Tidak ada pengguna yang cocok dengan filter atau pencarian saat ini.'}
@@ -2305,42 +2305,42 @@ export function AdminView({
                           key={u.uid}
                           className={`flex flex-col justify-between gap-3 rounded-xl border p-4 sm:flex-row sm:items-center ${
                             editingUserUid === u.uid
-                              ? 'border-[#6b1420] bg-[#f8ecee] dark:border-[#e5bc5b] dark:bg-[#2b151a]'
-                              : 'border-[#eae0d0] bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#231519]'
+                              ? 'border-[#c8102e] bg-[#fde7eb] dark:border-[#facc15] dark:bg-[#17315e]'
+                              : 'border-[#cfe0f5] bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#132b54]'
                           }`}
                         >
                           <div className="min-w-0">
                             <div className="flex flex-wrap items-center gap-2 text-xs">
-                              <span className="font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                              <span className="font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                                 {u.name}
                               </span>
-                              <span aria-hidden="true" className="text-[#8c7275] dark:text-[#9c8488]">·</span>
+                              <span aria-hidden="true" className="text-[#5a7191] dark:text-[#6f86a6]">·</span>
                               <span
                                 className={`inline-flex items-center gap-1 font-semibold ${
-                                  u.emailVerified ? 'text-[#246047] dark:text-emerald-300' : 'text-[#9a7414] dark:text-[#e5bc5b]'
+                                  u.emailVerified ? 'text-[#246047] dark:text-emerald-300' : 'text-[#8a6100] dark:text-[#facc15]'
                                 }`}
                               >
                                 <CheckCircle2 className="h-3.5 w-3.5" />
                                 {u.emailVerified ? 'Aktif' : 'Belum Aktivasi'} ({u.authProvider === 'google' ? 'Google' : 'Email'})
                               </span>
-                              <span aria-hidden="true" className="text-[#8c7275] dark:text-[#9c8488]">·</span>
+                              <span aria-hidden="true" className="text-[#5a7191] dark:text-[#6f86a6]">·</span>
                               {u.isAdminRow ? (
-                                <span className="font-bold text-[#6b1420] dark:text-[#f0b4bc]">Admin</span>
+                                <span className="font-bold text-[#c8102e] dark:text-[#f49aa8]">Admin</span>
                               ) : u.isFull ? (
-                                <span className="inline-flex items-center gap-1 font-bold text-[#9a7414] dark:text-[#e5bc5b]">
+                                <span className="inline-flex items-center gap-1 font-bold text-[#8a6100] dark:text-[#facc15]">
                                   <Crown className="h-3.5 w-3.5" />
                                   Full Akses
                                 </span>
                               ) : (
-                                <span className="font-bold text-[#6e5357] dark:text-[#cbb7ba]">Gratis</span>
+                                <span className="font-bold text-[#445978] dark:text-[#a3bad8]">Gratis</span>
                               )}
                             </div>
 
-                            <p className="mt-1 break-all text-xs font-semibold text-[#4d2c31] dark:text-[#dfd1c6]">
+                            <p className="mt-1 break-all text-xs font-semibold text-[#1e3a5f] dark:text-[#c9d9ee]">
                               {u.email}
                             </p>
 
-                            <p className="mt-1 text-[11px] text-[#6e5357] tabular-nums dark:text-[#cbb7ba]">
+                            <p className="mt-1 text-[11px] text-[#445978] tabular-nums dark:text-[#a3bad8]">
                               Daftar {joinedStr} · {u.completedLessonsCount} materi selesai
                               {u.role ? ` · ${u.role}` : ''}
                               {u.city ? ` · ${u.city}` : ''}
@@ -2355,7 +2355,7 @@ export function AdminView({
                                   type="button"
                                   disabled={isRowBusy}
                                   onClick={() => handleQuickRevokeUser(u)}
-                                  className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#eae0d0] bg-white px-3 text-xs font-bold text-[#932e4c] hover:bg-[#fff0f2] disabled:opacity-60 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-rose-300 dark:hover:bg-rose-950/50 whitespace-nowrap"
+                                  className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#cfe0f5] bg-white px-3 text-xs font-bold text-[#c8102e] hover:bg-[#feecef] disabled:opacity-60 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-rose-300 dark:hover:bg-rose-950/50 whitespace-nowrap"
                                 >
                                   {isRowBusy ? 'Memproses...' : 'Kembalikan ke Gratis'}
                                 </button>
@@ -2364,9 +2364,9 @@ export function AdminView({
                                   type="button"
                                   disabled={isRowBusy}
                                   onClick={() => handleQuickGrantUser(u)}
-                                  className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-[#6b1420] px-3 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] disabled:opacity-60 whitespace-nowrap"
+                                  className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-[#c8102e] px-3 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] disabled:opacity-60 whitespace-nowrap"
                                 >
-                                  <Crown className="h-3.5 w-3.5 text-[#e3bc55]" />
+                                  <Crown className="h-3.5 w-3.5 text-[#facc15]" />
                                   {isRowBusy ? 'Memproses...' : 'Aktifkan Full Akses'}
                                 </button>
                               ))}
@@ -2376,7 +2376,7 @@ export function AdminView({
                               disabled={isRowBusy}
                               onClick={() => openEditUserForm(u)}
                               aria-label={`Edit ${u.name}`}
-                              className="inline-flex h-9 items-center gap-1 rounded-lg border border-[#e3cc98] bg-[#fbf3e2] px-2.5 text-xs font-bold text-[#6b1420] hover:bg-[#f6ebc8] disabled:opacity-60 dark:border-[#5b4322] dark:bg-[#261b12] dark:text-[#e5bc5b] dark:hover:bg-[#332418] whitespace-nowrap"
+                              className="inline-flex h-9 items-center gap-1 rounded-lg border border-[#f4d35e] bg-[#fefce8] px-2.5 text-xs font-bold text-[#c8102e] hover:bg-[#fef08a] disabled:opacity-60 dark:border-[#6e5508] dark:bg-[#17253e] dark:text-[#facc15] dark:hover:bg-[#332418] whitespace-nowrap"
                             >
                               <Pencil className="h-3.5 w-3.5" />
                               Edit
@@ -2389,7 +2389,7 @@ export function AdminView({
                                     type="button"
                                     disabled={isRowBusy}
                                     onClick={() => handleConfirmDeleteUser(u)}
-                                    className="inline-flex h-9 items-center rounded-lg bg-[#932e4c] px-2.5 text-xs font-bold text-white hover:bg-[#771e38] disabled:opacity-60 whitespace-nowrap"
+                                    className="inline-flex h-9 items-center rounded-lg bg-[#c8102e] px-2.5 text-xs font-bold text-white hover:bg-[#771e38] disabled:opacity-60 whitespace-nowrap"
                                   >
                                     {isRowBusy ? '...' : 'Yakin hapus'}
                                   </button>
@@ -2397,7 +2397,7 @@ export function AdminView({
                                     type="button"
                                     disabled={isRowBusy}
                                     onClick={() => setConfirmDeleteUid(null)}
-                                    className="inline-flex h-9 items-center rounded-lg border border-[#eae0d0] bg-white px-2.5 text-xs font-bold text-[#6e5357] hover:bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#cbb7ba] dark:hover:bg-[#231519] whitespace-nowrap"
+                                    className="inline-flex h-9 items-center rounded-lg border border-[#cfe0f5] bg-white px-2.5 text-xs font-bold text-[#445978] hover:bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#a3bad8] dark:hover:bg-[#132b54] whitespace-nowrap"
                                   >
                                     Batal
                                   </button>
@@ -2409,7 +2409,7 @@ export function AdminView({
                                   onClick={() => setConfirmDeleteUid(u.uid)}
                                   aria-label={`Hapus ${u.name}`}
                                   title="Hapus pengguna"
-                                  className="inline-grid h-9 w-9 place-items-center rounded-lg border border-[#eae0d0] bg-white text-[#932e4c] hover:bg-[#fff0f2] disabled:opacity-60 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                                  className="inline-grid h-9 w-9 place-items-center rounded-lg border border-[#cfe0f5] bg-white text-[#c8102e] hover:bg-[#feecef] disabled:opacity-60 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-rose-300 dark:hover:bg-rose-950/50"
                                 >
                                   <Trash2 className="h-3.5 w-3.5" />
                                 </button>
@@ -2449,11 +2449,11 @@ export function AdminView({
           > = {
             baru: {
               label: 'Baru',
-              colorClass: 'text-[#6b1420] dark:text-[#e5bc5b]',
+              colorClass: 'text-[#c8102e] dark:text-[#facc15]',
             },
             dihubungi: {
               label: 'Dihubungi',
-              colorClass: 'text-[#9a7414] dark:text-amber-300',
+              colorClass: 'text-[#8a6100] dark:text-amber-300',
             },
             selesai: {
               label: 'Selesai',
@@ -2465,23 +2465,23 @@ export function AdminView({
             <div className="grid gap-6">
               {/* Summary Row */}
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-                <div className="rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
-                  <p className="text-xs font-bold text-[#6e5357] dark:text-[#cbb7ba]">
+                <div className="rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
+                  <p className="text-xs font-bold text-[#445978] dark:text-[#a3bad8]">
                     Total Konsultasi Masuk
                   </p>
-                  <p className="mt-1.5 text-2xl font-extrabold text-[#2d0a10] tabular-nums dark:text-[#f5ece2]">
+                  <p className="mt-1.5 text-2xl font-extrabold text-[#0b1f3f] tabular-nums dark:text-[#edf3fc]">
                     {consultations.length}
                   </p>
                 </div>
-                <div className="rounded-2xl border border-[#e3cc98] bg-[#fbf3e2] p-5 dark:border-[#5b4322] dark:bg-[#261b12]">
-                  <p className="text-xs font-bold text-[#9a7414] dark:text-[#e5bc5b]">
+                <div className="rounded-2xl border border-[#f4d35e] bg-[#fefce8] p-5 dark:border-[#6e5508] dark:bg-[#17253e]">
+                  <p className="text-xs font-bold text-[#8a6100] dark:text-[#facc15]">
                     Baru / Perlu Dihubungi
                   </p>
-                  <p className="mt-1.5 text-2xl font-extrabold text-[#6b1420] tabular-nums dark:text-[#f5ece2]">
+                  <p className="mt-1.5 text-2xl font-extrabold text-[#c8102e] tabular-nums dark:text-[#edf3fc]">
                     {baruCount}
                   </p>
                 </div>
-                <div className="rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
+                <div className="rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
                   <p className="text-xs font-bold text-[#246047] dark:text-emerald-300">
                     Konsultasi Selesai
                   </p>
@@ -2492,13 +2492,13 @@ export function AdminView({
               </div>
 
               {/* Filter + Search + List */}
-              <div className="grid gap-4 rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
+              <div className="grid gap-4 rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div>
-                    <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Kotak Masuk Konsultasi Beranda
                     </h2>
-                    <p className="mt-0.5 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                    <p className="mt-0.5 text-xs text-[#445978] dark:text-[#a3bad8]">
                       Setiap pengunjung yang mengisi formulir Pembuat Ringkasan Konsultasi di beranda otomatis tercatat di sini agar bisa langsung ditindaklanjuti.
                     </p>
                   </div>
@@ -2507,7 +2507,7 @@ export function AdminView({
                     type="button"
                     onClick={handleRefreshConsultationsList}
                     disabled={consultRefreshing}
-                    className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3 text-xs font-bold text-[#6b1420] hover:bg-[#f6ebc8] disabled:opacity-60 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#e5bc5b] dark:hover:bg-[#2b151a] whitespace-nowrap shrink-0"
+                    className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#cfe0f5] bg-[#eef4fc] px-3 text-xs font-bold text-[#c8102e] hover:bg-[#fef08a] disabled:opacity-60 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#facc15] dark:hover:bg-[#17315e] whitespace-nowrap shrink-0"
                   >
                     <RefreshCw
                       className={`h-3.5 w-3.5 ${consultRefreshing ? 'animate-spin' : ''}`}
@@ -2516,8 +2516,8 @@ export function AdminView({
                   </button>
                 </div>
 
-                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#eae0d0] pt-4 dark:border-[#3b2328]">
-                  <div className="flex flex-wrap items-center gap-1 rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-1 dark:border-[#3b2328] dark:bg-[#231519]">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#cfe0f5] pt-4 dark:border-[#21447a]">
+                  <div className="flex flex-wrap items-center gap-1 rounded-xl border border-[#cfe0f5] bg-[#eef4fc] p-1 dark:border-[#21447a] dark:bg-[#132b54]">
                     {(
                       [
                         { id: 'all', label: `Semua (${consultations.length})` },
@@ -2532,8 +2532,8 @@ export function AdminView({
                         onClick={() => setConsultFilter(tab.id)}
                         className={`h-8 rounded-lg px-3 text-xs font-bold transition-colors whitespace-nowrap ${
                           consultFilter === tab.id
-                            ? 'bg-white text-[#6b1420] shadow-xs dark:bg-[#1b1114] dark:text-[#e5bc5b]'
-                            : 'text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
+                            ? 'bg-white text-[#c8102e] shadow-xs dark:bg-[#0e2244] dark:text-[#facc15]'
+                            : 'text-[#445978] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-[#edf3fc]'
                         }`}
                       >
                         {tab.label}
@@ -2541,14 +2541,14 @@ export function AdminView({
                     ))}
                   </div>
 
-                  <div className="flex h-10 w-full items-center gap-2 rounded-lg border border-[#dfd2bd] bg-[#fbf8f3] px-3 focus-within:border-[#6b1420] dark:border-[#3b2328] dark:bg-[#231519] dark:focus-within:border-[#e5bc5b] sm:w-72">
-                    <Search className="h-4 w-4 shrink-0 text-[#8c7275] dark:text-[#9c8488]" />
+                  <div className="flex h-10 w-full items-center gap-2 rounded-lg border border-[#bcd1ed] bg-[#eef4fc] px-3 focus-within:border-[#c8102e] dark:border-[#21447a] dark:bg-[#132b54] dark:focus-within:border-[#facc15] sm:w-72">
+                    <Search className="h-4 w-4 shrink-0 text-[#5a7191] dark:text-[#6f86a6]" />
                     <input
                       type="search"
                       value={consultSearch}
                       onChange={(e) => setConsultSearch(e.target.value)}
                       placeholder="Cari nama, usaha, kontak, layanan..."
-                      className="w-full min-w-0 bg-transparent text-xs text-[#2d0a10] placeholder:text-[#8c7275] focus:outline-none dark:text-[#f5ece2] dark:placeholder:text-[#9c8488]"
+                      className="w-full min-w-0 bg-transparent text-xs text-[#0b1f3f] placeholder:text-[#5a7191] focus:outline-none dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6]"
                     />
                   </div>
                 </div>
@@ -2556,14 +2556,14 @@ export function AdminView({
                 {consultError && (
                   <p
                     role="alert"
-                    className="rounded-lg bg-[#fff0f2] px-3 py-2 text-xs font-medium text-[#932e4c] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
+                    className="rounded-lg bg-[#feecef] px-3 py-2 text-xs font-medium text-[#c8102e] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
                   >
                     {consultError}
                   </p>
                 )}
 
                 {filteredConsults.length === 0 ? (
-                  <div className="rounded-xl border border-dashed border-[#eae0d0] bg-[#fbf8f3] px-5 py-10 text-center text-xs text-[#6e5357] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba]">
+                  <div className="rounded-xl border border-dashed border-[#cfe0f5] bg-[#eef4fc] px-5 py-10 text-center text-xs text-[#445978] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8]">
                     {consultations.length === 0
                       ? 'Belum ada pengajuan konsultasi masuk dari formulir beranda.'
                       : 'Tidak ada data konsultasi yang cocok dengan filter atau pencarian saat ini.'}
@@ -2588,24 +2588,24 @@ export function AdminView({
                       return (
                         <article
                           key={lead.id}
-                          className="flex flex-col justify-between gap-4 rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-4 dark:border-[#3b2328] dark:bg-[#231519] lg:flex-row lg:items-start"
+                          className="flex flex-col justify-between gap-4 rounded-xl border border-[#cfe0f5] bg-[#eef4fc] p-4 dark:border-[#21447a] dark:bg-[#132b54] lg:flex-row lg:items-start"
                         >
                           <div className="min-w-0 space-y-1.5">
                             <div className="flex flex-wrap items-center gap-2 text-xs">
-                              <span className="font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                              <span className="font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                                 {lead.name}
                               </span>
                               {lead.business && (
                                 <>
-                                  <span aria-hidden="true" className="text-[#8c7275] dark:text-[#9c8488]">
+                                  <span aria-hidden="true" className="text-[#5a7191] dark:text-[#6f86a6]">
                                     ·
                                   </span>
-                                  <span className="font-semibold text-[#4d2c31] dark:text-[#dfd1c6]">
+                                  <span className="font-semibold text-[#1e3a5f] dark:text-[#c9d9ee]">
                                     {lead.business}
                                   </span>
                                 </>
                               )}
-                              <span aria-hidden="true" className="text-[#8c7275] dark:text-[#9c8488]">
+                              <span aria-hidden="true" className="text-[#5a7191] dark:text-[#6f86a6]">
                                 ·
                               </span>
                               <span className={`font-bold ${meta.colorClass}`}>
@@ -2613,16 +2613,16 @@ export function AdminView({
                               </span>
                             </div>
 
-                            <p className="break-all text-xs font-semibold text-[#6b1420] dark:text-[#e5bc5b]">
+                            <p className="break-all text-xs font-semibold text-[#c8102e] dark:text-[#facc15]">
                               {lead.contact}
                             </p>
 
-                            <p className="text-[11px] text-[#6e5357] tabular-nums dark:text-[#cbb7ba]">
+                            <p className="text-[11px] text-[#445978] tabular-nums dark:text-[#a3bad8]">
                               Masuk {createdStr} · {lead.stage || 'Umum'}
                             </p>
 
-                            <p className="text-xs text-[#4d2c31] dark:text-[#dfd1c6]">
-                              <span className="font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                            <p className="text-xs text-[#1e3a5f] dark:text-[#c9d9ee]">
+                              <span className="font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                                 Layanan:{' '}
                               </span>
                               {lead.services.length > 0
@@ -2631,7 +2631,7 @@ export function AdminView({
                             </p>
 
                             {lead.notes && (
-                              <p className="rounded-lg border border-[#eae0d0] bg-white px-3 py-2 text-xs leading-relaxed text-[#4d2c31] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#dfd1c6]">
+                              <p className="rounded-lg border border-[#cfe0f5] bg-white px-3 py-2 text-xs leading-relaxed text-[#1e3a5f] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#c9d9ee]">
                                 “{lead.notes}”
                               </p>
                             )}
@@ -2648,7 +2648,7 @@ export function AdminView({
                                   e.target.value as ConsultationStatus
                                 )
                               }
-                              className="h-9 rounded-lg border border-[#dfd2bd] bg-white px-2.5 text-xs font-bold text-[#2d0a10] focus:border-[#6b1420] focus:outline-none disabled:opacity-60 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                              className="h-9 rounded-lg border border-[#bcd1ed] bg-white px-2.5 text-xs font-bold text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none disabled:opacity-60 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                             >
                               <option value="baru">Baru</option>
                               <option value="dihubungi">Dihubungi</option>
@@ -2660,12 +2660,12 @@ export function AdminView({
                                 href={reply.href}
                                 target={reply.type === 'wa' ? '_blank' : undefined}
                                 rel={reply.type === 'wa' ? 'noopener noreferrer' : undefined}
-                                className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-[#6b1420] px-3 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] whitespace-nowrap"
+                                className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-[#c8102e] px-3 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] whitespace-nowrap"
                               >
                                 {reply.type === 'wa' ? (
-                                  <MessageCircle className="h-3.5 w-3.5 text-[#e3bc55]" />
+                                  <MessageCircle className="h-3.5 w-3.5 text-[#facc15]" />
                                 ) : (
-                                  <Mail className="h-3.5 w-3.5 text-[#e3bc55]" />
+                                  <Mail className="h-3.5 w-3.5 text-[#facc15]" />
                                 )}
                                 {reply.type === 'wa' ? 'Balas WA' : 'Balas Email'}
                               </a>
@@ -2677,7 +2677,7 @@ export function AdminView({
                                   type="button"
                                   disabled={isRowBusy}
                                   onClick={() => handleConfirmDeleteConsult(lead)}
-                                  className="inline-flex h-9 items-center rounded-lg bg-[#932e4c] px-2.5 text-xs font-bold text-white hover:bg-[#771e38] disabled:opacity-60 whitespace-nowrap"
+                                  className="inline-flex h-9 items-center rounded-lg bg-[#c8102e] px-2.5 text-xs font-bold text-white hover:bg-[#771e38] disabled:opacity-60 whitespace-nowrap"
                                 >
                                   {isRowBusy ? '...' : 'Yakin hapus'}
                                 </button>
@@ -2685,7 +2685,7 @@ export function AdminView({
                                   type="button"
                                   disabled={isRowBusy}
                                   onClick={() => setConfirmDeleteConsultId(null)}
-                                  className="inline-flex h-9 items-center rounded-lg border border-[#eae0d0] bg-white px-2.5 text-xs font-bold text-[#6e5357] hover:bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#cbb7ba] dark:hover:bg-[#231519] whitespace-nowrap"
+                                  className="inline-flex h-9 items-center rounded-lg border border-[#cfe0f5] bg-white px-2.5 text-xs font-bold text-[#445978] hover:bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#a3bad8] dark:hover:bg-[#132b54] whitespace-nowrap"
                                 >
                                   Batal
                                 </button>
@@ -2697,7 +2697,7 @@ export function AdminView({
                                 onClick={() => setConfirmDeleteConsultId(lead.id)}
                                 aria-label={`Hapus konsultasi ${lead.name}`}
                                 title="Hapus konsultasi"
-                                className="inline-grid h-9 w-9 place-items-center rounded-lg border border-[#eae0d0] bg-white text-[#932e4c] hover:bg-[#fff0f2] disabled:opacity-60 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                                className="inline-grid h-9 w-9 place-items-center rounded-lg border border-[#cfe0f5] bg-white text-[#c8102e] hover:bg-[#feecef] disabled:opacity-60 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-rose-300 dark:hover:bg-rose-950/50"
                               >
                                 <Trash2 className="h-3.5 w-3.5" />
                               </button>
@@ -2717,18 +2717,18 @@ export function AdminView({
         <div className="grid gap-8 lg:grid-cols-[1.05fr_1fr] lg:items-start">
           <form
             onSubmit={handleGrantFullAccess}
-            className="grid gap-4 rounded-2xl border border-[#eae0d0] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]"
+            className="grid gap-4 rounded-2xl border border-[#cfe0f5] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]"
           >
             <div>
-              <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+              <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Aktifkan Member Full Akses
               </h2>
-              <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="mt-1 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                 Masukkan email pembeli yang sudah menyelesaikan pembayaran di Lynk.id. Saat pembeli masuk menggunakan email tersebut (baik Google maupun Email teraktivasi), seluruh kelas dan 9 kategori Produk Digital otomatis terbuka.
               </p>
             </div>
 
-            <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+            <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
               Email Pembeli
               <input
                 type="email"
@@ -2741,11 +2741,11 @@ export function AdminView({
                   setMemberSuccess('');
                 }}
                 placeholder="pembeli@gmail.com"
-                className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
               />
             </label>
 
-            <label className="grid gap-1.5 text-xs font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+            <label className="grid gap-1.5 text-xs font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
               Catatan pesanan (opsional)
               <input
                 type="text"
@@ -2753,12 +2753,12 @@ export function AdminView({
                 value={memberNote}
                 onChange={(e) => setMemberNote(e.target.value)}
                 placeholder="Contoh: Order Lynk.id #1024 - Paket Full Akses"
-                className="h-11 rounded-lg border border-[#dfd2bd] bg-white px-3 text-sm text-[#2d0a10] placeholder:text-[#8c7275] focus:border-[#6b1420] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b]"
+                className="h-11 rounded-lg border border-[#bcd1ed] bg-white px-3 text-sm text-[#0b1f3f] placeholder:text-[#5a7191] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15]"
               />
             </label>
 
             {memberError && (
-              <p role="alert" className="rounded-lg bg-[#fff0f2] px-3 py-2 text-xs font-medium text-[#932e4c] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
+              <p role="alert" className="rounded-lg bg-[#feecef] px-3 py-2 text-xs font-medium text-[#c8102e] dark:border dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200">
                 {memberError}
               </p>
             )}
@@ -2773,19 +2773,19 @@ export function AdminView({
             <button
               type="submit"
               disabled={memberBusy}
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-[#6b1420] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#510d16] disabled:opacity-60"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-[#c8102e] px-5 text-xs font-bold text-white shadow-xs hover:bg-[#a80d26] disabled:opacity-60"
             >
-              <UserPlus className="h-4 w-4 text-[#e3bc55]" />
+              <UserPlus className="h-4 w-4 text-[#facc15]" />
               {memberBusy ? 'Mengaktifkan...' : 'Aktifkan Full Akses'}
             </button>
           </form>
 
-          <div className="grid gap-3 rounded-2xl border border-[#eae0d0] bg-white p-5 dark:border-[#3b2328] dark:bg-[#1b1114]">
-            <h3 className="text-base font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+          <div className="grid gap-3 rounded-2xl border border-[#cfe0f5] bg-white p-5 dark:border-[#21447a] dark:bg-[#0e2244]">
+            <h3 className="text-base font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
               Daftar Whitelist Full Akses ({fullAccessMembers.length})
             </h3>
             {fullAccessMembers.length === 0 ? (
-              <p className="text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                 Belum ada email pembeli yang ditambahkan. Pengguna yang mendaftar gratis tanpa email di daftar ini hanya bisa mengakses E-Course KELAS EDITING TIKTOK dan 3 kategori Produk Digital gratis.
               </p>
             ) : (
@@ -2793,18 +2793,18 @@ export function AdminView({
                 {fullAccessMembers.map((m) => (
                   <div
                     key={m.id}
-                    className="flex items-start justify-between gap-3 rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-3.5 dark:border-[#3b2328] dark:bg-[#231519]"
+                    className="flex items-start justify-between gap-3 rounded-xl border border-[#cfe0f5] bg-[#eef4fc] p-3.5 dark:border-[#21447a] dark:bg-[#132b54]"
                   >
                     <div className="min-w-0">
                       <p className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#246047] dark:text-emerald-300">
-                        <Crown className="h-3 w-3 text-[#9a7414] dark:text-[#e5bc5b]" />
+                        <Crown className="h-3 w-3 text-[#8a6100] dark:text-[#facc15]" />
                         Full Akses Aktif
                       </p>
-                      <p className="mt-0.5 truncate text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                      <p className="mt-0.5 truncate text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                         {m.email}
                       </p>
                       {m.note && (
-                        <p className="mt-0.5 text-[11px] text-[#6e5357] dark:text-[#cbb7ba]">{m.note}</p>
+                        <p className="mt-0.5 text-[11px] text-[#445978] dark:text-[#a3bad8]">{m.note}</p>
                       )}
                     </div>
                     <button
@@ -2812,7 +2812,7 @@ export function AdminView({
                       onClick={() => handleRevokeFullAccess(m)}
                       aria-label={`Cabut akses ${m.email}`}
                       title="Cabut Full Akses"
-                      className="inline-grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-[#eae0d0] bg-white text-[#932e4c] hover:bg-[#fff0f2] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-rose-300 dark:hover:bg-rose-950/50"
+                      className="inline-grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-[#cfe0f5] bg-white text-[#c8102e] hover:bg-[#feecef] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-rose-300 dark:hover:bg-rose-950/50"
                     >
                       <Trash2 className="h-3.5 w-3.5" />
                     </button>
@@ -2824,21 +2824,21 @@ export function AdminView({
         </div>
       ) : adminTab === 'export' ? (
         <div className="grid gap-6">
-          <div className="rounded-2xl border border-[#eae0d0] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]">
+          <div className="rounded-2xl border border-[#cfe0f5] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]">
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div className="max-w-2xl">
-                <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   Unduh Web 1 File HTML (Standalone)
                 </h2>
-                <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
-                  Seluruh tampilan web Mesin Digital (HTML, CSS, JavaScript, ikon, gambar, 1.420+ katalog, 427 Prompt AI, dan 68 Hook konten) dikemas menjadi 1 file HTML mandiri khusus Admin untuk backup atau dibuka langsung di browser.
+                <p className="mt-1 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
+                  Seluruh tampilan web Mesin Aset Digital (HTML, CSS, JavaScript, ikon, gambar, 1.420+ katalog, 427 Prompt AI, dan 68 Hook konten) dikemas menjadi 1 file HTML mandiri khusus Admin untuk backup atau dibuka langsung di browser.
                 </p>
               </div>
               <button
                 type="button"
                 onClick={() => void loadExportInfo()}
                 disabled={exportInfoLoading}
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3 text-xs font-bold text-[#6b1420] transition-colors hover:bg-[#f3ebde] disabled:opacity-60 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#e5bc5b] dark:hover:bg-[#2e1c21]"
+                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#cfe0f5] bg-[#eef4fc] px-3 text-xs font-bold text-[#c8102e] transition-colors hover:bg-[#f3ebde] disabled:opacity-60 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#facc15] dark:hover:bg-[#2e1c21]"
               >
                 <RefreshCw className={`h-3.5 w-3.5 ${exportInfoLoading ? 'animate-spin' : ''}`} />
                 Perbarui Info
@@ -2852,19 +2852,19 @@ export function AdminView({
             )}
 
             <div className="mt-5 grid gap-4 sm:grid-cols-3">
-              <div className="rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-4 dark:border-[#3b2328] dark:bg-[#231519]">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-[#6e5357] dark:text-[#cbb7ba]">
+              <div className="rounded-xl border border-[#cfe0f5] bg-[#eef4fc] p-4 dark:border-[#21447a] dark:bg-[#132b54]">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#445978] dark:text-[#a3bad8]">
                   Nama File
                 </p>
-                <p className="mt-1 text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2] break-all">
+                <p className="mt-1 text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc] break-all">
                   {exportInfo?.fileName ?? 'mesin-digital-web.html'}
                 </p>
               </div>
-              <div className="rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-4 dark:border-[#3b2328] dark:bg-[#231519]">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-[#6e5357] dark:text-[#cbb7ba]">
+              <div className="rounded-xl border border-[#cfe0f5] bg-[#eef4fc] p-4 dark:border-[#21447a] dark:bg-[#132b54]">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#445978] dark:text-[#a3bad8]">
                   Ukuran File
                 </p>
-                <p className="mt-1 text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                <p className="mt-1 text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   {exportInfoLoading
                     ? 'Memuat...'
                     : exportInfo?.exists
@@ -2872,11 +2872,11 @@ export function AdminView({
                       : 'Belum tersedia'}
                 </p>
               </div>
-              <div className="rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-4 dark:border-[#3b2328] dark:bg-[#231519]">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-[#6e5357] dark:text-[#cbb7ba]">
+              <div className="rounded-xl border border-[#cfe0f5] bg-[#eef4fc] p-4 dark:border-[#21447a] dark:bg-[#132b54]">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#445978] dark:text-[#a3bad8]">
                   Pembaruan Terakhir
                 </p>
-                <p className="mt-1 text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                <p className="mt-1 text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   {exportInfoLoading
                     ? 'Memuat...'
                     : exportInfo?.updatedAt
@@ -2894,18 +2894,18 @@ export function AdminView({
                 type="button"
                 disabled={exportDownloading || exportInfoLoading || !exportInfo?.exists}
                 onClick={() => void handleDownloadSingleHtml()}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-[#6b1420] px-5 text-xs font-bold text-white shadow-xs transition-colors hover:bg-[#510d16] disabled:cursor-not-allowed disabled:opacity-60"
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-[#c8102e] px-5 text-xs font-bold text-white shadow-xs transition-colors hover:bg-[#a80d26] disabled:cursor-not-allowed disabled:opacity-60"
               >
-                <Download className="h-4 w-4 text-[#e3bc55]" />
+                <Download className="h-4 w-4 text-[#facc15]" />
                 {exportDownloading ? 'Menyiapkan unduhan...' : 'Unduh 1 File HTML Web'}
               </button>
-              <span className="text-[11px] font-medium text-[#6e5357] dark:text-[#cbb7ba]">
+              <span className="text-[11px] font-medium text-[#445978] dark:text-[#a3bad8]">
                 Dilindungi akses Admin — file tidak dapat diunduh dari tautan publik.
               </span>
             </div>
 
-            <div className="mt-5 rounded-xl border border-[#e3cc98] bg-[#fbf8f3] p-4 text-xs leading-relaxed text-[#4d2c31] dark:border-[#5b4322] dark:bg-[#231a12] dark:text-[#e5d8c5]">
-              <p className="font-bold text-[#6b1420] dark:text-[#e5bc5b]">Catatan Penggunaan</p>
+            <div className="mt-5 rounded-xl border border-[#f4d35e] bg-[#eef4fc] p-4 text-xs leading-relaxed text-[#1e3a5f] dark:border-[#6e5508] dark:bg-[#231a12] dark:text-[#e5d8c5]">
+              <p className="font-bold text-[#c8102e] dark:text-[#facc15]">Catatan Penggunaan</p>
               <ul className="mt-1.5 list-disc space-y-1 pl-4">
                 <li>
                   File dapat dibuka langsung di browser (Chrome/Edge/Safari) dari komputer atau HP sebagai backup tampilan penuh.
@@ -2929,7 +2929,7 @@ export function AdminView({
               src: promoRadenaFeedImg,
               aspectClass: 'aspect-square',
               caption:
-                'Usaha UMKM Anda butuh website profil, katalog produk, atau belajar AI praktis tanpa pusing teknis?\n\nDi Radena Digital, semuanya dimulai pelan tapi pasti:\n✅ Pembuatan Website UMKM, Profil Usaha & Katalog\n✅ Akses Portal Mesin Digital (1.420+ Tools, eBook & eCourse)\n✅ Gratis Konsultasi Kebutuhan Bisnis Digital\n\nKunjungi https://mesindigital.web.id atau konsultasi via WA 0858-1139-1953.',
+                'Usaha UMKM Anda butuh website profil, katalog produk, atau belajar AI praktis tanpa pusing teknis?\n\nDi Radena Digital, semuanya dimulai pelan tapi pasti:\n✅ Pembuatan Website UMKM, Profil Usaha & Katalog\n✅ Akses Portal Mesin Aset Digital (1.420+ Tools, eBook & eCourse)\n✅ Gratis Konsultasi Kebutuhan Bisnis Digital\n\nKunjungi https://mesindigital.web.id atau konsultasi via WA 0858-1139-1953.',
             },
             {
               id: 'radena-story-9x16',
@@ -2939,7 +2939,7 @@ export function AdminView({
               src: promoRadenaStoryImg,
               aspectClass: 'aspect-[9/16] max-h-[420px] mx-auto',
               caption:
-                'Bangun Bisnis Digital, Pelan Tapi Pasti bersama Radena Digital & Mesin Digital!\n\n1. Jasa Website & Branding UMKM\n2. Belajar AI & Editing Praktis\n3. 1.420+ Tools, eBook & Aset Digital Siap Pakai\n\nCoba gratis sekarang di https://mesindigital.web.id atau chat WA 0858-1139-1953.',
+                'Bangun Bisnis Digital, Pelan Tapi Pasti bersama Radena Digital & Mesin Aset Digital!\n\n1. Jasa Website & Branding UMKM\n2. Belajar AI & Editing Praktis\n3. 1.420+ Tools, eBook & Aset Digital Siap Pakai\n\nCoba gratis sekarang di https://mesindigital.web.id atau chat WA 0858-1139-1953.',
             },
             {
               id: 'radena-banner-16x9',
@@ -2959,7 +2959,7 @@ export function AdminView({
               src: promoFeedImg,
               aspectClass: 'aspect-square',
               caption:
-                'Masih cari tools, eCourse, dan aset digital secara terpisah? Sekarang semua sudah rapi di 1 portal: Mesin Digital!\n\n✅ Daftar GRATIS (aktivasi email): langsung dapat akses E-Course Editing TikTok + 3 kategori (Direktori AI, Portofolio, Affiliate & Referensi).\n👑 Upgrade FULL AKSES: buka 3.423+ koleksi (14 Tools Web, 24 eBook, 660 eCourse, 1.576 Aset Digital & Bonus).\n\nCoba gratis sekarang di: https://mesindigital.web.id',
+                'Masih cari tools, eCourse, dan aset digital secara terpisah? Sekarang semua sudah rapi di 1 portal: Mesin Aset Digital!\n\n✅ Daftar GRATIS (aktivasi email): langsung dapat akses E-Course Editing TikTok + 3 kategori (Direktori AI, Portofolio, Affiliate & Referensi).\n👑 Upgrade FULL AKSES: buka 3.423+ koleksi (14 Tools Web, 24 eBook, 660 eCourse, 1.576 Aset Digital & Bonus).\n\nCoba gratis sekarang di: https://mesindigital.web.id',
             },
             {
               id: 'story-9x16',
@@ -2969,7 +2969,7 @@ export function AdminView({
               src: promoStoryImg,
               aspectClass: 'aspect-[9/16] max-h-[420px] mx-auto',
               caption:
-                'Buat kamu yang lagi bangun bisnis atau konten digital, coba dulu paket GRATIS di Mesin Digital (cukup aktivasi email): langsung kebuka E-Course Editing TikTok + Direktori AI & Portofolio!\n\nMau buka semua 3.423+ produk & eCourse? Tinggal upgrade ke Full Akses.\nCek langsung di: https://mesindigital.web.id',
+                'Buat kamu yang lagi bangun bisnis atau konten digital, coba dulu paket GRATIS di Mesin Aset Digital (cukup aktivasi email): langsung kebuka E-Course Editing TikTok + Direktori AI & Portofolio!\n\nMau buka semua 3.423+ produk & eCourse? Tinggal upgrade ke Full Akses.\nCek langsung di: https://mesindigital.web.id',
             },
             {
               id: 'banner-16x9',
@@ -3015,11 +3015,11 @@ export function AdminView({
 
           return (
             <div className="grid gap-6">
-              <div className="rounded-2xl border border-[#eae0d0] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]">
-                <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+              <div className="rounded-2xl border border-[#cfe0f5] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]">
+                <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   Materi Promosi Media Sosial
                 </h2>
-                <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="mt-1 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                   Unduh gambar promosi siap pakai di bawah ini untuk dibagikan di Instagram, TikTok, Status WhatsApp, Facebook, atau banner website. Kamu juga bisa langsung menyalin caption-nya.
                 </p>
 
@@ -3029,34 +3029,34 @@ export function AdminView({
                     return (
                       <article
                         key={asset.id}
-                        className="flex flex-col gap-3.5 rounded-2xl border border-[#eae0d0] bg-[#fbf8f3] p-4 dark:border-[#3b2328] dark:bg-[#231519]"
+                        className="flex flex-col gap-3.5 rounded-2xl border border-[#cfe0f5] bg-[#eef4fc] p-4 dark:border-[#21447a] dark:bg-[#132b54]"
                       >
                         <div>
-                          <p className="text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                          <p className="text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                             {asset.label}
                           </p>
-                          <p className="text-[11px] font-medium text-[#6e5357] dark:text-[#cbb7ba]">
+                          <p className="text-[11px] font-medium text-[#445978] dark:text-[#a3bad8]">
                             {asset.channels}
                           </p>
                         </div>
 
-                        <div className="overflow-hidden rounded-xl border border-[#eae0d0] bg-[#2d0a10] p-2 dark:border-[#3b2328]">
+                        <div className="overflow-hidden rounded-xl border border-[#cfe0f5] bg-[#0b1f3f] p-2 dark:border-[#21447a]">
                           <img
                             ref={(el) => {
                               promoImgRefs.current[asset.id] = el;
                             }}
                             src={asset.src}
-                            alt={`Gambar promosi ${asset.label} Mesin Digital`}
+                            alt={`Gambar promosi ${asset.label} Mesin Aset Digital`}
                             referrerPolicy="no-referrer"
                             className={`w-full rounded-lg object-contain ${asset.aspectClass}`}
                           />
                         </div>
 
-                        <div className="rounded-xl border border-[#eae0d0] bg-white p-3 dark:border-[#3b2328] dark:bg-[#1b1114]">
-                          <p className="text-[11px] font-bold text-[#9a7414] dark:text-[#e5bc5b]">
+                        <div className="rounded-xl border border-[#cfe0f5] bg-white p-3 dark:border-[#21447a] dark:bg-[#0e2244]">
+                          <p className="text-[11px] font-bold text-[#8a6100] dark:text-[#facc15]">
                             Saran Caption
                           </p>
-                          <p className="mt-1 whitespace-pre-line text-[11px] leading-relaxed text-[#4d2c31] line-clamp-5 dark:text-[#dfd1c6]">
+                          <p className="mt-1 whitespace-pre-line text-[11px] leading-relaxed text-[#1e3a5f] line-clamp-5 dark:text-[#c9d9ee]">
                             {asset.caption}
                           </p>
                         </div>
@@ -3066,16 +3066,16 @@ export function AdminView({
                             type="button"
                             disabled={isDownloading}
                             onClick={() => handleDownloadPromo(asset)}
-                            className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg bg-[#6b1420] px-3 text-xs font-bold text-white shadow-xs transition-colors hover:bg-[#510d16] disabled:opacity-60 whitespace-nowrap"
+                            className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg bg-[#c8102e] px-3 text-xs font-bold text-white shadow-xs transition-colors hover:bg-[#a80d26] disabled:opacity-60 whitespace-nowrap"
                           >
-                            <Download className="h-3.5 w-3.5 text-[#e3bc55]" />
+                            <Download className="h-3.5 w-3.5 text-[#facc15]" />
                             {isDownloading ? 'Mengunduh...' : 'Unduh Gambar'}
                           </button>
 
                           <button
                             type="button"
                             onClick={() => handleCopyCaption(asset.id, asset.caption)}
-                            className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg border border-[#e3cc98] bg-white px-3 text-xs font-bold text-[#6b1420] transition-colors hover:bg-[#fbf3e2] dark:border-[#5b4322] dark:bg-[#1b1114] dark:text-[#e5bc5b] dark:hover:bg-[#261b12] whitespace-nowrap"
+                            className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg border border-[#f4d35e] bg-white px-3 text-xs font-bold text-[#c8102e] transition-colors hover:bg-[#fefce8] dark:border-[#6e5508] dark:bg-[#0e2244] dark:text-[#facc15] dark:hover:bg-[#17253e] whitespace-nowrap"
                           >
                             {copiedPromoId === asset.id ? (
                               <>

@@ -220,17 +220,13 @@ export function PromptsView({
 
   return (
     <div className="grid gap-5">
-      {/* Maroon & Gold Hero Banner */}
+      {/* Solid Cyclops Blue Hero Banner */}
       <section
         aria-labelledby="prompt-hero-title"
-        className="relative overflow-hidden rounded-[18px] border border-[#6e1b22] bg-[#570d14] px-4 py-4 text-white shadow-sm sm:px-8 sm:py-6"
-        style={{
-          backgroundImage:
-            'radial-gradient(circle at 88% 18%, rgba(214, 132, 46, 0.36) 0%, rgba(114, 22, 29, 0.28) 44%, rgba(68, 8, 14, 0.96) 85%)',
-        }}
+        className="relative overflow-hidden rounded-[18px] border border-[#16448c] bg-[#0b2e66] px-4 py-4 text-white shadow-sm sm:px-8 sm:py-6"
       >
         <div className="relative z-10 max-w-4xl">
-          <p className="text-[11px] font-bold tracking-[0.14em] text-[#e5bc5b] uppercase">
+          <p className="text-[11px] font-bold tracking-[0.14em] text-[#facc15] uppercase">
             Kurasi Role-Prompt Siap Pakai
           </p>
 
@@ -238,10 +234,10 @@ export function PromptsView({
             id="prompt-hero-title"
             className="font-display-serif mt-2 text-2xl font-bold leading-[1.12] tracking-tight text-white sm:text-3xl lg:text-[36px]"
           >
-            Pustaka Prompt <span className="text-[#e5bc5b]">UMKM &amp; Kreator.</span>
+            Pustaka Prompt <span className="text-[#facc15]">UMKM &amp; Kreator.</span>
           </h1>
 
-          <p className="mt-2 max-w-2xl text-xs leading-relaxed text-[#f2e5d8]/90 sm:text-[13px]">
+          <p className="mt-2 max-w-2xl text-xs leading-relaxed text-[#e2ecfa]/90 sm:text-[13px]">
             <span className="font-bold text-white tabular-nums">
               {CURATED_PROMPTS.length}
             </span>{' '}
@@ -251,26 +247,26 @@ export function PromptsView({
           <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
             <div className="flex flex-wrap items-center gap-6 sm:gap-9">
               <div>
-                <p className="font-display-serif text-xl font-bold leading-none text-[#e5bc5b] tabular-nums sm:text-[24px]">
+                <p className="font-display-serif text-xl font-bold leading-none text-[#facc15] tabular-nums sm:text-[24px]">
                   {CURATED_PROMPTS.length}
                 </p>
-                <p className="mt-1 text-[10.5px] font-medium text-[#f2e5d8]/80">
+                <p className="mt-1 text-[10.5px] font-medium text-[#e2ecfa]/80">
                   Prompt Pilihan
                 </p>
               </div>
               <div>
-                <p className="font-display-serif text-xl font-bold leading-none text-[#e5bc5b] tabular-nums sm:text-[24px]">
+                <p className="font-display-serif text-xl font-bold leading-none text-[#facc15] tabular-nums sm:text-[24px]">
                   {PROMPT_CATEGORIES.length - 1}
                 </p>
-                <p className="mt-1 text-[10.5px] font-medium text-[#f2e5d8]/80">
+                <p className="mt-1 text-[10.5px] font-medium text-[#e2ecfa]/80">
                   Bidang Produktif
                 </p>
               </div>
               <div>
-                <p className="font-display-serif text-xl font-bold leading-none text-[#e5bc5b] tabular-nums sm:text-[24px]">
+                <p className="font-display-serif text-xl font-bold leading-none text-[#facc15] tabular-nums sm:text-[24px]">
                   {favoriteIds.size}
                 </p>
-                <p className="mt-1 text-[10.5px] font-medium text-[#f2e5d8]/80">
+                <p className="mt-1 text-[10.5px] font-medium text-[#e2ecfa]/80">
                   Favoritmu
                 </p>
               </div>
@@ -282,7 +278,7 @@ export function PromptsView({
                 onClick={() =>
                   listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
                 }
-                className="inline-flex h-10 items-center gap-1.5 rounded-full bg-[#e5bc5b] px-4 text-xs font-extrabold text-[#2d0a10] shadow-xs transition-colors duration-150 hover:bg-[#d8ab43] whitespace-nowrap shrink-0"
+                className="inline-flex h-10 items-center gap-1.5 rounded-full bg-[#facc15] px-4 text-xs font-extrabold text-[#0b1f3f] shadow-xs transition-colors duration-150 hover:bg-[#eab308] whitespace-nowrap shrink-0"
               >
                 Jelajahi prompt
                 <ArrowDown className="h-3.5 w-3.5" />
@@ -290,9 +286,9 @@ export function PromptsView({
               <a
                 href="/assets/aistudio/Pustaka_Prompt_UMKM_Lengkap_id.csv"
                 download="Pustaka_Prompt_UMKM_Lengkap_id.csv"
-                className="inline-flex h-10 items-center gap-1.5 rounded-full border border-[#e5bc5b]/45 bg-white/10 px-4 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
+                className="inline-flex h-10 items-center gap-1.5 rounded-full border border-[#facc15]/45 bg-white/10 px-4 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
               >
-                <Download className="h-3.5 w-3.5 text-[#e5bc5b]" />
+                <Download className="h-3.5 w-3.5 text-[#facc15]" />
                 Unduh CSV
               </a>
             </div>
@@ -306,7 +302,7 @@ export function PromptsView({
           <div>
             <h2
               id="prompt-list-heading"
-              className="font-display-serif text-2xl font-bold tracking-tight text-[#2d0a10] dark:text-[#f5ece2] sm:text-[26px]"
+              className="font-display-serif text-2xl font-bold tracking-tight text-[#0b1f3f] dark:text-[#edf3fc] sm:text-[26px]"
             >
               {favoritesOnly
                 ? 'Prompt Favoritmu'
@@ -314,9 +310,9 @@ export function PromptsView({
                   ? 'Semua Koleksi Prompt'
                   : selectedCategory}
             </h2>
-            <p className="mt-1 text-xs text-[#6e5357] dark:text-[#cbb7ba] sm:text-[13px]">
+            <p className="mt-1 text-xs text-[#445978] dark:text-[#a3bad8] sm:text-[13px]">
               Menampilkan{' '}
-              <span className="font-bold text-[#2d0a10] tabular-nums dark:text-[#f5ece2]">
+              <span className="font-bold text-[#0b1f3f] tabular-nums dark:text-[#edf3fc]">
                 {filteredPrompts.length}
               </span>{' '}
               dari {CURATED_PROMPTS.length} prompt terkurasi.
@@ -324,22 +320,22 @@ export function PromptsView({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="relative flex h-10 w-full min-w-0 items-center rounded-full border border-[#e6dbc8] bg-white px-3.5 sm:w-auto sm:min-w-[220px] sm:flex-initial dark:border-[#3b2328] dark:bg-[#1b1114]">
-              <Search className="h-3.5 w-3.5 shrink-0 text-[#6e5357] dark:text-[#cbb7ba]" />
+            <div className="relative flex h-10 w-full min-w-0 items-center rounded-full border border-[#c6d9f1] bg-white px-3.5 sm:w-auto sm:min-w-[220px] sm:flex-initial dark:border-[#21447a] dark:bg-[#0e2244]">
+              <Search className="h-3.5 w-3.5 shrink-0 text-[#445978] dark:text-[#a3bad8]" />
               <input
                 type="search"
                 value={query}
                 onChange={(e) => onQueryChange(e.target.value)}
                 placeholder="Cari peran atau topik prompt..."
                 aria-label="Cari peran atau topik prompt"
-                className="w-full min-w-0 bg-transparent pl-2 text-xs text-[#2d0a10] placeholder:text-[#6e5357]/70 focus:outline-none dark:text-[#f5ece2] dark:placeholder:text-[#cbb7ba]/60 [&::-webkit-search-cancel-button]:hidden"
+                className="w-full min-w-0 bg-transparent pl-2 text-xs text-[#0b1f3f] placeholder:text-[#445978]/70 focus:outline-none dark:text-[#edf3fc] dark:placeholder:text-[#a3bad8]/60 [&::-webkit-search-cancel-button]:hidden"
               />
               {query && (
                 <button
                   type="button"
                   onClick={() => onQueryChange('')}
                   aria-label="Hapus pencarian prompt"
-                  className="text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-white"
+                  className="text-[#445978] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-white"
                 >
                   <X className="h-3.5 w-3.5" />
                 </button>
@@ -350,7 +346,7 @@ export function PromptsView({
             <div
               role="group"
               aria-label="Pilih bahasa prompt"
-              className="flex h-10 items-center rounded-full border border-[#e6dbc8] bg-white p-1 dark:border-[#3b2328] dark:bg-[#1b1114]"
+              className="flex h-10 items-center rounded-full border border-[#c6d9f1] bg-white p-1 dark:border-[#21447a] dark:bg-[#0e2244]"
             >
               <button
                 type="button"
@@ -358,8 +354,8 @@ export function PromptsView({
                 onClick={() => setLang('id')}
                 className={`h-8 rounded-full px-3 text-xs font-bold transition-colors whitespace-nowrap shrink-0 ${
                   lang === 'id'
-                    ? 'bg-[#570d14] text-[#e5bc5b]'
-                    : 'text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
+                    ? 'bg-[#c8102e] text-[#facc15]'
+                    : 'text-[#445978] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-[#edf3fc]'
                 }`}
               >
                 Indonesia
@@ -370,8 +366,8 @@ export function PromptsView({
                 onClick={() => setLang('en')}
                 className={`h-8 rounded-full px-3 text-xs font-bold transition-colors whitespace-nowrap shrink-0 ${
                   lang === 'en'
-                    ? 'bg-[#570d14] text-[#e5bc5b]'
-                    : 'text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-[#f5ece2]'
+                    ? 'bg-[#c8102e] text-[#facc15]'
+                    : 'text-[#445978] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-[#edf3fc]'
                 }`}
               >
                 English
@@ -384,13 +380,13 @@ export function PromptsView({
               onClick={() => setFavoritesOnly((prev) => !prev)}
               className={`inline-flex h-10 items-center gap-1.5 rounded-full border px-4 text-xs font-bold transition-colors whitespace-nowrap shrink-0 ${
                 favoritesOnly
-                  ? 'border-[#570d14] bg-[#570d14] text-[#e5bc5b] dark:border-[#e5bc5b]/40'
-                  : 'border-[#e6dbc8] bg-white text-[#2d0a10] hover:border-[#d4be96] hover:bg-[#fbf3dc] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:hover:border-[#5b4322]'
+                  ? 'border-[#c8102e] bg-[#c8102e] text-[#facc15] dark:border-[#facc15]/40'
+                  : 'border-[#c6d9f1] bg-white text-[#0b1f3f] hover:border-[#e6c656] hover:bg-[#fef9c3] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:hover:border-[#6e5508]'
               }`}
             >
               <Heart
                 className={`h-3.5 w-3.5 ${
-                  favoritesOnly ? 'fill-current' : 'text-[#570d14] dark:text-[#e5bc5b]'
+                  favoritesOnly ? 'fill-current' : 'text-[#c8102e] dark:text-[#facc15]'
                 }`}
               />
               Favorit
@@ -421,8 +417,8 @@ export function PromptsView({
                 onClick={() => setSelectedCategory(cat)}
                 className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-3.5 text-xs font-bold transition-colors whitespace-nowrap shrink-0 ${
                   isSelected
-                    ? 'border-[#570d14] bg-[#570d14] text-[#e5bc5b] dark:border-[#e5bc5b]/50'
-                    : 'border-[#e6dbc8] bg-white text-[#2d0a10] hover:border-[#d4be96] hover:bg-[#fbf3dc] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:hover:border-[#5b4322] dark:hover:bg-[#261b12]'
+                    ? 'border-[#c8102e] bg-[#c8102e] text-[#facc15] dark:border-[#facc15]/50'
+                    : 'border-[#c6d9f1] bg-white text-[#0b1f3f] hover:border-[#e6c656] hover:bg-[#fef9c3] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:hover:border-[#6e5508] dark:hover:bg-[#17253e]'
                 }`}
               >
                 <span>{cat}</span>
@@ -446,24 +442,24 @@ export function PromptsView({
               return (
                 <article
                   key={item.id}
-                  className="flex flex-col rounded-2xl border border-[#e6dbc8] bg-white p-5 transition-colors duration-150 hover:border-[#d4be96] dark:border-[#3b2328] dark:bg-[#1b1114] dark:hover:border-[#5b4322]"
+                  className="flex flex-col rounded-2xl border border-[#c6d9f1] bg-white p-5 transition-colors duration-150 hover:border-[#e6c656] dark:border-[#21447a] dark:bg-[#0e2244] dark:hover:border-[#6e5508]"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
-                      <p className="text-[11px] font-semibold text-[#9a7414] dark:text-[#e5bc5b]">
+                      <p className="text-[11px] font-semibold text-[#8a6100] dark:text-[#facc15]">
                         <span>{item.category}</span>
-                        <span aria-hidden="true" className="mx-1.5 text-[#cbb7ba]">
+                        <span aria-hidden="true" className="mx-1.5 text-[#a3bad8]">
                           ·
                         </span>
-                        <span className="font-mono-code tabular-nums text-[#6e5357] dark:text-[#cbb7ba]">
+                        <span className="font-mono-code tabular-nums text-[#445978] dark:text-[#a3bad8]">
                           #{item.sourceRow}
                         </span>
                       </p>
-                      <h3 className="font-display-serif mt-1 text-[17px] font-bold leading-snug text-[#2d0a10] dark:text-[#f5ece2]">
+                      <h3 className="font-display-serif mt-1 text-[17px] font-bold leading-snug text-[#0b1f3f] dark:text-[#edf3fc]">
                         <button
                           type="button"
                           onClick={() => setActivePrompt(item)}
-                          className="text-left transition-colors hover:text-[#570d14] dark:hover:text-[#e5bc5b]"
+                          className="text-left transition-colors hover:text-[#c8102e] dark:hover:text-[#facc15]"
                         >
                           {displayTitle}
                         </button>
@@ -481,19 +477,19 @@ export function PromptsView({
                       }
                       className={`inline-grid h-9 w-9 shrink-0 place-items-center rounded-full border transition-colors ${
                         isFav
-                          ? 'border-[#570d14] bg-[#570d14] text-[#e5bc5b]'
-                          : 'border-[#e6dbc8] bg-[#fbf7ec] text-[#6e5357] hover:text-[#570d14] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:text-[#e5bc5b]'
+                          ? 'border-[#c8102e] bg-[#c8102e] text-[#facc15]'
+                          : 'border-[#c6d9f1] bg-[#f3f7fd] text-[#445978] hover:text-[#c8102e] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:text-[#facc15]'
                       }`}
                     >
                       <Heart className={`h-4 w-4 ${isFav ? 'fill-current' : ''}`} />
                     </button>
                   </div>
 
-                  <p className="mt-2 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                  <p className="mt-2 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                     {item.summaryId}
                   </p>
 
-                  <div className="mt-3.5 rounded-xl bg-[#fbf7ec] p-3.5 text-xs leading-relaxed text-[#4d2c31] dark:bg-[#231519] dark:text-[#dfd1c6]">
+                  <div className="mt-3.5 rounded-xl bg-[#f3f7fd] p-3.5 text-xs leading-relaxed text-[#1e3a5f] dark:bg-[#132b54] dark:text-[#c9d9ee]">
                     <p className="line-clamp-3">{displayPrompt}</p>
                   </div>
 
@@ -501,16 +497,16 @@ export function PromptsView({
                     <button
                       type="button"
                       onClick={() => setActivePrompt(item)}
-                      className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#e6dbc8] bg-white px-3.5 text-xs font-bold text-[#2d0a10] transition-colors hover:border-[#d4be96] hover:bg-[#fbf3dc] whitespace-nowrap shrink-0 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:hover:border-[#5b4322] dark:hover:bg-[#261b12]"
+                      className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#c6d9f1] bg-white px-3.5 text-xs font-bold text-[#0b1f3f] transition-colors hover:border-[#e6c656] hover:bg-[#fef9c3] whitespace-nowrap shrink-0 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:hover:border-[#6e5508] dark:hover:bg-[#17253e]"
                     >
-                      <SlidersHorizontal className="h-3.5 w-3.5 text-[#9a7414] dark:text-[#e5bc5b]" />
+                      <SlidersHorizontal className="h-3.5 w-3.5 text-[#8a6100] dark:text-[#facc15]" />
                       Sesuaikan
                     </button>
 
                     <button
                       type="button"
                       onClick={() => handleCopyText(item.id, displayPrompt)}
-                      className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#570d14] px-4 text-xs font-bold text-[#e5bc5b] transition-colors hover:bg-[#42080e] whitespace-nowrap shrink-0"
+                      className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#c8102e] px-4 text-xs font-bold text-[#facc15] transition-colors hover:bg-[#9e0b22] whitespace-nowrap shrink-0"
                     >
                       {isCopied ? (
                         <Check className="h-3.5 w-3.5" />
@@ -525,14 +521,14 @@ export function PromptsView({
             })}
           </div>
         ) : (
-          <div className="grid justify-items-center gap-2.5 rounded-2xl border border-[#e6dbc8] bg-white px-6 py-12 text-center dark:border-[#3b2328] dark:bg-[#1b1114]">
-            <SearchX className="h-7 w-7 text-[#570d14] dark:text-[#e5bc5b]" />
-            <h3 className="font-display-serif text-lg font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+          <div className="grid justify-items-center gap-2.5 rounded-2xl border border-[#c6d9f1] bg-white px-6 py-12 text-center dark:border-[#21447a] dark:bg-[#0e2244]">
+            <SearchX className="h-7 w-7 text-[#c8102e] dark:text-[#facc15]" />
+            <h3 className="font-display-serif text-lg font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
               {favoritesOnly
                 ? 'Belum ada prompt favorit'
                 : 'Prompt tidak ditemukan'}
             </h3>
-            <p className="max-w-sm text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+            <p className="max-w-sm text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
               {favoritesOnly
                 ? 'Klik tombol hati pada kartu prompt untuk menyimpannya di daftar favorit.'
                 : 'Coba kata kunci lain atau tampilkan semua kategori prompt.'}
@@ -544,7 +540,7 @@ export function PromptsView({
                 setSelectedCategory('Semua');
                 onQueryChange('');
               }}
-              className="mt-2 inline-flex h-10 items-center justify-center rounded-full border border-[#e5ced2] bg-white px-5 text-xs font-bold text-[#570d14] hover:bg-[#fbf3dc] dark:border-[#4b272e] dark:bg-[#231519] dark:text-[#e5bc5b]"
+              className="mt-2 inline-flex h-10 items-center justify-center rounded-full border border-[#d4e2f4] bg-white px-5 text-xs font-bold text-[#c8102e] hover:bg-[#fef9c3] dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#facc15]"
             >
               Reset filter
             </button>
@@ -564,7 +560,7 @@ export function PromptsView({
                 listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
               }}
               aria-label="Halaman sebelumnya"
-              className="inline-grid h-10 w-10 place-items-center rounded-full border border-[#e6dbc8] bg-white text-[#2d0a10] transition-colors hover:border-[#d4be96] disabled:opacity-40 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:hover:border-[#5b4322]"
+              className="inline-grid h-10 w-10 place-items-center rounded-full border border-[#c6d9f1] bg-white text-[#0b1f3f] transition-colors hover:border-[#e6c656] disabled:opacity-40 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:hover:border-[#6e5508]"
             >
               <ChevronLeft className="h-4 w-4" />
             </button>
@@ -573,7 +569,7 @@ export function PromptsView({
               num === 'ellipsis' ? (
                 <span
                   key={`pe-${idx}`}
-                  className="px-2 text-xs font-semibold text-[#6e5357] dark:text-[#cbb7ba]"
+                  className="px-2 text-xs font-semibold text-[#445978] dark:text-[#a3bad8]"
                 >
                   …
                 </span>
@@ -588,8 +584,8 @@ export function PromptsView({
                   }}
                   className={`inline-grid h-10 min-w-[40px] place-items-center rounded-full border px-2 text-xs font-bold tabular-nums transition-colors ${
                     num === safePage
-                      ? 'border-[#570d14] bg-[#570d14] text-[#e5bc5b] dark:border-[#e5bc5b]/40'
-                      : 'border-[#e6dbc8] bg-white text-[#2d0a10] hover:border-[#d4be96] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:hover:border-[#5b4322]'
+                      ? 'border-[#c8102e] bg-[#c8102e] text-[#facc15] dark:border-[#facc15]/40'
+                      : 'border-[#c6d9f1] bg-white text-[#0b1f3f] hover:border-[#e6c656] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:hover:border-[#6e5508]'
                   }`}
                 >
                   {num}
@@ -605,7 +601,7 @@ export function PromptsView({
                 listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
               }}
               aria-label="Halaman berikutnya"
-              className="inline-grid h-10 w-10 place-items-center rounded-full border border-[#e6dbc8] bg-white text-[#2d0a10] transition-colors hover:border-[#d4be96] disabled:opacity-40 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2] dark:hover:border-[#5b4322]"
+              className="inline-grid h-10 w-10 place-items-center rounded-full border border-[#c6d9f1] bg-white text-[#0b1f3f] transition-colors hover:border-[#e6c656] disabled:opacity-40 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc] dark:hover:border-[#6e5508]"
             >
               <ChevronRight className="h-4 w-4" />
             </button>
@@ -614,19 +610,19 @@ export function PromptsView({
       </section>
 
       {/* Cross-link to AI Tools Directory */}
-      <section className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#e3cc98] bg-[#fbf3dc] p-5 sm:flex-row sm:items-center dark:border-[#5b4322] dark:bg-[#261b12]">
+      <section className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#f4d35e] bg-[#fef9c3] p-5 sm:flex-row sm:items-center dark:border-[#6e5508] dark:bg-[#17253e]">
         <div>
-          <h3 className="font-display-serif text-base font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+          <h3 className="font-display-serif text-base font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
             Butuh alat AI untuk menjalankan prompt ini?
           </h3>
-          <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+          <p className="mt-1 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
             Jelajahi ribuan pilihan AI gratis di Direktori AI yang siap dipadukan dengan pustaka prompt ini.
           </p>
         </div>
         <button
           type="button"
           onClick={onNavigateProducts}
-          className="inline-flex h-10 items-center gap-2 rounded-full bg-[#570d14] px-5 text-xs font-extrabold text-[#e5bc5b] transition-colors duration-150 hover:bg-[#42080e] whitespace-nowrap shrink-0"
+          className="inline-flex h-10 items-center gap-2 rounded-full bg-[#c8102e] px-5 text-xs font-extrabold text-[#facc15] transition-colors duration-150 hover:bg-[#9e0b22] whitespace-nowrap shrink-0"
         >
           Buka Direktori AI
         </button>
@@ -641,21 +637,21 @@ export function PromptsView({
           onClick={(e) => {
             if (e.target === e.currentTarget) setActivePrompt(null);
           }}
-          className="fixed inset-0 z-50 flex items-end justify-center bg-[#1f060a]/65 p-0 backdrop-blur-xs sm:items-center sm:p-4"
+          className="fixed inset-0 z-50 flex items-end justify-center bg-[#05142d]/65 p-0 backdrop-blur-xs sm:items-center sm:p-4"
         >
-          <div className="max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-[24px] border border-[#e6dbc8] bg-white p-4 pb-[calc(16px+env(safe-area-inset-bottom))] shadow-xl sm:rounded-2xl sm:p-6 dark:border-[#3b2328] dark:bg-[#1b1114]">
+          <div className="max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-[24px] border border-[#c6d9f1] bg-white p-4 pb-[calc(16px+env(safe-area-inset-bottom))] shadow-xl sm:rounded-2xl sm:p-6 dark:border-[#21447a] dark:bg-[#0e2244]">
             <div className="flex items-start justify-between gap-4">
               <div>
-                <p className="text-xs font-semibold text-[#9a7414] dark:text-[#e5bc5b]">
+                <p className="text-xs font-semibold text-[#8a6100] dark:text-[#facc15]">
                   {activePrompt.category} · #{activePrompt.sourceRow}
                 </p>
                 <h3
                   id="prompt-modal-title"
-                  className="font-display-serif mt-1 text-xl font-bold text-[#2d0a10] dark:text-[#f5ece2]"
+                  className="font-display-serif mt-1 text-xl font-bold text-[#0b1f3f] dark:text-[#edf3fc]"
                 >
                   {modalLang === 'id' ? activePrompt.titleId : activePrompt.titleEn}
                 </h3>
-                <p className="mt-1 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="mt-1 text-xs text-[#445978] dark:text-[#a3bad8]">
                   {activePrompt.summaryId}
                 </p>
               </div>
@@ -663,24 +659,24 @@ export function PromptsView({
                 type="button"
                 onClick={() => setActivePrompt(null)}
                 aria-label="Tutup jendela prompt"
-                className="inline-grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#e6dbc8] text-[#6e5357] hover:text-[#2d0a10] dark:border-[#3b2328] dark:text-[#cbb7ba] dark:hover:text-white"
+                className="inline-grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#c6d9f1] text-[#445978] hover:text-[#0b1f3f] dark:border-[#21447a] dark:text-[#a3bad8] dark:hover:text-white"
               >
                 <X className="h-4 w-4" />
               </button>
             </div>
 
-            <div className="mt-4 flex items-center justify-between gap-3 border-b border-[#e6dbc8] pb-3 dark:border-[#3b2328]">
-              <span className="text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+            <div className="mt-4 flex items-center justify-between gap-3 border-b border-[#c6d9f1] pb-3 dark:border-[#21447a]">
+              <span className="text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                 Bahasa Prompt
               </span>
-              <div className="flex items-center rounded-full border border-[#e6dbc8] bg-[#fbf7ec] p-0.5 dark:border-[#3b2328] dark:bg-[#231519]">
+              <div className="flex items-center rounded-full border border-[#c6d9f1] bg-[#f3f7fd] p-0.5 dark:border-[#21447a] dark:bg-[#132b54]">
                 <button
                   type="button"
                   onClick={() => setModalLang('id')}
                   className={`h-8 rounded-full px-3 text-xs font-bold transition-colors ${
                     modalLang === 'id'
-                      ? 'bg-[#570d14] text-[#e5bc5b]'
-                      : 'text-[#6e5357] dark:text-[#cbb7ba]'
+                      ? 'bg-[#c8102e] text-[#facc15]'
+                      : 'text-[#445978] dark:text-[#a3bad8]'
                   }`}
                 >
                   Indonesia
@@ -690,8 +686,8 @@ export function PromptsView({
                   onClick={() => setModalLang('en')}
                   className={`h-8 rounded-full px-3 text-xs font-bold transition-colors ${
                     modalLang === 'en'
-                      ? 'bg-[#570d14] text-[#e5bc5b]'
-                      : 'text-[#6e5357] dark:text-[#cbb7ba]'
+                      ? 'bg-[#c8102e] text-[#facc15]'
+                      : 'text-[#445978] dark:text-[#a3bad8]'
                   }`}
                 >
                   English
@@ -703,7 +699,7 @@ export function PromptsView({
               <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
                 {activePlaceholders.map((token) => (
                   <label key={token} className="grid gap-1">
-                    <span className="text-[11px] font-bold text-[#6e5357] dark:text-[#cbb7ba]">
+                    <span className="text-[11px] font-bold text-[#445978] dark:text-[#a3bad8]">
                       Isi variabel: {token}
                     </span>
                     <input
@@ -716,7 +712,7 @@ export function PromptsView({
                         }))
                       }
                       placeholder={`Masukkan ${token}...`}
-                      className="h-10 rounded-xl border border-[#e6dbc8] bg-[#fbf7ec] px-3 text-xs text-[#2d0a10] focus:border-[#570d14] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                      className="h-10 rounded-xl border border-[#c6d9f1] bg-[#f3f7fd] px-3 text-xs text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                     />
                   </label>
                 ))}
@@ -724,7 +720,7 @@ export function PromptsView({
             )}
 
             <label className="mt-4 grid gap-1.5">
-              <span className="text-[11px] font-bold text-[#6e5357] dark:text-[#cbb7ba]">
+              <span className="text-[11px] font-bold text-[#445978] dark:text-[#a3bad8]">
                 Tambahkan konteks atau permintaan spesifik kamu (opsional)
               </span>
               <input
@@ -732,15 +728,15 @@ export function PromptsView({
                 value={customInput}
                 onChange={(e) => setCustomInput(e.target.value)}
                 placeholder="Contoh: Buatkan untuk usaha kopi susu kekinian di Bandung..."
-                className="h-10 rounded-xl border border-[#e6dbc8] bg-[#fbf7ec] px-3 text-xs text-[#2d0a10] focus:border-[#570d14] focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                className="h-10 rounded-xl border border-[#c6d9f1] bg-[#f3f7fd] px-3 text-xs text-[#0b1f3f] focus:border-[#c8102e] focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
               />
             </label>
 
             <div className="mt-4">
-              <p className="mb-1.5 text-[11px] font-bold text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="mb-1.5 text-[11px] font-bold text-[#445978] dark:text-[#a3bad8]">
                 Pratinjau Prompt Siap Pakai
               </p>
-              <div className="max-h-56 overflow-y-auto whitespace-pre-wrap rounded-xl bg-[#fbf7ec] p-4 text-xs leading-relaxed text-[#2d0a10] dark:bg-[#231519] dark:text-[#f5ece2]">
+              <div className="max-h-56 overflow-y-auto whitespace-pre-wrap rounded-xl bg-[#f3f7fd] p-4 text-xs leading-relaxed text-[#0b1f3f] dark:bg-[#132b54] dark:text-[#edf3fc]">
                 {composedModalPrompt}
               </div>
             </div>
@@ -749,14 +745,14 @@ export function PromptsView({
               <button
                 type="button"
                 onClick={() => setActivePrompt(null)}
-                className="inline-flex h-10 items-center rounded-full border border-[#e6dbc8] px-4 text-xs font-bold text-[#6e5357] hover:text-[#2d0a10] dark:border-[#3b2328] dark:text-[#cbb7ba] dark:hover:text-white"
+                className="inline-flex h-10 items-center rounded-full border border-[#c6d9f1] px-4 text-xs font-bold text-[#445978] hover:text-[#0b1f3f] dark:border-[#21447a] dark:text-[#a3bad8] dark:hover:text-white"
               >
                 Tutup
               </button>
               <button
                 type="button"
                 onClick={handleCopyModalPrompt}
-                className="inline-flex h-10 items-center gap-1.5 rounded-full bg-[#570d14] px-5 text-xs font-extrabold text-[#e5bc5b] transition-colors hover:bg-[#42080e]"
+                className="inline-flex h-10 items-center gap-1.5 rounded-full bg-[#c8102e] px-5 text-xs font-extrabold text-[#facc15] transition-colors hover:bg-[#9e0b22]"
               >
                 {modalCopied ? (
                   <Check className="h-4 w-4" />

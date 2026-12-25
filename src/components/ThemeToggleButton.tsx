@@ -48,12 +48,12 @@ export function ThemeToggleButton({
       aria-pressed={isDark}
       aria-label={ariaLabel}
       title={ariaLabel}
-      className="inline-flex h-8 items-center gap-1.5 rounded-full border border-[#e6dbc8] bg-white px-3 text-[11.5px] font-bold text-[#570d14] transition-colors hover:border-[#d4be96] hover:bg-[#fbf3dc] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-[#e5bc5b]/45 dark:hover:bg-[#2d1b20] whitespace-nowrap shrink-0"
+      className="inline-flex h-8 items-center gap-1.5 rounded-full border border-[#c6d9f1] bg-white px-3 text-[11.5px] font-bold text-[#c8102e] transition-colors hover:border-[#e6c656] hover:bg-[#fef9c3] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-[#facc15]/45 dark:hover:bg-[#1b3664] whitespace-nowrap shrink-0"
     >
       {isDark ? (
-        <Sun className="h-3.5 w-3.5 text-[#e5bc5b] shrink-0" aria-hidden="true" />
+        <Sun className="h-3.5 w-3.5 text-[#facc15] shrink-0" aria-hidden="true" />
       ) : (
-        <Moon className="h-3.5 w-3.5 text-[#9a7414] shrink-0" aria-hidden="true" />
+        <Moon className="h-3.5 w-3.5 text-[#8a6100] shrink-0" aria-hidden="true" />
       )}
       <span className={compactOnMobile ? 'hidden sm:inline' : ''}>{nextLabel}</span>
     </button>

@@ -101,9 +101,8 @@ const COMPANY_PROFILE = {
 
 const HEADER_NAV_LINKS = [
   { href: '#tentang', label: 'Tentang' },
-  { href: '#visi-misi', label: 'Visi & Misi' },
   { href: '#layanan', label: 'Layanan' },
-  { href: '#nilai', label: 'Nilai' },
+  { href: '#testimoni', label: 'Testimoni' },
   { href: '#kontak', label: 'Kontak' },
 ] as const;
 
@@ -120,26 +119,21 @@ const BLOG_LINKS = [
   },
 ] as const;
 
-const HERO_KPIS = [
+const BASE_HERO_HIGHLIGHTS = [
   {
-    value: '2021',
-    label: 'Tahun Berdiri',
-    detail: 'Konsisten mendampingi UMKM & pemula',
+    value: '427',
+    label: 'Prompt AI Siap Salin',
+    detail: 'Untuk bisnis, konten & copywriting UMKM',
   },
   {
-    value: 'Rocky Sastradjumena',
-    label: 'Pendiri (Founder)',
-    detail: 'Pendamping & Praktisi Digital UMKM',
+    value: '68',
+    label: 'Hook Konten UMKM',
+    detail: 'Template pembuka & skrip video pendek',
   },
   {
-    value: '8 Layanan Utama',
-    label: 'Solusi End-to-End',
-    detail: 'Website, Vibe Coding, Desain, Marketing, UMKM & AI',
-  },
-  {
-    value: 'Caringin, Bogor',
-    label: 'Basis Operasional',
-    detail: 'Jl. Mayjen HR. Edi Sukma KM. 17',
+    value: 'Sejak 2021',
+    label: 'Mitra UMKM & Kreator',
+    detail: 'Berbasis di Caringin, Bogor · Online Nasional',
   },
 ] as const;
 
@@ -468,7 +462,7 @@ const SERVICES: ServiceItem[] = [
     shortDesc:
       'eBook panduan praktis, template dokumen, e-course, CV profesional, dan company profile siap pakai untuk mempercepat kebutuhanmu.',
     fullDesc:
-      'Kumpulan aset dan panduan digital siap pakai yang dirancang praktis untuk menghemat waktu pelajar, pencari kerja, kreator, maupun pemilik UMKM—terhimpun lengkap di Portal Mesin Digital.',
+      'Kumpulan aset dan panduan digital siap pakai yang dirancang praktis untuk menghemat waktu pelajar, pencari kerja, kreator, maupun pemilik UMKM—terhimpun lengkap di Portal Mesin Aset Digital.',
     image: serviceProdukDigitalImg,
     imageAlt:
       'Perangkat template bisnis digital dan buku panduan kerja untuk UMKM',
@@ -481,7 +475,7 @@ const SERVICES: ServiceItem[] = [
     ],
     suitableFor:
       'Pelajar, pencari kerja, pemula digital, admin usaha, dan pemilik UMKM.',
-    timeline: 'Akses instan melalui Portal Mesin Digital setelah konfirmasi',
+    timeline: 'Akses instan melalui Portal Mesin Aset Digital setelah konfirmasi',
   },
   {
     id: 'digitalisasi-umkm-ai',
@@ -671,11 +665,11 @@ function SafeProfileImage({
           strokeWidth={1.5}
           aria-hidden="true"
         />
-        <p className="font-display text-sm font-semibold text-stone-800 dark:text-[#f5ece2]">
+        <p className="font-display text-sm font-semibold text-stone-800 dark:text-[#edf3fc]">
           {fallbackTitle}
         </p>
         {fallbackSubtitle && (
-          <p className="mt-1 max-w-xs text-xs text-stone-500 dark:text-[#cbb7ba]">
+          <p className="mt-1 max-w-xs text-xs text-stone-500 dark:text-[#a3bad8]">
             {fallbackSubtitle}
           </p>
         )}
@@ -711,9 +705,7 @@ export function IntroView({
 }: IntroViewProps) {
   // Header state
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [blogMenuOpen, setBlogMenuOpen] = useState(false);
   const [mobileBlogOpen, setMobileBlogOpen] = useState(false);
-  const blogDropdownRef = useRef<HTMLDivElement>(null);
 
   // Section 01 state
   const [activeApproachId, setActiveApproachId] = useState<string>(APPROACH_TABS[0].id);
@@ -750,24 +742,13 @@ export function IntroView({
   const [consultCopied, setConsultCopied] = useState(false);
 
   useEffect(() => {
-    function handleOutside(e: MouseEvent) {
-      if (
-        blogDropdownRef.current &&
-        !blogDropdownRef.current.contains(e.target as Node)
-      ) {
-        setBlogMenuOpen(false);
-      }
-    }
     function handleKey(e: KeyboardEvent) {
       if (e.key === 'Escape') {
-        setBlogMenuOpen(false);
         setMobileMenuOpen(false);
       }
     }
-    document.addEventListener('mousedown', handleOutside);
     document.addEventListener('keydown', handleKey);
     return () => {
-      document.removeEventListener('mousedown', handleOutside);
       document.removeEventListener('keydown', handleKey);
     };
   }, []);
@@ -903,10 +884,10 @@ export function IntroView({
   const consultMailUrl = `mailto:${COMPANY_PROFILE.email}?subject=${encodeURIComponent(`Konsultasi Gratis Radena Digital - ${consultName.trim() || 'Calon Mitra'}`)}&body=${encodeURIComponent(consultSummaryText)}`;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#fbf7ec] text-[#2d0a10] dark:bg-[#120b0d] dark:text-[#f5ece2]">
+    <div className="min-h-screen flex flex-col bg-[#f3f7fd] text-[#0b1f3f] dark:bg-[#07142b] dark:text-[#edf3fc]">
       {/* Sticky Maroon Top Header */}
-      <header className="sticky top-0 z-40 border-b border-maroon-800 bg-maroon-900/95 backdrop-blur-sm dark:border-[#3b2328] dark:bg-[#1a0a0e]/95">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <header className="sticky top-0 z-40 border-b border-maroon-800 bg-maroon-900/95 backdrop-blur-sm dark:border-[#21447a] dark:bg-[#081e42]/95">
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
           <a
             href="#beranda"
             aria-label={COMPANY_PROFILE.name}
@@ -919,10 +900,10 @@ export function IntroView({
             />
           </a>
 
-          {/* Primary Single-Line Nav */}
+          {/* Primary 5-Item Single-Line Website Nav */}
           <nav
             aria-label="Navigasi utama"
-            className="hidden items-center gap-5 text-sm font-medium text-stone-100 lg:flex xl:gap-6"
+            className="hidden items-center gap-7 text-sm font-medium text-stone-100 lg:flex"
           >
             {HEADER_NAV_LINKS.map((link) => (
               <a
@@ -937,68 +918,10 @@ export function IntroView({
             <button
               type="button"
               onClick={() => onEnterProducts('all')}
-              className="inline-flex items-center gap-1 border-b border-gold-400/50 py-1 font-semibold text-gold-300 whitespace-nowrap shrink-0 transition-colors hover:border-gold-300 hover:text-gold-200"
+              className="inline-flex items-center border-b border-transparent py-1 font-semibold text-gold-300 whitespace-nowrap shrink-0 transition-colors hover:border-gold-300 hover:text-gold-200"
             >
-              <span>Mesin Digital</span>
+              Mesin Aset Digital
             </button>
-
-            <div
-              ref={blogDropdownRef}
-              className="relative"
-              onMouseEnter={() => setBlogMenuOpen(true)}
-              onMouseLeave={() => setBlogMenuOpen(false)}
-            >
-              <button
-                type="button"
-                onClick={() => setBlogMenuOpen((prev) => !prev)}
-                aria-expanded={blogMenuOpen}
-                aria-haspopup="menu"
-                className={`inline-flex items-center gap-1 border-b py-1 whitespace-nowrap shrink-0 transition-colors ${
-                  blogMenuOpen
-                    ? 'border-gold-300 text-gold-300'
-                    : 'border-transparent text-stone-100 hover:border-gold-300 hover:text-gold-300'
-                }`}
-              >
-                <span>Blog &amp; Artikel</span>
-                <ChevronDown
-                  className={`h-4 w-4 transition-transform duration-150 ${
-                    blogMenuOpen ? 'rotate-180 text-gold-300' : ''
-                  }`}
-                  aria-hidden="true"
-                />
-              </button>
-
-              {blogMenuOpen && (
-                <div
-                  role="menu"
-                  className="absolute right-0 top-full mt-2 w-64 rounded-xl border border-maroon-800 bg-maroon-950 p-1.5 shadow-xl dark:border-[#3b2328] dark:bg-[#1b1114]"
-                >
-                  {BLOG_LINKS.map((blog) => (
-                    <a
-                      key={blog.href}
-                      href={blog.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={() => setBlogMenuOpen(false)}
-                      className="flex items-start justify-between gap-3 rounded-lg px-3 py-2.5 text-left transition-colors hover:bg-maroon-800/80"
-                    >
-                      <div className="min-w-0">
-                        <p className="text-sm font-semibold text-gold-300">
-                          {blog.title}
-                        </p>
-                        <p className="mt-0.5 text-xs text-stone-300">
-                          {blog.subtitle}
-                        </p>
-                      </div>
-                      <ExternalLink
-                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold-400"
-                        aria-hidden="true"
-                      />
-                    </a>
-                  ))}
-                </div>
-              )}
-            </div>
           </nav>
 
           {/* Header Utility Actions: Theme Toggle + Login Member + Mobile Drawer Trigger */}
@@ -1051,7 +974,7 @@ export function IntroView({
 
         {/* Mobile Drawer */}
         {mobileMenuOpen && (
-          <div className="border-t border-maroon-800 bg-maroon-950 px-4 py-4 lg:hidden dark:border-[#3b2328] dark:bg-[#170b0e]">
+          <div className="border-t border-maroon-800 bg-maroon-950 px-4 py-4 lg:hidden dark:border-[#21447a] dark:bg-[#081730]">
             <nav aria-label="Navigasi seluler" className="grid gap-1 text-sm text-stone-100">
               {HEADER_NAV_LINKS.map((link) => (
                 <a
@@ -1072,7 +995,7 @@ export function IntroView({
                 }}
                 className="flex items-center justify-between rounded-lg px-3 py-2.5 text-left font-semibold text-gold-300 hover:bg-maroon-800"
               >
-                <span>Portal Mesin Digital ({totalCatalogCount}+)</span>
+                <span>Portal Mesin Aset Digital ({totalCatalogCount}+)</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
 
@@ -1170,35 +1093,25 @@ export function IntroView({
         {/* HERO SECTION */}
         <section
           id="beranda"
-          className="border-b border-maroon-800 bg-maroon-hero pt-10 pb-14 text-white lg:pt-16 lg:pb-20 dark:border-[#3b2328]"
+          className="border-b border-maroon-800 bg-maroon-hero pt-10 pb-14 text-white lg:pt-16 lg:pb-18 dark:border-[#21447a]"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
               <div className="flex flex-col justify-center lg:col-span-6">
-                <div className="mb-5 flex flex-wrap items-center gap-2 text-xs font-medium tracking-[0.01em] text-gold-300/90 sm:text-sm tabular-nums">
-                  <span>Profil Resmi Perusahaan</span>
-                  <span aria-hidden="true">·</span>
-                  <span>Sejak {COMPANY_PROFILE.foundedYear}</span>
-                  <span aria-hidden="true">·</span>
-                  <span>NIB {COMPANY_PROFILE.nib}</span>
-                  <span aria-hidden="true">·</span>
-                  <span>Kabupaten Bogor</span>
-                </div>
+                <p className="mb-4 text-xs font-semibold tracking-wide text-gold-300 sm:text-sm">
+                  Radena Digital · Caringin, Bogor &amp; Online Indonesia
+                </p>
 
                 <h1
-                  className="font-display font-extrabold leading-[1.08] tracking-[-0.03em] text-white [text-wrap:balance]"
-                  style={{ fontSize: 'clamp(2.2rem, 4vw, 3.65rem)' }}
+                  className="font-display font-extrabold leading-[1.06] tracking-[-0.03em] text-white [text-wrap:balance]"
+                  style={{ fontSize: 'clamp(2.35rem, 4.2vw, 3.75rem)' }}
                 >
-                  Belajar Digital,{' '}
+                  Bangun Bisnis Digital,{' '}
                   <span className="text-gold-400">Pelan Tapi Pasti.</span>
                 </h1>
 
-                <p className="mt-5 text-base font-semibold tracking-[0.01em] text-gold-300 sm:text-lg">
-                  “{COMPANY_PROFILE.tagline}”
-                </p>
-
-                <p className="mt-4 max-w-xl text-base leading-relaxed tracking-[0.01em] text-stone-200 sm:text-lg">
-                  Mitra strategis transformasi digital bagi pelaku UMKM, pemula, pelajar, hingga profesional. Kami menghadirkan pendekatan membumi yang bebas istilah teknis membingungkan—berfokus membangun sistem kerja efisien dan aset digital jangka panjang.
+                <p className="mt-5 max-w-xl text-base leading-relaxed text-stone-200 sm:text-lg">
+                  Website UMKM, konten kreatif, dan portal Mesin Aset Digital dalam satu tempat. Dirancang rapi dengan bahasa sederhana agar usaha Anda siap berkembang tanpa pusing teknis.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3.5 sm:gap-4">
@@ -1206,70 +1119,73 @@ export function IntroView({
                     <button
                       type="button"
                       onClick={() => onEnterProducts('all')}
-                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-gold-400 px-6 py-3 text-sm font-bold text-maroon-950 transition-colors hover:bg-gold-300 whitespace-nowrap shrink-0"
+                      className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-gold-400 px-6 py-3 text-sm font-bold text-maroon-950 transition-colors hover:bg-gold-300 whitespace-nowrap shrink-0"
                     >
-                      <span>Buka Portal Mesin Digital</span>
+                      <span>Buka Portal Mesin Aset Digital</span>
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </button>
                   ) : (
                     <button
                       type="button"
                       onClick={() => onRequireAuth('login')}
-                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-gold-400 px-6 py-3 text-sm font-bold text-maroon-950 transition-colors hover:bg-gold-300 whitespace-nowrap shrink-0"
+                      className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-gold-400 px-6 py-3 text-sm font-bold text-maroon-950 transition-colors hover:bg-gold-300 whitespace-nowrap shrink-0"
                     >
                       <LogIn className="h-4 w-4" aria-hidden="true" />
-                      <span>Masuk Member Mesin Digital</span>
+                      <span>Masuk Portal Mesin Aset Digital</span>
                     </button>
                   )}
 
                   <a
                     href="#konsultasi"
-                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-gold-400/40 bg-maroon-800/70 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-gold-300 hover:bg-maroon-800 whitespace-nowrap shrink-0"
+                    className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-gold-400/45 bg-maroon-800/60 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-gold-300 hover:bg-maroon-800 whitespace-nowrap shrink-0"
                   >
-                    <span>Jadwalkan Konsultasi Gratis</span>
-                  </a>
-
-                  <a
-                    href="#layanan"
-                    className="inline-flex min-h-[44px] items-center gap-1.5 px-2 py-2 text-sm font-semibold text-gold-200 underline-offset-4 hover:text-white hover:underline whitespace-nowrap shrink-0"
-                  >
-                    <span>Jelajahi 8 Layanan</span>
-                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>Konsultasi Gratis</span>
                   </a>
                 </div>
               </div>
 
               <div className="lg:col-span-6">
-                <div className="relative h-full min-h-[300px] overflow-hidden rounded-xl border border-gold-400/25 bg-maroon-950 sm:min-h-[380px]">
+                <div className="relative h-full min-h-[300px] overflow-hidden rounded-2xl border border-gold-400/25 bg-maroon-950 sm:min-h-[390px]">
                   <SafeProfileImage
                     src={heroStudioImg}
                     alt="Suasana pendampingan dan diskusi strategi digital UMKM bersama tim Radena Digital"
                     className="h-full w-full object-cover"
                     fallbackTitle="Radena Digital Studio"
-                    fallbackSubtitle="Pendampingan Transformasi Digital UMKM · Caringin, Bogor"
+                    fallbackSubtitle="Website, Konten & Ekosistem Digital UMKM"
                   />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-maroon-950/90 via-maroon-950/50 to-transparent p-6">
-                    <p className="text-sm font-medium text-white">
-                      Pendampingan praktis untuk bisnis lokal yang siap naik kelas.
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-maroon-950/90 via-maroon-950/45 to-transparent p-6">
+                    <p className="text-sm font-semibold text-white">
+                      Solusi website, konten &amp; aset digital untuk bisnis lokal.
                     </p>
                     <p className="mt-1 text-xs text-gold-300">
-                      Caringin, Kabupaten Bogor · Melayani UMKM seluruh Indonesia
+                      Pendampingan praktis oleh {COMPANY_PROFILE.founder}
                     </p>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div className="mt-12 grid grid-cols-1 gap-6 border-t border-maroon-800 pt-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-              {HERO_KPIS.map((kpi) => (
-                <div key={kpi.label} className="space-y-1">
-                  <p className="text-xs font-semibold text-gold-300">{kpi.label}</p>
-                  <p className="font-display text-lg font-bold text-white tabular-nums">
-                    {kpi.value}
+            <div className="mt-12 grid grid-cols-2 gap-6 border-t border-maroon-800 pt-8 lg:grid-cols-4 lg:gap-8">
+              <div className="space-y-1">
+                <p className="font-display text-2xl font-extrabold text-gold-300 tabular-nums sm:text-3xl">
+                  {totalCatalogCount.toLocaleString('id-ID')}+
+                </p>
+                <p className="text-xs font-semibold text-white sm:text-sm">
+                  Produk &amp; Aset Digital
+                </p>
+                <p className="text-xs text-stone-300">
+                  Tools, eBook, eCourse &amp; template siap pakai
+                </p>
+              </div>
+              {BASE_HERO_HIGHLIGHTS.map((item) => (
+                <div key={item.label} className="space-y-1">
+                  <p className="font-display text-2xl font-extrabold text-white tabular-nums sm:text-3xl">
+                    {item.value}
                   </p>
-                  <p className="text-sm tracking-[0.01em] text-stone-300">
-                    {kpi.detail}
+                  <p className="text-xs font-semibold text-gold-300 sm:text-sm">
+                    {item.label}
                   </p>
+                  <p className="text-xs text-stone-300">{item.detail}</p>
                 </div>
               ))}
             </div>
@@ -1279,18 +1195,18 @@ export function IntroView({
         {/* PORTAL MESIN ASET DIGITAL & AKSES MEMBER BRIDGE */}
         <section
           id="portal-mesin-digital"
-          className="border-b border-[#e6dbc8] bg-[#fdfaf1] py-12 lg:py-16 dark:border-[#3b2328] dark:bg-[#170e11]"
+          className="border-b border-[#c6d9f1] bg-[#f8fbff] py-12 lg:py-16 dark:border-[#21447a] dark:bg-[#0b1c38]"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
               <div className="space-y-4 lg:col-span-6">
                 <p className="text-sm font-semibold text-maroon-700 dark:text-gold-400">
-                  Ekosistem Belajar &amp; Aset Siap Pakai · Mesin Digital
+                  Ekosistem Belajar &amp; Aset Siap Pakai · Mesin Aset Digital
                 </p>
-                <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#2d0a10] sm:text-3xl dark:text-[#f5ece2]">
+                <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#0b1f3f] sm:text-3xl dark:text-[#edf3fc]">
                   Portal Member Mesin Aset Digital &amp; Kelas Kreatif
                 </h2>
-                <p className="text-sm leading-relaxed text-[#6e5357] sm:text-base dark:text-[#cbb7ba]">
+                <p className="text-sm leading-relaxed text-[#445978] sm:text-base dark:text-[#a3bad8]">
                   {member
                     ? `Selamat datang kembali, ${member.name}. Gunakan akun membermu untuk langsung membuka ribuan produk digital, tools bisnis, serta kelas pembelajaran interaktif.`
                     : `Masuk sebagai member untuk mengakses ${totalCatalogCount}+ produk digital dalam 9 kategori dan ${totalCoursesCount} kelas interaktif dari Radena Digital. Tersedia paket daftar gratis untuk mulai belajar.`}
@@ -1300,7 +1216,7 @@ export function IntroView({
                   <button
                     type="button"
                     onClick={() => onEnterProducts('all')}
-                    className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#570d14] px-5 py-2.5 text-sm font-bold text-white shadow-xs transition-colors hover:bg-[#42080e] dark:bg-maroon-800 dark:hover:bg-maroon-700 whitespace-nowrap shrink-0"
+                    className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#c8102e] px-5 py-2.5 text-sm font-bold text-white shadow-xs transition-colors hover:bg-[#9e0b22] dark:bg-maroon-800 dark:hover:bg-maroon-700 whitespace-nowrap shrink-0"
                   >
                     <Package className="h-4 w-4 text-gold-300" aria-hidden="true" />
                     <span>Buka Produk Digital ({totalCatalogCount}+)</span>
@@ -1309,9 +1225,9 @@ export function IntroView({
                   <button
                     type="button"
                     onClick={onEnterCourses}
-                    className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-[#d6be90] bg-white px-5 py-2.5 text-sm font-bold text-[#570d14] transition-colors hover:bg-[#fbf3dc] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:border-gold-400/50 dark:hover:bg-[#2b1a1f] whitespace-nowrap shrink-0"
+                    className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-[#e6c656] bg-white px-5 py-2.5 text-sm font-bold text-[#c8102e] transition-colors hover:bg-[#fef9c3] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-gold-400/50 dark:hover:bg-[#183361] whitespace-nowrap shrink-0"
                   >
-                    <Compass className="h-4 w-4 text-[#9a7414] dark:text-gold-400" aria-hidden="true" />
+                    <Compass className="h-4 w-4 text-[#8a6100] dark:text-gold-400" aria-hidden="true" />
                     <span>Jelajahi Kelas ({totalCoursesCount})</span>
                   </button>
 
@@ -1319,7 +1235,7 @@ export function IntroView({
                     <button
                       type="button"
                       onClick={() => onRequireAuth('signup')}
-                      className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-transparent px-3 py-2 text-sm font-bold text-[#570d14] hover:underline dark:text-gold-300 whitespace-nowrap shrink-0"
+                      className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-transparent px-3 py-2 text-sm font-bold text-[#c8102e] hover:underline dark:text-gold-300 whitespace-nowrap shrink-0"
                     >
                       <UserPlus className="h-4 w-4" aria-hidden="true" />
                       <span>Daftar Member Gratis</span>
@@ -1330,7 +1246,7 @@ export function IntroView({
                         href={UPGRADE_FULL_ACCESS_URL}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg bg-[#e5bc5b] px-4 py-2 text-xs font-extrabold text-[#2d0a10] hover:bg-[#d9ad45] whitespace-nowrap shrink-0"
+                        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg bg-[#facc15] px-4 py-2 text-xs font-extrabold text-[#0b1f3f] hover:bg-[#eab308] whitespace-nowrap shrink-0"
                       >
                         <Crown className="h-4 w-4" aria-hidden="true" />
                         <span>Upgrade Full Akses</span>
@@ -1341,17 +1257,17 @@ export function IntroView({
               </div>
 
               {/* Member Access Tier Card + Live Category Grid */}
-              <div className="rounded-2xl border border-[#e6dbc8] bg-white p-5 sm:p-6 dark:border-[#3b2328] dark:bg-[#1b1114] lg:col-span-6">
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#eae0d0] pb-4 dark:border-[#3b2328]">
+              <div className="rounded-2xl border border-[#c6d9f1] bg-white p-5 sm:p-6 dark:border-[#21447a] dark:bg-[#0e2244] lg:col-span-6">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#cfe0f5] pb-4 dark:border-[#21447a]">
                   <div>
-                    <p className="text-xs font-bold tracking-wide text-[#9a7414] dark:text-gold-400 uppercase">
+                    <p className="text-xs font-semibold text-[#8a6100] dark:text-gold-400">
                       {member
                         ? hasFullAccess
-                          ? 'Status Member · Full Akses Aktif'
-                          : 'Status Member · Paket Gratis'
+                          ? 'Member aktif · Full Akses'
+                          : 'Member aktif · Paket Gratis'
                         : 'Akses Member Portal'}
                     </p>
-                    <h3 className="font-display mt-0.5 text-lg font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <h3 className="font-display mt-0.5 text-lg font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                       9 Kategori Produk Digital Terkurasi
                     </h3>
                   </div>
@@ -1374,12 +1290,12 @@ export function IntroView({
                       key={sec.id}
                       type="button"
                       onClick={() => onEnterProducts(sec.id)}
-                      className="flex items-center justify-between gap-2 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3 py-2 text-left transition-colors hover:border-[#6b1420]/40 hover:bg-[#fbf3dc] dark:border-[#3b2328] dark:bg-[#231519] dark:hover:border-gold-400/50 dark:hover:bg-[#2b1a1f]"
+                      className="flex items-center justify-between gap-2 rounded-lg border border-[#cfe0f5] bg-[#eef4fc] px-3 py-2 text-left transition-colors hover:border-[#c8102e]/40 hover:bg-[#fef9c3] dark:border-[#21447a] dark:bg-[#132b54] dark:hover:border-gold-400/50 dark:hover:bg-[#183361]"
                     >
-                      <span className="min-w-0 truncate text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                      <span className="min-w-0 truncate text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                         {sec.name}
                       </span>
-                      <span className="inline-flex shrink-0 items-center gap-1 font-mono text-[11px] font-semibold text-[#9a7414] tabular-nums dark:text-gold-300">
+                      <span className="inline-flex shrink-0 items-center gap-1 font-mono text-[11px] font-semibold text-[#8a6100] tabular-nums dark:text-gold-300">
                         {!sec.isFree && !hasFullAccess && (
                           <Lock className="h-3 w-3 opacity-80" aria-hidden="true" />
                         )}
@@ -1389,7 +1305,7 @@ export function IntroView({
                   ))}
                 </div>
 
-                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#eae0d0] pt-3.5 text-xs text-[#6e5357] dark:border-[#3b2328] dark:text-[#cbb7ba]">
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#cfe0f5] pt-3.5 text-xs text-[#445978] dark:border-[#21447a] dark:text-[#a3bad8]">
                   <span>
                     <strong className="text-[#246047] dark:text-emerald-400">Gratis:</strong>{' '}
                     E-Course Editing TikTok + 3 Kategori Produk
@@ -1398,7 +1314,7 @@ export function IntroView({
                     href={UPGRADE_FULL_ACCESS_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 font-bold text-[#6b1420] hover:underline dark:text-gold-300 whitespace-nowrap"
+                    className="inline-flex items-center gap-1 font-bold text-[#c8102e] hover:underline dark:text-gold-300 whitespace-nowrap"
                   >
                     <span>Paket Full Akses</span>
                     <ExternalLink className="h-3 w-3" aria-hidden="true" />
@@ -1412,24 +1328,24 @@ export function IntroView({
         {/* SECTION 01: TENTANG & IDENTITAS PERUSAHAAN */}
         <section
           id="tentang"
-          className="border-b border-[#e6dbc8] bg-[#fbf7ec] py-16 lg:py-24 dark:border-[#3b2328] dark:bg-[#120b0d]"
+          className="border-b border-[#c6d9f1] bg-[#f3f7fd] py-16 lg:py-24 dark:border-[#21447a] dark:bg-[#07142b]"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl">
               <p className="mb-2 text-sm font-semibold text-maroon-700 dark:text-gold-400">
-                Tentang Perusahaan &amp; Pendekatan Kerja
+                Tentang Kami
               </p>
-              <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#2d0a10] sm:text-3xl dark:text-[#f5ece2]">
-                01. Mengenal Radena Digital Lebih Dekat
+              <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#0b1f3f] sm:text-3xl dark:text-[#edf3fc]">
+                Mengenal Radena Digital Lebih Dekat
               </h2>
             </div>
 
             <div className="mt-10 grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
               <div className="space-y-8 lg:col-span-6">
-                <div className="space-y-4 text-base leading-relaxed text-[#4d2c31] dark:text-[#dfd1c6]">
+                <div className="space-y-4 text-base leading-relaxed text-[#1e3a5f] dark:text-[#c9d9ee]">
                   <p>
                     Radena Digital hadir sejak tahun{' '}
-                    <strong className="font-semibold text-[#2d0a10] dark:text-white">
+                    <strong className="font-semibold text-[#0b1f3f] dark:text-white">
                       2021
                     </strong>{' '}
                     sebagai mitra strategis dan pendamping bisnis digital bagi pelaku Usaha Mikro, Kecil, dan Menengah (UMKM), pemula, pelajar, hingga profesional dalam mewujudkan transformasi digital yang nyata. Kami percaya bahwa kemajuan teknologi bukan hanya milik perusahaan besar—setiap usaha lokal memiliki potensi besar untuk naik kelas dan bersaing hingga ke pasar global.
@@ -1439,8 +1355,8 @@ export function IntroView({
                   </p>
                 </div>
 
-                <div className="rounded-xl border border-[#e6dbc8] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]">
-                  <p className="mb-3 text-sm font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                <div className="rounded-xl border border-[#c6d9f1] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]">
+                  <p className="mb-3 text-sm font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                     Lihat Pendekatan Kami Sesuai Kebutuhan Anda
                   </p>
                   <div
@@ -1460,7 +1376,7 @@ export function IntroView({
                           className={`min-h-[36px] rounded-md px-3.5 py-2 text-xs font-medium transition-colors whitespace-nowrap shrink-0 sm:text-sm ${
                             active
                               ? 'bg-maroon-800 text-white shadow-sm'
-                              : 'text-[#6e5357] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-white'
+                              : 'text-[#445978] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-white'
                           }`}
                         >
                           {tab.label}
@@ -1470,17 +1386,17 @@ export function IntroView({
                   </div>
 
                   <div role="tabpanel" className="space-y-4">
-                    <h3 className="font-display text-lg font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <h3 className="font-display text-lg font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                       {activeApproach.headline}
                     </h3>
-                    <p className="text-sm leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                    <p className="text-sm leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                       {activeApproach.summary}
                     </p>
-                    <ul className="space-y-2 border-t border-[#f0e6d6] pt-3 dark:border-[#3b2328]">
+                    <ul className="space-y-2 border-t border-[#d8e5f6] pt-3 dark:border-[#21447a]">
                       {activeApproach.focusPoints.map((pt) => (
                         <li
                           key={pt}
-                          className="flex items-start gap-2.5 text-sm text-[#4d2c31] dark:text-[#dfd1c6]"
+                          className="flex items-start gap-2.5 text-sm text-[#1e3a5f] dark:text-[#c9d9ee]"
                         >
                           <CheckCircle2
                             className="mt-0.5 h-4 w-4 shrink-0 text-maroon-700 dark:text-gold-400"
@@ -1490,7 +1406,7 @@ export function IntroView({
                         </li>
                       ))}
                     </ul>
-                    <div className="border-t border-[#f0e6d6] pt-3 text-xs text-[#6e5357] dark:border-[#3b2328] dark:text-[#cbb7ba]">
+                    <div className="border-t border-[#d8e5f6] pt-3 text-xs text-[#445978] dark:border-[#21447a] dark:text-[#a3bad8]">
                       Rekomendasi utama:{' '}
                       <span className="font-semibold text-maroon-800 dark:text-gold-300">
                         {activeApproach.recommendedServices.join(' · ')}
@@ -1501,8 +1417,8 @@ export function IntroView({
               </div>
 
               <div className="lg:col-span-6">
-                <div className="overflow-hidden rounded-xl border border-[#e6dbc8] bg-white dark:border-[#3b2328] dark:bg-[#1b1114]">
-                  <div className="flex items-center justify-between gap-4 border-b border-maroon-800 bg-maroon-900 px-6 py-4 text-white dark:border-[#3b2328] dark:bg-[#2a0c12]">
+                <div className="overflow-hidden rounded-xl border border-[#c6d9f1] bg-white dark:border-[#21447a] dark:bg-[#0e2244]">
+                  <div className="flex items-center justify-between gap-4 border-b border-maroon-800 bg-maroon-900 px-6 py-4 text-white dark:border-[#21447a] dark:bg-[#0b2e66]">
                     <h3 className="font-display text-base font-bold text-white">
                       Identitas Resmi Perusahaan
                     </h3>
@@ -1511,13 +1427,13 @@ export function IntroView({
                     </span>
                   </div>
 
-                  <dl className="divide-y divide-[#eee5d5] dark:divide-[#3b2328]">
+                  <dl className="divide-y divide-[#eee5d5] dark:divide-[#21447a]">
                     {COMPANY_IDENTITY_ROWS.map((row) => (
                       <div
                         key={row.id}
                         className="grid grid-cols-1 items-start gap-2 px-6 py-4 sm:grid-cols-12 sm:gap-4"
                       >
-                        <dt className="text-xs font-medium text-[#6e5357] sm:col-span-4 sm:text-sm dark:text-[#cbb7ba]">
+                        <dt className="text-xs font-medium text-[#445978] sm:col-span-4 sm:text-sm dark:text-[#a3bad8]">
                           {row.label}
                         </dt>
                         <dd className="flex items-start justify-between gap-3 sm:col-span-8">
@@ -1531,17 +1447,17 @@ export function IntroView({
                                     ? 'noopener noreferrer'
                                     : undefined
                                 }
-                                className="break-words text-sm font-semibold text-[#2d0a10] transition-colors hover:text-maroon-700 tabular-nums dark:text-[#f5ece2] dark:hover:text-gold-300"
+                                className="break-words text-sm font-semibold text-[#0b1f3f] transition-colors hover:text-maroon-700 tabular-nums dark:text-[#edf3fc] dark:hover:text-gold-300"
                               >
                                 {row.value}
                               </a>
                             ) : (
-                              <p className="break-words text-sm font-semibold text-[#2d0a10] tabular-nums dark:text-[#f5ece2]">
+                              <p className="break-words text-sm font-semibold text-[#0b1f3f] tabular-nums dark:text-[#edf3fc]">
                                 {row.value}
                               </p>
                             )}
                             {row.subValue && (
-                              <p className="text-xs leading-relaxed text-[#6e5357] tabular-nums dark:text-[#cbb7ba]">
+                              <p className="text-xs leading-relaxed text-[#445978] tabular-nums dark:text-[#a3bad8]">
                                 {row.subValue}
                               </p>
                             )}
@@ -1552,7 +1468,7 @@ export function IntroView({
                               type="button"
                               onClick={() => handleCopyRow(row.id, row.copyValue!)}
                               aria-label={`Salin ${row.label}`}
-                              className="inline-flex shrink-0 items-center gap-1 rounded-md border border-[#e6dbc8] bg-[#fbf8f3] px-2.5 py-1.5 text-xs font-medium text-[#6e5357] transition-colors hover:bg-[#f8ecee] hover:text-[#6b1420] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:border-gold-400/50 dark:hover:text-gold-300 whitespace-nowrap"
+                              className="inline-flex shrink-0 items-center gap-1 rounded-md border border-[#c6d9f1] bg-[#eef4fc] px-2.5 py-1.5 text-xs font-medium text-[#445978] transition-colors hover:bg-[#fde7eb] hover:text-[#c8102e] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:border-gold-400/50 dark:hover:text-gold-300 whitespace-nowrap"
                             >
                               {copiedRowId === row.id ? (
                                 <>
@@ -1585,19 +1501,19 @@ export function IntroView({
         {/* SECTION 02: VISI & MISI */}
         <section
           id="visi-misi"
-          className="border-b border-[#e6dbc8] bg-white py-16 lg:py-24 dark:border-[#3b2328] dark:bg-[#170e11]"
+          className="border-b border-[#c6d9f1] bg-white py-16 lg:py-24 dark:border-[#21447a] dark:bg-[#0b1c38]"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-10 max-w-2xl">
               <p className="mb-2 text-sm font-semibold text-maroon-700 dark:text-gold-400">
-                Arah &amp; Tujuan Bersama
+                Arah &amp; Tujuan
               </p>
-              <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#2d0a10] sm:text-3xl dark:text-[#f5ece2]">
-                02. Visi &amp; Misi Radena Digital
+              <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#0b1f3f] sm:text-3xl dark:text-[#edf3fc]">
+                Visi &amp; Misi Radena Digital
               </h2>
             </div>
 
-            <div className="mb-10 rounded-xl border border-gold-500/35 bg-maroon-900 p-8 text-center text-white sm:p-10 dark:bg-[#2a0c12]">
+            <div className="mb-10 rounded-xl border border-gold-500/35 bg-maroon-900 p-8 text-center text-white sm:p-10 dark:bg-[#0b2e66]">
               <p className="mb-3 text-xs font-semibold tracking-wide text-gold-300">
                 Visi Perusahaan
               </p>
@@ -1623,8 +1539,8 @@ export function IntroView({
                       onClick={() => setActiveMissionIdx(idx)}
                       className={`flex min-h-[56px] w-full items-center justify-between gap-4 rounded-xl border px-5 py-4 text-left transition-colors ${
                         active
-                          ? 'border-maroon-700 bg-maroon-50 text-maroon-950 dark:border-gold-400/70 dark:bg-[#2d141a] dark:text-[#f5ece2]'
-                          : 'border-[#e6dbc8] bg-white text-[#4d2c31] hover:border-[#d6be90] hover:bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#cbb7ba] dark:hover:bg-[#231519]'
+                          ? 'border-maroon-700 bg-maroon-50 text-maroon-950 dark:border-gold-400/70 dark:bg-[#2d141a] dark:text-[#edf3fc]'
+                          : 'border-[#c6d9f1] bg-white text-[#1e3a5f] hover:border-[#e6c656] hover:bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#a3bad8] dark:hover:bg-[#132b54]'
                       }`}
                     >
                       <div className="flex min-w-0 items-baseline gap-3">
@@ -1632,7 +1548,7 @@ export function IntroView({
                           className={`font-mono text-xs font-medium tabular-nums shrink-0 ${
                             active
                               ? 'text-maroon-700 dark:text-gold-400'
-                              : 'text-[#8c7275] dark:text-[#9c8488]'
+                              : 'text-[#5a7191] dark:text-[#6f86a6]'
                           }`}
                         >
                           {mission.number}.
@@ -1645,7 +1561,7 @@ export function IntroView({
                         className={`h-4 w-4 shrink-0 transition-transform ${
                           active
                             ? 'translate-x-0.5 text-maroon-700 dark:text-gold-400'
-                            : 'text-[#8c7275]'
+                            : 'text-[#5a7191]'
                         }`}
                         aria-hidden="true"
                       />
@@ -1654,27 +1570,27 @@ export function IntroView({
                 })}
               </div>
 
-              <div className="rounded-xl border border-[#e6dbc8] bg-[#fbf8f3] p-6 sm:p-8 lg:col-span-7 dark:border-[#3b2328] dark:bg-[#1b1114]">
-                <div className="mb-3 flex items-center gap-2 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+              <div className="rounded-xl border border-[#c6d9f1] bg-[#eef4fc] p-6 sm:p-8 lg:col-span-7 dark:border-[#21447a] dark:bg-[#0e2244]">
+                <div className="mb-3 flex items-center gap-2 text-xs text-[#445978] dark:text-[#a3bad8]">
                   <span className="font-mono font-medium text-gold-700 tabular-nums dark:text-gold-400">
                     Misi {activeMission.number}
                   </span>
                   <span aria-hidden="true">·</span>
                   <span>Pilar Eksekusi</span>
                 </div>
-                <h3 className="font-display mb-4 text-xl font-bold text-[#2d0a10] sm:text-2xl dark:text-[#f5ece2]">
+                <h3 className="font-display mb-4 text-xl font-bold text-[#0b1f3f] sm:text-2xl dark:text-[#edf3fc]">
                   {activeMission.title}
                 </h3>
-                <p className="mb-6 text-base leading-relaxed text-[#4d2c31] dark:text-[#dfd1c6]">
+                <p className="mb-6 text-base leading-relaxed text-[#1e3a5f] dark:text-[#c9d9ee]">
                   {activeMission.description}
                 </p>
 
-                <div className="grid grid-cols-1 gap-6 border-t border-[#e6dbc8] pt-6 sm:grid-cols-2 dark:border-[#3b2328]">
+                <div className="grid grid-cols-1 gap-6 border-t border-[#c6d9f1] pt-6 sm:grid-cols-2 dark:border-[#21447a]">
                   <div>
                     <p className="mb-2 text-xs font-semibold text-maroon-800 dark:text-gold-300">
                       Praktik Pendampingan di Lapangan
                     </p>
-                    <p className="text-sm leading-relaxed text-[#4d2c31] dark:text-[#cbb7ba]">
+                    <p className="text-sm leading-relaxed text-[#1e3a5f] dark:text-[#a3bad8]">
                       {activeMission.fieldPractice}
                     </p>
                   </div>
@@ -1682,7 +1598,7 @@ export function IntroView({
                     <p className="mb-2 text-xs font-semibold text-gold-700 dark:text-gold-400">
                       Dampak bagi Pelaku Usaha
                     </p>
-                    <p className="text-sm leading-relaxed text-[#4d2c31] dark:text-[#cbb7ba]">
+                    <p className="text-sm leading-relaxed text-[#1e3a5f] dark:text-[#a3bad8]">
                       {activeMission.outcome}
                     </p>
                   </div>
@@ -1695,18 +1611,18 @@ export function IntroView({
         {/* SECTION 03: LAYANAN & PRODUK UTAMA */}
         <section
           id="layanan"
-          className="border-b border-[#e6dbc8] bg-[#fbf7ec] py-16 lg:py-24 dark:border-[#3b2328] dark:bg-[#120b0d]"
+          className="border-b border-[#c6d9f1] bg-[#f3f7fd] py-16 lg:py-24 dark:border-[#21447a] dark:bg-[#07142b]"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col justify-between gap-6 border-b border-[#e6dbc8] pb-8 lg:flex-row lg:items-end dark:border-[#3b2328]">
+            <div className="flex flex-col justify-between gap-6 border-b border-[#c6d9f1] pb-8 lg:flex-row lg:items-end dark:border-[#21447a]">
               <div className="max-w-2xl">
                 <p className="mb-2 text-sm font-semibold text-maroon-700 dark:text-gold-400">
                   Solusi End-to-End UMKM &amp; Bisnis
                 </p>
-                <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#2d0a10] sm:text-3xl dark:text-[#f5ece2]">
-                  03. Layanan &amp; Produk Utama
+                <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#0b1f3f] sm:text-3xl dark:text-[#edf3fc]">
+                  Layanan untuk UMKM &amp; Kreator
                 </h2>
-                <p className="mt-3 text-base text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="mt-3 text-base text-[#445978] dark:text-[#a3bad8]">
                   Mulai dari pembuatan website, aplikasi web Vibe Coding, konten kreatif, hingga digitalisasi UMKM dan pelatihan AI. Pilih layanan untuk melihat cakupan kerja lengkap.
                 </p>
               </div>
@@ -1714,7 +1630,7 @@ export function IntroView({
               <div
                 role="group"
                 aria-label="Filter kategori layanan"
-                className="inline-flex flex-wrap items-center gap-1 self-start rounded-lg bg-[#efe6d4] p-1 lg:self-auto dark:bg-[#1f1316]"
+                className="inline-flex flex-wrap items-center gap-1 self-start rounded-lg bg-[#e0ebfa] p-1 lg:self-auto dark:bg-[#1f1316]"
               >
                 {SERVICE_FILTER_TABS.map((tab) => {
                   const active = serviceCategoryFilter === tab.id;
@@ -1726,7 +1642,7 @@ export function IntroView({
                       className={`min-h-[36px] rounded-md px-3.5 py-2 text-xs font-medium transition-colors whitespace-nowrap shrink-0 sm:text-sm ${
                         active
                           ? 'bg-maroon-800 text-white shadow-sm'
-                          : 'text-[#4d2c31] hover:text-[#2d0a10] dark:text-[#cbb7ba] dark:hover:text-white'
+                          : 'text-[#1e3a5f] hover:text-[#0b1f3f] dark:text-[#a3bad8] dark:hover:text-white'
                       }`}
                     >
                       {tab.label}
@@ -1755,12 +1671,12 @@ export function IntroView({
                     className={`${colClass} flex flex-col justify-between overflow-hidden rounded-xl transition-colors ${
                       isVibeCoding
                         ? 'border-2 border-gold-500 bg-gold-50/60 dark:border-gold-400/75 dark:bg-[#231912]'
-                        : 'border border-[#e6dbc8] bg-white hover:border-maroon-200 dark:border-[#3b2328] dark:bg-[#1b1114] dark:hover:border-gold-400/45'
+                        : 'border border-[#c6d9f1] bg-white hover:border-maroon-200 dark:border-[#21447a] dark:bg-[#0e2244] dark:hover:border-gold-400/45'
                     }`}
                   >
                     <div>
                       {service.image ? (
-                        <div className="aspect-[16/10] max-h-56 w-full overflow-hidden border-b border-[#e6dbc8] bg-stone-100 sm:aspect-[4/3] dark:border-[#3b2328] dark:bg-[#231519]">
+                        <div className="aspect-[16/10] max-h-56 w-full overflow-hidden border-b border-[#c6d9f1] bg-stone-100 sm:aspect-[4/3] dark:border-[#21447a] dark:bg-[#132b54]">
                           <SafeProfileImage
                             src={service.image}
                             alt={service.imageAlt ?? service.title}
@@ -1770,7 +1686,7 @@ export function IntroView({
                           />
                         </div>
                       ) : isVibeCoding ? (
-                        <div className="flex min-h-[144px] flex-col justify-between gap-4 border-b border-gold-500/40 bg-maroon-900 px-6 py-5 text-white dark:bg-[#2a0c12]">
+                        <div className="flex min-h-[144px] flex-col justify-between gap-4 border-b border-gold-500/40 bg-maroon-900 px-6 py-5 text-white dark:bg-[#0b2e66]">
                           <div className="flex items-center justify-between text-xs text-gold-300">
                             <span className="font-mono tabular-nums">
                               Layanan {service.number} · {service.highlightTag}
@@ -1786,7 +1702,7 @@ export function IntroView({
                         </div>
                       ) : (
                         <div className="flex items-center justify-between gap-4 px-6 pt-6 pb-2">
-                          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-maroon-200/70 bg-maroon-50 text-maroon-800 dark:border-[#3b2328] dark:bg-[#2b151a] dark:text-gold-300">
+                          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-maroon-200/70 bg-maroon-50 text-maroon-800 dark:border-[#21447a] dark:bg-[#17315e] dark:text-gold-300">
                             <ServiceIcon className="h-5 w-5" aria-hidden="true" />
                           </div>
                           <span className="font-mono text-xs font-medium text-gold-700 tabular-nums dark:text-gold-400">
@@ -1796,7 +1712,7 @@ export function IntroView({
                       )}
 
                       <div className="p-6">
-                        <div className="mb-2 flex flex-wrap items-center gap-2 text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                        <div className="mb-2 flex flex-wrap items-center gap-2 text-xs text-[#445978] dark:text-[#a3bad8]">
                           <span className="font-mono font-medium text-gold-700 tabular-nums dark:text-gold-400">
                             {service.number}
                           </span>
@@ -1811,10 +1727,10 @@ export function IntroView({
                             </>
                           )}
                         </div>
-                        <h3 className="font-display text-lg font-bold leading-snug text-[#2d0a10] sm:text-xl dark:text-[#f5ece2]">
+                        <h3 className="font-display text-lg font-bold leading-snug text-[#0b1f3f] sm:text-xl dark:text-[#edf3fc]">
                           {service.title}
                         </h3>
-                        <p className="mt-3 text-sm leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                        <p className="mt-3 text-sm leading-relaxed text-[#445978] dark:text-[#a3bad8]">
                           {service.shortDesc}
                         </p>
 
@@ -1822,10 +1738,10 @@ export function IntroView({
                           <button
                             type="button"
                             onClick={() => onEnterProducts('all')}
-                            className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#6b1420] hover:underline dark:text-gold-300"
+                            className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#c8102e] hover:underline dark:text-gold-300"
                           >
                             <Package className="h-3.5 w-3.5" aria-hidden="true" />
-                            <span>Lihat {totalCatalogCount}+ koleksi di Portal Mesin Digital</span>
+                            <span>Lihat {totalCatalogCount}+ koleksi di Portal Mesin Aset Digital</span>
                             <ArrowRight className="h-3 w-3" aria-hidden="true" />
                           </button>
                         )}
@@ -1836,7 +1752,7 @@ export function IntroView({
                       className={`flex flex-wrap items-center justify-between gap-3 border-t px-6 pt-4 pb-6 ${
                         isVibeCoding
                           ? 'border-gold-500/25'
-                          : 'border-[#f0e6d6] dark:border-[#3b2328]'
+                          : 'border-[#d8e5f6] dark:border-[#21447a]'
                       }`}
                     >
                       <button
@@ -1854,7 +1770,7 @@ export function IntroView({
                         className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 ${
                           isSelected
                             ? 'border border-gold-500/70 bg-gold-50 text-maroon-900 dark:bg-gold-400/20 dark:text-gold-200'
-                            : 'bg-[#f3ecdd] text-[#2d0a10] hover:bg-maroon-800 hover:text-white dark:bg-[#26181c] dark:text-[#f5ece2] dark:hover:bg-maroon-800'
+                            : 'bg-[#f3ecdd] text-[#0b1f3f] hover:bg-maroon-800 hover:text-white dark:bg-[#26181c] dark:text-[#edf3fc] dark:hover:bg-maroon-800'
                         }`}
                       >
                         {isSelected ? (
@@ -1876,17 +1792,17 @@ export function IntroView({
             </div>
 
             {/* Penerapan di Lapangan */}
-            <div className="mt-14 border-t border-[#e6dbc8] pt-12 dark:border-[#3b2328]">
+            <div className="mt-14 border-t border-[#c6d9f1] pt-12 dark:border-[#21447a]">
               <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
                 <div>
                   <p className="mb-1 text-sm font-semibold text-maroon-700 dark:text-gold-400">
                     Penerapan di Lapangan
                   </p>
-                  <h3 className="font-display text-xl font-bold text-[#2d0a10] sm:text-2xl dark:text-[#f5ece2]">
+                  <h3 className="font-display text-xl font-bold text-[#0b1f3f] sm:text-2xl dark:text-[#edf3fc]">
                     Bagaimana Solusi Ini Mengubah Operasional UMKM
                   </h3>
                 </div>
-                <p className="max-w-md text-sm text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="max-w-md text-sm text-[#445978] dark:text-[#a3bad8]">
                   Fokus pada perbaikan nyata yang langsung terasa oleh pemilik usaha dan pelanggan.
                 </p>
               </div>
@@ -1895,7 +1811,7 @@ export function IntroView({
                 {CASE_STUDIES.map((cs) => (
                   <div
                     key={cs.id}
-                    className="flex flex-col justify-between space-y-5 rounded-xl border border-[#e6dbc8] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]"
+                    className="flex flex-col justify-between space-y-5 rounded-xl border border-[#c6d9f1] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]"
                   >
                     <div>
                       <p className="mb-3 text-xs font-semibold text-maroon-700 dark:text-gold-400">
@@ -1903,28 +1819,28 @@ export function IntroView({
                       </p>
                       <div className="space-y-3 text-sm">
                         <div>
-                          <span className="block font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                          <span className="block font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                             Kondisi Awal:
                           </span>
-                          <p className="mt-0.5 text-[#6e5357] dark:text-[#cbb7ba]">
+                          <p className="mt-0.5 text-[#445978] dark:text-[#a3bad8]">
                             {cs.before}
                           </p>
                         </div>
                         <div>
-                          <span className="block font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                          <span className="block font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                             Pendampingan:
                           </span>
-                          <p className="mt-0.5 text-[#6e5357] dark:text-[#cbb7ba]">
+                          <p className="mt-0.5 text-[#445978] dark:text-[#a3bad8]">
                             {cs.intervention}
                           </p>
                         </div>
                       </div>
                     </div>
-                    <div className="border-t border-[#f0e6d6] pt-4 dark:border-[#3b2328]">
+                    <div className="border-t border-[#d8e5f6] pt-4 dark:border-[#21447a]">
                       <span className="block text-xs font-semibold text-gold-700 dark:text-gold-400">
                         Hasil Nyata:
                       </span>
-                      <p className="mt-1 text-sm leading-relaxed text-[#2d0a10] dark:text-[#efe3d7]">
+                      <p className="mt-1 text-sm leading-relaxed text-[#0b1f3f] dark:text-[#efe3d7]">
                         {cs.outcome}
                       </p>
                     </div>
@@ -1936,16 +1852,16 @@ export function IntroView({
             {/* Apa Kata Klien? */}
             <div
               id="testimoni"
-              className="mt-14 scroll-mt-24 border-t border-[#e6dbc8] pt-12 dark:border-[#3b2328]"
+              className="mt-14 scroll-mt-24 border-t border-[#c6d9f1] pt-12 dark:border-[#21447a]"
             >
               <div className="mx-auto mb-10 max-w-2xl text-center">
                 <p className="mb-2 text-sm font-semibold text-maroon-700 dark:text-gold-400">
                   Testimoni Klien
                 </p>
-                <h3 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#2d0a10] sm:text-3xl dark:text-[#f5ece2]">
+                <h3 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#0b1f3f] sm:text-3xl dark:text-[#edf3fc]">
                   Apa Kata Klien?
                 </h3>
-                <p className="mt-2.5 text-base text-[#6e5357] dark:text-[#cbb7ba]">
+                <p className="mt-2.5 text-base text-[#445978] dark:text-[#a3bad8]">
                   Feedback langsung dari mereka yang sudah merasakan hasilnya.
                 </p>
               </div>
@@ -1961,7 +1877,7 @@ export function IntroView({
                   return (
                     <article
                       key={item.id}
-                      className="flex flex-col justify-between rounded-xl border border-[#e6dbc8] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]"
+                      className="flex flex-col justify-between rounded-xl border border-[#c6d9f1] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]"
                     >
                       <div>
                         <div className="mb-4 flex items-center gap-1 text-gold-500 dark:text-gold-400">
@@ -1973,22 +1889,22 @@ export function IntroView({
                             />
                           ))}
                         </div>
-                        <p className="text-sm leading-relaxed text-[#4d2c31] dark:text-[#dfd1c6]">
+                        <p className="text-sm leading-relaxed text-[#1e3a5f] dark:text-[#c9d9ee]">
                           {item.quote}
                         </p>
                       </div>
 
-                      <div className="mt-6 flex items-center gap-3 border-t border-[#f0e6d6] pt-4 dark:border-[#3b2328]">
+                      <div className="mt-6 flex items-center gap-3 border-t border-[#d8e5f6] pt-4 dark:border-[#21447a]">
                         <span
                           className={`grid h-10 w-10 shrink-0 place-items-center rounded-full text-xs font-extrabold ${avatarClasses}`}
                         >
                           {item.initials}
                         </span>
                         <div>
-                          <p className="text-sm font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                          <p className="text-sm font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                             {item.name}
                           </p>
-                          <p className="text-xs text-[#6e5357] dark:text-[#cbb7ba]">
+                          <p className="text-xs text-[#445978] dark:text-[#a3bad8]">
                             {item.business}
                           </p>
                         </div>
@@ -2004,7 +1920,7 @@ export function IntroView({
         {/* SECTION 04: LIMA PRINSIP UTAMA */}
         <section
           id="nilai"
-          className="border-b border-[#e6dbc8] bg-white py-16 lg:py-24 dark:border-[#3b2328] dark:bg-[#170e11]"
+          className="border-b border-[#c6d9f1] bg-white py-16 lg:py-24 dark:border-[#21447a] dark:bg-[#0b1c38]"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
@@ -2013,8 +1929,8 @@ export function IntroView({
                   <p className="mb-2 text-sm font-semibold text-maroon-700 dark:text-gold-400">
                     Nilai-Nilai Perusahaan
                   </p>
-                  <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#2d0a10] sm:text-3xl dark:text-[#f5ece2]">
-                    04. Lima Prinsip Utama Radena Digital
+                  <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#0b1f3f] sm:text-3xl dark:text-[#edf3fc]">
+                    Prinsip Kerja Kami
                   </h2>
                 </div>
 
@@ -2035,7 +1951,7 @@ export function IntroView({
                         className={`min-h-[40px] rounded-lg border px-4 py-2 text-sm font-medium transition-colors whitespace-nowrap shrink-0 ${
                           active
                             ? 'border-maroon-900 bg-maroon-900 text-gold-300 dark:border-gold-400 dark:bg-maroon-800 dark:text-gold-300'
-                            : 'border-[#e6dbc8] bg-white text-[#4d2c31] hover:border-maroon-700 hover:text-maroon-900 dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#cbb7ba] dark:hover:border-gold-400/50 dark:hover:text-white'
+                            : 'border-[#c6d9f1] bg-white text-[#1e3a5f] hover:border-maroon-700 hover:text-maroon-900 dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#a3bad8] dark:hover:border-gold-400/50 dark:hover:text-white'
                         }`}
                       >
                         {principle.number}. {principle.title}
@@ -2046,57 +1962,57 @@ export function IntroView({
 
                 <div
                   role="tabpanel"
-                  className="rounded-xl border border-[#e6dbc8] bg-[#fbf8f3] p-6 sm:p-8 dark:border-[#3b2328] dark:bg-[#1b1114]"
+                  className="rounded-xl border border-[#c6d9f1] bg-[#eef4fc] p-6 sm:p-8 dark:border-[#21447a] dark:bg-[#0e2244]"
                 >
                   <div className="mb-2 font-mono text-xs font-medium text-gold-700 tabular-nums dark:text-gold-400">
                     Prinsip {activePrinciple.number} dari 05
                   </div>
-                  <h3 className="font-display mb-3 text-xl font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                  <h3 className="font-display mb-3 text-xl font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                     {activePrinciple.title}
                   </h3>
-                  <p className="mb-4 text-base font-medium leading-relaxed text-[#2d0a10] dark:text-[#efe3d7]">
+                  <p className="mb-4 text-base font-medium leading-relaxed text-[#0b1f3f] dark:text-[#efe3d7]">
                     {activePrinciple.summary}
                   </p>
-                  <p className="border-t border-[#e6dbc8] pt-4 text-sm leading-relaxed text-[#6e5357] dark:border-[#3b2328] dark:text-[#cbb7ba]">
+                  <p className="border-t border-[#c6d9f1] pt-4 text-sm leading-relaxed text-[#445978] dark:border-[#21447a] dark:text-[#a3bad8]">
                     {activePrinciple.practiceNote}
                   </p>
                 </div>
               </div>
 
               <div className="lg:col-span-5">
-                <div className="space-y-6 rounded-xl border border-maroon-200 bg-maroon-50/70 p-6 sm:p-8 dark:border-[#3b2328] dark:bg-[#231217]">
+                <div className="space-y-6 rounded-xl border border-maroon-200 bg-maroon-50/70 p-6 sm:p-8 dark:border-[#21447a] dark:bg-[#231217]">
                   <div>
                     <p className="mb-2 text-sm font-semibold text-maroon-700 dark:text-gold-400">
                       Komitmen untuk UMKM Lokal
                     </p>
-                    <h3 className="font-display text-2xl font-bold leading-snug text-[#2d0a10] dark:text-[#f5ece2]">
+                    <h3 className="font-display text-2xl font-bold leading-snug text-[#0b1f3f] dark:text-[#edf3fc]">
                       Tumbuh Bersama Layaknya Rekan Seperjalanan.
                     </h3>
                   </div>
 
-                  <p className="text-base leading-relaxed text-[#4d2c31] dark:text-[#dfd1c6]">
+                  <p className="text-base leading-relaxed text-[#1e3a5f] dark:text-[#c9d9ee]">
                     Radena Digital berkomitmen untuk tumbuh bersama para pelaku usaha lokal. Dengan memadukan layanan berkualitas, harga yang bersahabat, serta pendampingan yang hangat layaknya rekan seperjalanan, kami siap menjadi bagian dari cerita sukses transformasi digital bisnis Anda.
                   </p>
 
-                  <div className="space-y-3 border-t border-maroon-200/80 pt-5 text-sm text-[#4d2c31] dark:border-[#3b2328] dark:text-[#cbb7ba]">
-                    <div className="flex justify-between gap-4 border-b border-maroon-200/60 py-1.5 dark:border-[#3b2328]">
-                      <span className="text-[#6e5357] dark:text-[#cbb7ba]">
+                  <div className="space-y-3 border-t border-maroon-200/80 pt-5 text-sm text-[#1e3a5f] dark:border-[#21447a] dark:text-[#a3bad8]">
+                    <div className="flex justify-between gap-4 border-b border-maroon-200/60 py-1.5 dark:border-[#21447a]">
+                      <span className="text-[#445978] dark:text-[#a3bad8]">
                         Gaya Pendampingan
                       </span>
-                      <span className="text-right font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                      <span className="text-right font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                         Membumi &amp; Bertahap
                       </span>
                     </div>
-                    <div className="flex justify-between gap-4 border-b border-maroon-200/60 py-1.5 dark:border-[#3b2328]">
-                      <span className="text-[#6e5357] dark:text-[#cbb7ba]">
+                    <div className="flex justify-between gap-4 border-b border-maroon-200/60 py-1.5 dark:border-[#21447a]">
+                      <span className="text-[#445978] dark:text-[#a3bad8]">
                         Orientasi Proyek
                       </span>
-                      <span className="text-right font-semibold text-[#2d0a10] dark:text-[#f5ece2]">
+                      <span className="text-right font-semibold text-[#0b1f3f] dark:text-[#edf3fc]">
                         Aset Digital Jangka Panjang
                       </span>
                     </div>
                     <div className="flex justify-between gap-4 py-1.5">
-                      <span className="text-[#6e5357] dark:text-[#cbb7ba]">
+                      <span className="text-[#445978] dark:text-[#a3bad8]">
                         Konsultasi Awal
                       </span>
                       <span className="text-right font-semibold text-maroon-800 dark:text-gold-300">
@@ -2120,24 +2036,24 @@ export function IntroView({
         {/* SECTION 05: KONSULTASI GRATIS & KONTAK RESMI */}
         <section
           id="konsultasi"
-          className="border-b border-[#e6dbc8] bg-[#fbf7ec] py-16 lg:py-24 dark:border-[#3b2328] dark:bg-[#120b0d]"
+          className="border-b border-[#c6d9f1] bg-[#f3f7fd] py-16 lg:py-24 dark:border-[#21447a] dark:bg-[#07142b]"
         >
           <div id="kontak" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-10 max-w-2xl">
               <p className="mb-2 text-sm font-semibold text-maroon-700 dark:text-gold-400">
                 Siap Membawa Usaha Anda Naik Kelas?
               </p>
-              <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#2d0a10] sm:text-3xl dark:text-[#f5ece2]">
-                05. Konsultasi Gratis &amp; Kontak Resmi
+              <h2 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#0b1f3f] sm:text-3xl dark:text-[#edf3fc]">
+                Konsultasi Gratis &amp; Hubungi Kami
               </h2>
-              <p className="mt-3 text-base text-[#6e5357] dark:text-[#cbb7ba]">
+              <p className="mt-3 text-base text-[#445978] dark:text-[#a3bad8]">
                 Susun ringkasan kebutuhan website, pemasaran, maupun pelatihan digital usaha Anda. Ringkasan dapat langsung dikirim ke WhatsApp atau Email resmi kami.
               </p>
             </div>
 
             <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
-              <div className="rounded-xl border border-[#e6dbc8] bg-white p-6 sm:p-8 lg:col-span-7 dark:border-[#3b2328] dark:bg-[#1b1114]">
-                <h3 className="font-display mb-6 text-xl font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+              <div className="rounded-xl border border-[#c6d9f1] bg-white p-6 sm:p-8 lg:col-span-7 dark:border-[#21447a] dark:bg-[#0e2244]">
+                <h3 className="font-display mb-6 text-xl font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                   Pembuat Ringkasan Konsultasi
                 </h3>
 
@@ -2146,7 +2062,7 @@ export function IntroView({
                     <div>
                       <label
                         htmlFor="consult-name"
-                        className="mb-1.5 block text-sm font-medium text-[#2d0a10] dark:text-[#f5ece2]"
+                        className="mb-1.5 block text-sm font-medium text-[#0b1f3f] dark:text-[#edf3fc]"
                       >
                         Nama Lengkap <span className="text-red-700 dark:text-rose-400">*</span>
                       </label>
@@ -2161,10 +2077,10 @@ export function IntroView({
                           }
                         }}
                         placeholder="Contoh: Budi Santoso"
-                        className={`min-h-[44px] w-full rounded-lg border bg-white px-3.5 py-2.5 text-sm text-[#2d0a10] placeholder:text-stone-400 focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-gold-400 ${
+                        className={`min-h-[44px] w-full rounded-lg border bg-white px-3.5 py-2.5 text-sm text-[#0b1f3f] placeholder:text-stone-400 focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-gold-400 ${
                           consultErrors.name
                             ? 'border-red-600 dark:border-rose-500'
-                            : 'border-[#dfd2bd] dark:border-[#3b2328]'
+                            : 'border-[#bcd1ed] dark:border-[#21447a]'
                         }`}
                       />
                       {consultErrors.name && (
@@ -2178,7 +2094,7 @@ export function IntroView({
                     <div>
                       <label
                         htmlFor="consult-business"
-                        className="mb-1.5 block text-sm font-medium text-[#2d0a10] dark:text-[#f5ece2]"
+                        className="mb-1.5 block text-sm font-medium text-[#0b1f3f] dark:text-[#edf3fc]"
                       >
                         Nama Usaha / Komunitas
                       </label>
@@ -2188,7 +2104,7 @@ export function IntroView({
                         value={consultBusiness}
                         onChange={(e) => setConsultBusiness(e.target.value)}
                         placeholder="Contoh: Kopi Caringin Nusantara"
-                        className="min-h-[44px] w-full rounded-lg border border-[#dfd2bd] bg-white px-3.5 py-2.5 text-sm text-[#2d0a10] placeholder:text-stone-400 focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-gold-400"
+                        className="min-h-[44px] w-full rounded-lg border border-[#bcd1ed] bg-white px-3.5 py-2.5 text-sm text-[#0b1f3f] placeholder:text-stone-400 focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-gold-400"
                       />
                     </div>
                   </div>
@@ -2197,7 +2113,7 @@ export function IntroView({
                     <div>
                       <label
                         htmlFor="consult-contact"
-                        className="mb-1.5 block text-sm font-medium text-[#2d0a10] dark:text-[#f5ece2]"
+                        className="mb-1.5 block text-sm font-medium text-[#0b1f3f] dark:text-[#edf3fc]"
                       >
                         Nomor WhatsApp atau Email{' '}
                         <span className="text-red-700 dark:text-rose-400">*</span>
@@ -2216,10 +2132,10 @@ export function IntroView({
                           }
                         }}
                         placeholder="08xx-xxxx-xxxx atau email@usaha.com"
-                        className={`min-h-[44px] w-full rounded-lg border bg-white px-3.5 py-2.5 text-sm text-[#2d0a10] placeholder:text-stone-400 focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-gold-400 ${
+                        className={`min-h-[44px] w-full rounded-lg border bg-white px-3.5 py-2.5 text-sm text-[#0b1f3f] placeholder:text-stone-400 focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-gold-400 ${
                           consultErrors.contact
                             ? 'border-red-600 dark:border-rose-500'
-                            : 'border-[#dfd2bd] dark:border-[#3b2328]'
+                            : 'border-[#bcd1ed] dark:border-[#21447a]'
                         }`}
                       />
                       {consultErrors.contact && (
@@ -2233,7 +2149,7 @@ export function IntroView({
                     <div>
                       <label
                         htmlFor="consult-stage"
-                        className="mb-1.5 block text-sm font-medium text-[#2d0a10] dark:text-[#f5ece2]"
+                        className="mb-1.5 block text-sm font-medium text-[#0b1f3f] dark:text-[#edf3fc]"
                       >
                         Profil / Tahap Saat Ini
                       </label>
@@ -2241,7 +2157,7 @@ export function IntroView({
                         id="consult-stage"
                         value={consultStage}
                         onChange={(e) => setConsultStage(e.target.value)}
-                        className="min-h-[44px] w-full rounded-lg border border-[#dfd2bd] bg-white px-3.5 py-2.5 text-sm text-[#2d0a10] focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-gold-400"
+                        className="min-h-[44px] w-full rounded-lg border border-[#bcd1ed] bg-white px-3.5 py-2.5 text-sm text-[#0b1f3f] focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-gold-400"
                       >
                         {CONSULT_STAGES.map((stage) => (
                           <option key={stage} value={stage}>
@@ -2253,7 +2169,7 @@ export function IntroView({
                   </div>
 
                   <div>
-                    <p className="mb-2 block text-sm font-medium text-[#2d0a10] dark:text-[#f5ece2]">
+                    <p className="mb-2 block text-sm font-medium text-[#0b1f3f] dark:text-[#edf3fc]">
                       Layanan atau Produk yang Diminati
                     </p>
                     <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
@@ -2264,8 +2180,8 @@ export function IntroView({
                             key={service.id}
                             className={`flex cursor-pointer items-start gap-2.5 rounded-lg border p-3 transition-colors ${
                               checked
-                                ? 'border-maroon-700 bg-maroon-50/80 text-[#2d0a10] dark:border-gold-400/75 dark:bg-[#2d141a] dark:text-[#f5ece2]'
-                                : 'border-[#e6dbc8] bg-white text-[#4d2c31] hover:border-[#d6be90] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#cbb7ba] dark:hover:border-gold-400/40'
+                                ? 'border-maroon-700 bg-maroon-50/80 text-[#0b1f3f] dark:border-gold-400/75 dark:bg-[#2d141a] dark:text-[#edf3fc]'
+                                : 'border-[#c6d9f1] bg-white text-[#1e3a5f] hover:border-[#e6c656] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:border-gold-400/40'
                             }`}
                           >
                             <input
@@ -2286,7 +2202,7 @@ export function IntroView({
                   <div>
                     <label
                       htmlFor="consult-notes"
-                      className="mb-1.5 block text-sm font-medium text-[#2d0a10] dark:text-[#f5ece2]"
+                      className="mb-1.5 block text-sm font-medium text-[#0b1f3f] dark:text-[#edf3fc]"
                     >
                       Ceritakan Singkat Kebutuhan atau Kendala Anda
                     </label>
@@ -2296,7 +2212,7 @@ export function IntroView({
                       value={consultNotes}
                       onChange={(e) => setConsultNotes(e.target.value)}
                       placeholder="Contoh: Kami ingin membuat website katalog produk makanan ringan dan belajar cara promosi di Instagram secara bertahap."
-                      className="w-full rounded-lg border border-[#dfd2bd] bg-white px-3.5 py-2.5 text-sm text-[#2d0a10] placeholder:text-stone-400 focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-gold-400"
+                      className="w-full rounded-lg border border-[#bcd1ed] bg-white px-3.5 py-2.5 text-sm text-[#0b1f3f] placeholder:text-stone-400 focus:border-maroon-700 focus:ring-2 focus:ring-maroon-700/20 focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-gold-400"
                     />
                   </div>
 
@@ -2314,7 +2230,7 @@ export function IntroView({
                     <button
                       type="button"
                       onClick={handleCopyConsultSummary}
-                      className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg bg-[#f3ecdd] px-4 py-3 text-sm font-medium text-[#2d0a10] transition-colors hover:bg-[#e6dbc8] dark:bg-[#26181c] dark:text-[#f5ece2] dark:hover:bg-[#322025] whitespace-nowrap shrink-0"
+                      className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg bg-[#f3ecdd] px-4 py-3 text-sm font-medium text-[#0b1f3f] transition-colors hover:bg-[#c6d9f1] dark:bg-[#26181c] dark:text-[#edf3fc] dark:hover:bg-[#322025] whitespace-nowrap shrink-0"
                     >
                       {consultCopied ? (
                         <>
@@ -2347,12 +2263,12 @@ export function IntroView({
                         aria-hidden="true"
                       />
                       <div>
-                        <h4 className="font-display text-base font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                        <h4 className="font-display text-base font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                           {consultSaveState === 'saved'
                             ? 'Konsultasi Tercatat & Ringkasan Siap Dikirim'
                             : 'Ringkasan Konsultasi Siap Dikirim'}
                         </h4>
-                        <p className="mt-1 text-sm text-[#4d2c31] dark:text-[#cbb7ba]">
+                        <p className="mt-1 text-sm text-[#1e3a5f] dark:text-[#a3bad8]">
                           {consultSaveState === 'saved'
                             ? 'Permintaan konsultasi Anda sudah tercatat untuk tim Radena Digital. Klik salah satu kanal di bawah ini agar langsung terhubung lebih cepat:'
                             : 'Klik salah satu kanal di bawah ini untuk langsung terhubung dengan tim Radena Digital beserta rincian kebutuhan Anda:'}
@@ -2360,7 +2276,7 @@ export function IntroView({
                       </div>
                     </div>
 
-                    <pre className="whitespace-pre-wrap rounded-lg border border-emerald-200/80 bg-white p-3.5 font-sans text-xs leading-relaxed text-[#4d2c31] dark:border-emerald-900/80 dark:bg-[#1b1114] dark:text-[#dfd1c6]">
+                    <pre className="whitespace-pre-wrap rounded-lg border border-emerald-200/80 bg-white p-3.5 font-sans text-xs leading-relaxed text-[#1e3a5f] dark:border-emerald-900/80 dark:bg-[#0e2244] dark:text-[#c9d9ee]">
                       {consultSummaryText}
                     </pre>
 
@@ -2378,7 +2294,7 @@ export function IntroView({
 
                       <a
                         href={consultMailUrl}
-                        className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#dfd2bd] bg-white px-5 py-2.5 text-sm font-semibold text-[#2d0a10] transition-colors hover:bg-[#fbf8f3] dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:hover:bg-[#2c1b20]"
+                        className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#bcd1ed] bg-white px-5 py-2.5 text-sm font-semibold text-[#0b1f3f] transition-colors hover:bg-[#eef4fc] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:bg-[#2c1b20]"
                       >
                         <Mail className="h-4 w-4" aria-hidden="true" />
                         <span>Kirim via Email</span>
@@ -2389,19 +2305,19 @@ export function IntroView({
               </div>
 
               <div className="space-y-6 lg:col-span-5">
-                <div className="space-y-6 rounded-xl border border-[#e6dbc8] bg-white p-6 sm:p-8 dark:border-[#3b2328] dark:bg-[#1b1114]">
+                <div className="space-y-6 rounded-xl border border-[#c6d9f1] bg-white p-6 sm:p-8 dark:border-[#21447a] dark:bg-[#0e2244]">
                   <div>
-                    <h3 className="font-display text-lg font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                    <h3 className="font-display text-lg font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                       Kanal Kontak Resmi
                     </h3>
-                    <p className="mt-1 text-sm text-[#6e5357] dark:text-[#cbb7ba]">
+                    <p className="mt-1 text-sm text-[#445978] dark:text-[#a3bad8]">
                       Terhubung langsung tanpa perantara dengan tim pendampingan kami.
                     </p>
                   </div>
 
-                  <div className="space-y-5 divide-y divide-[#f0e6d6] dark:divide-[#3b2328]">
+                  <div className="space-y-5 divide-y divide-[#d8e5f6] dark:divide-[#21447a]">
                     <div className="pt-1">
-                      <div className="mb-1 flex items-center gap-2 text-xs font-medium text-[#6e5357] dark:text-[#cbb7ba]">
+                      <div className="mb-1 flex items-center gap-2 text-xs font-medium text-[#445978] dark:text-[#a3bad8]">
                         <Phone
                           className="h-3.5 w-3.5 text-maroon-700 dark:text-gold-400"
                           aria-hidden="true"
@@ -2412,14 +2328,14 @@ export function IntroView({
                         href={`https://wa.me/${COMPANY_PROFILE.whatsappPrimaryInternational}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-display text-lg font-bold text-[#2d0a10] transition-colors hover:text-maroon-700 tabular-nums dark:text-[#f5ece2] dark:hover:text-gold-300"
+                        className="font-display text-lg font-bold text-[#0b1f3f] transition-colors hover:text-maroon-700 tabular-nums dark:text-[#edf3fc] dark:hover:text-gold-300"
                       >
                         {COMPANY_PROFILE.whatsappPrimary}
                       </a>
                     </div>
 
                     <div className="pt-4">
-                      <div className="mb-1 flex items-center gap-2 text-xs font-medium text-[#6e5357] dark:text-[#cbb7ba]">
+                      <div className="mb-1 flex items-center gap-2 text-xs font-medium text-[#445978] dark:text-[#a3bad8]">
                         <Mail
                           className="h-3.5 w-3.5 text-maroon-700 dark:text-gold-400"
                           aria-hidden="true"
@@ -2428,27 +2344,27 @@ export function IntroView({
                       </div>
                       <a
                         href={`mailto:${COMPANY_PROFILE.email}`}
-                        className="text-base font-semibold text-[#2d0a10] transition-colors hover:text-maroon-700 dark:text-[#f5ece2] dark:hover:text-gold-300"
+                        className="text-base font-semibold text-[#0b1f3f] transition-colors hover:text-maroon-700 dark:text-[#edf3fc] dark:hover:text-gold-300"
                       >
                         {COMPANY_PROFILE.email}
                       </a>
                     </div>
 
                     <div className="pt-4">
-                      <div className="mb-1 flex items-center gap-2 text-xs font-medium text-[#6e5357] dark:text-[#cbb7ba]">
+                      <div className="mb-1 flex items-center gap-2 text-xs font-medium text-[#445978] dark:text-[#a3bad8]">
                         <MapPin
                           className="h-3.5 w-3.5 text-maroon-700 dark:text-gold-400"
                           aria-hidden="true"
                         />
                         <span>Alamat Operasional</span>
                       </div>
-                      <p className="text-sm font-semibold leading-relaxed text-[#2d0a10] dark:text-[#f5ece2]">
+                      <p className="text-sm font-semibold leading-relaxed text-[#0b1f3f] dark:text-[#edf3fc]">
                         {COMPANY_PROFILE.addressPrimary}
                       </p>
                     </div>
 
                     <div className="pt-4">
-                      <p className="mb-2 text-xs font-medium text-[#6e5357] dark:text-[#cbb7ba]">
+                      <p className="mb-2 text-xs font-medium text-[#445978] dark:text-[#a3bad8]">
                         Website &amp; Media Sosial Resmi
                       </p>
                       <div className="grid grid-cols-1 gap-2.5 text-sm sm:grid-cols-2">
@@ -2456,37 +2372,37 @@ export function IntroView({
                           href={`https://${COMPANY_PROFILE.websitePrimary}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center justify-between rounded-lg border border-[#e6dbc8] px-3.5 py-2.5 font-medium text-[#2d0a10] transition-colors hover:border-maroon-700 dark:border-[#3b2328] dark:text-[#f5ece2] dark:hover:border-gold-400"
+                          className="inline-flex items-center justify-between rounded-lg border border-[#c6d9f1] px-3.5 py-2.5 font-medium text-[#0b1f3f] transition-colors hover:border-maroon-700 dark:border-[#21447a] dark:text-[#edf3fc] dark:hover:border-gold-400"
                         >
                           <span>{COMPANY_PROFILE.websitePrimary}</span>
-                          <ExternalLink className="h-3.5 w-3.5 text-[#8c7275]" aria-hidden="true" />
+                          <ExternalLink className="h-3.5 w-3.5 text-[#5a7191]" aria-hidden="true" />
                         </a>
                         <a
                           href={`https://${COMPANY_PROFILE.websiteSecondary}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center justify-between rounded-lg border border-[#e6dbc8] px-3.5 py-2.5 font-medium text-[#2d0a10] transition-colors hover:border-maroon-700 dark:border-[#3b2328] dark:text-[#f5ece2] dark:hover:border-gold-400"
+                          className="inline-flex items-center justify-between rounded-lg border border-[#c6d9f1] px-3.5 py-2.5 font-medium text-[#0b1f3f] transition-colors hover:border-maroon-700 dark:border-[#21447a] dark:text-[#edf3fc] dark:hover:border-gold-400"
                         >
                           <span>{COMPANY_PROFILE.websiteSecondary}</span>
-                          <ExternalLink className="h-3.5 w-3.5 text-[#8c7275]" aria-hidden="true" />
+                          <ExternalLink className="h-3.5 w-3.5 text-[#5a7191]" aria-hidden="true" />
                         </a>
                         <a
                           href={COMPANY_PROFILE.instagramUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center justify-between rounded-lg border border-[#e6dbc8] px-3.5 py-2.5 font-medium text-[#2d0a10] transition-colors hover:border-maroon-700 dark:border-[#3b2328] dark:text-[#f5ece2] dark:hover:border-gold-400"
+                          className="inline-flex items-center justify-between rounded-lg border border-[#c6d9f1] px-3.5 py-2.5 font-medium text-[#0b1f3f] transition-colors hover:border-maroon-700 dark:border-[#21447a] dark:text-[#edf3fc] dark:hover:border-gold-400"
                         >
                           <span>IG: {COMPANY_PROFILE.instagramHandle}</span>
-                          <ExternalLink className="h-3.5 w-3.5 text-[#8c7275]" aria-hidden="true" />
+                          <ExternalLink className="h-3.5 w-3.5 text-[#5a7191]" aria-hidden="true" />
                         </a>
                         <a
                           href={COMPANY_PROFILE.youtubeUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center justify-between rounded-lg border border-[#e6dbc8] px-3.5 py-2.5 font-medium text-[#2d0a10] transition-colors hover:border-maroon-700 dark:border-[#3b2328] dark:text-[#f5ece2] dark:hover:border-gold-400"
+                          className="inline-flex items-center justify-between rounded-lg border border-[#c6d9f1] px-3.5 py-2.5 font-medium text-[#0b1f3f] transition-colors hover:border-maroon-700 dark:border-[#21447a] dark:text-[#edf3fc] dark:hover:border-gold-400"
                         >
                           <span>YT: {COMPANY_PROFILE.youtubeHandle}</span>
-                          <ExternalLink className="h-3.5 w-3.5 text-[#8c7275]" aria-hidden="true" />
+                          <ExternalLink className="h-3.5 w-3.5 text-[#5a7191]" aria-hidden="true" />
                         </a>
                       </div>
                     </div>
@@ -2499,10 +2415,10 @@ export function IntroView({
       </main>
 
       {/* FOOTER */}
-      <footer className="border-t border-maroon-800 bg-maroon-900 py-12 text-stone-100 dark:border-[#3b2328] dark:bg-[#19090d]">
+      <footer className="border-t border-maroon-800 bg-maroon-900 py-12 text-stone-100 dark:border-[#21447a] dark:bg-[#071a38]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 items-start gap-8 border-b border-maroon-800 pb-10 md:grid-cols-12 lg:gap-12 dark:border-[#3b2328]">
-            <div className="space-y-3 md:col-span-5">
+          <div className="grid grid-cols-1 items-start gap-8 border-b border-maroon-800 pb-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10 dark:border-[#21447a]">
+            <div className="space-y-3 sm:col-span-2 lg:col-span-4">
               <a href="#beranda" aria-label={COMPANY_PROFILE.name} className="inline-block">
                 <img
                   src={logoFooterImg}
@@ -2513,43 +2429,56 @@ export function IntroView({
               <p className="text-sm font-medium text-gold-300">
                 Belajar Digital, Pelan Tapi Pasti.
               </p>
-              <p className="max-w-md text-sm leading-relaxed text-stone-200">
-                Agensi digital dan mitra pendampingan UMKM yang menghadirkan pengembangan website, edukasi bisnis praktis, serta produk digital siap pakai sejak 2021.
+              <p className="max-w-sm text-sm leading-relaxed text-stone-200">
+                Agensi digital dan mitra pendampingan UMKM yang menghadirkan website, edukasi praktis, serta produk digital siap pakai sejak 2021.
               </p>
             </div>
 
-            <div className="space-y-3 md:col-span-3">
+            <div className="space-y-3 lg:col-span-2">
               <p className="text-xs font-semibold tracking-wide text-gold-300">
-                Navigasi &amp; Portal
+                Menu Website
               </p>
               <ul className="space-y-2 text-sm text-stone-200">
                 <li>
-                  <a href="#tentang" className="transition-colors hover:text-gold-300">
-                    Tentang &amp; Identitas
-                  </a>
-                </li>
-                <li>
-                  <a href="#visi-misi" className="transition-colors hover:text-gold-300">
-                    Visi &amp; Misi
+                  <a href="#beranda" className="transition-colors hover:text-gold-300">
+                    Beranda
                   </a>
                 </li>
                 <li>
                   <a href="#layanan" className="transition-colors hover:text-gold-300">
-                    Layanan &amp; Produk Digital
+                    Layanan
                   </a>
                 </li>
                 <li>
-                  <a href="#nilai" className="transition-colors hover:text-gold-300">
-                    Nilai Perusahaan
+                  <a href="#tentang" className="transition-colors hover:text-gold-300">
+                    Tentang
                   </a>
                 </li>
+                <li>
+                  <a href="#testimoni" className="transition-colors hover:text-gold-300">
+                    Testimoni
+                  </a>
+                </li>
+                <li>
+                  <a href="#kontak" className="transition-colors hover:text-gold-300">
+                    Kontak
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div className="space-y-3 lg:col-span-3">
+              <p className="text-xs font-semibold tracking-wide text-gold-300">
+                Portal &amp; Blog
+              </p>
+              <ul className="space-y-2 text-sm text-stone-200">
                 <li>
                   <button
                     type="button"
                     onClick={() => onEnterProducts('all')}
                     className="font-medium text-gold-300 transition-colors hover:text-gold-200"
                   >
-                    Portal Mesin Digital
+                    Portal Mesin Aset Digital
                   </button>
                 </li>
                 <li>
@@ -2584,7 +2513,7 @@ export function IntroView({
               </ul>
             </div>
 
-            <div className="space-y-3 md:col-span-4">
+            <div className="space-y-3 lg:col-span-3">
               <p className="text-xs font-semibold tracking-wide text-gold-300">
                 Kantor &amp; Kanal Resmi
               </p>
@@ -2696,18 +2625,18 @@ export function IntroView({
             setInspectedService(null);
           }
         }}
-        className="m-auto max-h-[90dvh] w-[min(600px,calc(100%-32px))] overflow-y-auto rounded-2xl border border-[#e6dbc8] bg-white p-0 text-[#2d0a10] shadow-2xl backdrop:bg-[#1f060a]/65 backdrop:backdrop-blur-xs dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2]"
+        className="m-auto max-h-[90dvh] w-[min(600px,calc(100%-32px))] overflow-y-auto rounded-2xl border border-[#c6d9f1] bg-white p-0 text-[#0b1f3f] shadow-2xl backdrop:bg-[#05142d]/65 backdrop:backdrop-blur-xs dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc]"
       >
         {inspectedService && (
           <div className="p-6 sm:p-8">
-            <div className="flex items-start justify-between gap-4 border-b border-[#eae0d0] pb-4 dark:border-[#3b2328]">
+            <div className="flex items-start justify-between gap-4 border-b border-[#cfe0f5] pb-4 dark:border-[#21447a]">
               <div>
                 <p className="font-mono text-xs font-medium text-gold-700 tabular-nums dark:text-gold-400">
                   Layanan {inspectedService.number} · {inspectedService.categoryLabel}
                 </p>
                 <h3
                   id="service-detail-title"
-                  className="font-display mt-1 text-xl font-bold text-[#2d0a10] sm:text-2xl dark:text-[#f5ece2]"
+                  className="font-display mt-1 text-xl font-bold text-[#0b1f3f] sm:text-2xl dark:text-[#edf3fc]"
                 >
                   {inspectedService.title}
                 </h3>
@@ -2716,7 +2645,7 @@ export function IntroView({
                 type="button"
                 onClick={() => setInspectedService(null)}
                 aria-label="Tutup detail layanan"
-                className="inline-grid h-9 w-9 shrink-0 place-items-center rounded-lg text-[#6e5357] hover:bg-[#f8ecee] hover:text-[#6b1420] dark:text-[#cbb7ba] dark:hover:bg-[#2b151a] dark:hover:text-gold-300"
+                className="inline-grid h-9 w-9 shrink-0 place-items-center rounded-lg text-[#445978] hover:bg-[#fde7eb] hover:text-[#c8102e] dark:text-[#a3bad8] dark:hover:bg-[#17315e] dark:hover:text-gold-300"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -2724,7 +2653,7 @@ export function IntroView({
 
             <div className="mt-5 space-y-5">
               {inspectedService.image && (
-                <div className="aspect-[16/10] w-full overflow-hidden rounded-xl border border-[#e6dbc8] bg-stone-100 dark:border-[#3b2328] dark:bg-[#231519]">
+                <div className="aspect-[16/10] w-full overflow-hidden rounded-xl border border-[#c6d9f1] bg-stone-100 dark:border-[#21447a] dark:bg-[#132b54]">
                   <SafeProfileImage
                     src={inspectedService.image}
                     alt={inspectedService.imageAlt ?? inspectedService.title}
@@ -2735,7 +2664,7 @@ export function IntroView({
                 </div>
               )}
 
-              <p className="text-sm leading-relaxed text-[#4d2c31] sm:text-base dark:text-[#dfd1c6]">
+              <p className="text-sm leading-relaxed text-[#1e3a5f] sm:text-base dark:text-[#c9d9ee]">
                 {inspectedService.fullDesc}
               </p>
 
@@ -2747,7 +2676,7 @@ export function IntroView({
                   {inspectedService.deliverables.map((d) => (
                     <li
                       key={d}
-                      className="flex items-start gap-2.5 text-sm text-[#4d2c31] dark:text-[#dfd1c6]"
+                      className="flex items-start gap-2.5 text-sm text-[#1e3a5f] dark:text-[#c9d9ee]"
                     >
                       <CheckCircle2
                         className="mt-0.5 h-4 w-4 shrink-0 text-maroon-700 dark:text-gold-400"
@@ -2759,29 +2688,29 @@ export function IntroView({
                 </ul>
               </div>
 
-              <div className="grid grid-cols-1 gap-3 rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-4 sm:grid-cols-2 dark:border-[#3b2328] dark:bg-[#231519]">
+              <div className="grid grid-cols-1 gap-3 rounded-xl border border-[#cfe0f5] bg-[#eef4fc] p-4 sm:grid-cols-2 dark:border-[#21447a] dark:bg-[#132b54]">
                 <div>
-                  <p className="flex items-center gap-1.5 text-xs font-semibold text-[#6e5357] dark:text-[#cbb7ba]">
+                  <p className="flex items-center gap-1.5 text-xs font-semibold text-[#445978] dark:text-[#a3bad8]">
                     <Users className="h-3.5 w-3.5 text-maroon-700 dark:text-gold-400" />
                     Cocok Untuk
                   </p>
-                  <p className="mt-1 text-xs leading-relaxed font-medium text-[#2d0a10] dark:text-[#f5ece2]">
+                  <p className="mt-1 text-xs leading-relaxed font-medium text-[#0b1f3f] dark:text-[#edf3fc]">
                     {inspectedService.suitableFor}
                   </p>
                 </div>
                 <div>
-                  <p className="flex items-center gap-1.5 text-xs font-semibold text-[#6e5357] dark:text-[#cbb7ba]">
+                  <p className="flex items-center gap-1.5 text-xs font-semibold text-[#445978] dark:text-[#a3bad8]">
                     <Clock className="h-3.5 w-3.5 text-maroon-700 dark:text-gold-400" />
                     Estimasi Pengerjaan
                   </p>
-                  <p className="mt-1 text-xs leading-relaxed font-medium text-[#2d0a10] dark:text-[#f5ece2]">
+                  <p className="mt-1 text-xs leading-relaxed font-medium text-[#0b1f3f] dark:text-[#edf3fc]">
                     {inspectedService.timeline}
                   </p>
                 </div>
               </div>
             </div>
 
-            <div className="mt-6 flex flex-wrap items-center justify-end gap-3 border-t border-[#eae0d0] pt-5 dark:border-[#3b2328]">
+            <div className="mt-6 flex flex-wrap items-center justify-end gap-3 border-t border-[#cfe0f5] pt-5 dark:border-[#21447a]">
               {inspectedService.id === 'produk-digital' && (
                 <button
                   type="button"
@@ -2789,7 +2718,7 @@ export function IntroView({
                     setInspectedService(null);
                     onEnterProducts('all');
                   }}
-                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-[#d6be90] bg-[#fbf3dc] px-4 py-2 text-xs font-bold text-[#570d14] hover:bg-[#f6ebc8] dark:border-gold-400/50 dark:bg-[#261b12] dark:text-gold-300"
+                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-[#e6c656] bg-[#fef9c3] px-4 py-2 text-xs font-bold text-[#c8102e] hover:bg-[#fef08a] dark:border-gold-400/50 dark:bg-[#17253e] dark:text-gold-300"
                 >
                   <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Buka Katalog Portal</span>

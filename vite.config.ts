@@ -83,12 +83,12 @@ export default defineConfig(() => {
               includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'icon.svg'],
               manifest: {
                 id: '/',
-                name: 'Mesin Digital — Radena Digital',
-                short_name: 'MesinDigital',
+                name: 'Mesin Aset Digital — Radena Digital',
+                short_name: 'Mesin Aset',
                 description:
                   'Portal Mesin Aset Digital: 1.420+ tools, eBook, kelas video, 427 prompt AI, dan 68 hook konten UMKM.',
-                theme_color: '#6B1420',
-                background_color: '#fbf7ec',
+                theme_color: '#0b2e66',
+                background_color: '#f3f7fd',
                 display: 'standalone',
                 orientation: 'portrait-primary',
                 start_url: '/',

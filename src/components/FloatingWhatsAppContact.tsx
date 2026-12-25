@@ -67,7 +67,7 @@ export function FloatingWhatsAppContact({
 
   function buildWhatsAppUrl(): string {
     const lines = [
-      'Halo Radena Digital, saya ingin menghubungi melalui Portal Mesin Digital:',
+      'Halo Radena Digital, saya ingin menghubungi melalui Portal Mesin Aset Digital:',
       '',
       `*Nama:* ${fullName.trim()}`,
       `*No. HP / WA:* ${phone.trim()}`,
@@ -141,7 +141,7 @@ export function FloatingWhatsAppContact({
             aria-label="Hubungi Kami via WhatsApp"
             aria-haspopup="dialog"
             aria-expanded={open}
-            className="inline-flex h-12 w-12 items-center justify-center gap-2 rounded-full border border-[#e5bc5b]/45 bg-[#15803d] text-xs font-extrabold text-white shadow-lg transition-transform duration-150 hover:-translate-y-0.5 hover:bg-[#166534] active:translate-y-0 sm:h-11 sm:w-auto sm:px-4 sm:text-[13px] whitespace-nowrap"
+            className="inline-flex h-12 w-12 items-center justify-center gap-2 rounded-full border border-[#facc15]/45 bg-[#15803d] text-xs font-extrabold text-white shadow-lg transition-transform duration-150 hover:-translate-y-0.5 hover:bg-[#166534] active:translate-y-0 sm:h-11 sm:w-auto sm:px-4 sm:text-[13px] whitespace-nowrap"
           >
             <WhatsAppIcon className="h-5 w-5 shrink-0 text-white sm:h-[17px] sm:w-[17px]" />
             <span className="hidden sm:inline">Hubungi Kami</span>
@@ -161,20 +161,20 @@ export function FloatingWhatsAppContact({
             handleCloseModal();
           }
         }}
-        className="m-auto w-[min(510px,calc(100%-24px))] max-h-[92dvh] overflow-y-auto rounded-[22px] border border-[#e6dbc8] bg-white p-0 text-[#2d0a10] shadow-2xl backdrop:bg-[#1f060a]/65 backdrop:backdrop-blur-xs dark:border-[#3b2328] dark:bg-[#1b1114] dark:text-[#f5ece2]"
+        className="m-auto w-[min(510px,calc(100%-24px))] max-h-[92dvh] overflow-y-auto rounded-[22px] border border-[#c6d9f1] bg-white p-0 text-[#0b1f3f] shadow-2xl backdrop:bg-[#05142d]/65 backdrop:backdrop-blur-xs dark:border-[#21447a] dark:bg-[#0e2244] dark:text-[#edf3fc]"
       >
         {open && (
-          <div className="overflow-hidden rounded-[22px] bg-white dark:bg-[#1b1114]">
+          <div className="overflow-hidden rounded-[22px] bg-white dark:bg-[#0e2244]">
             {/* Maroon-to-Amber Header matching reference popup */}
-            <div className="relative bg-gradient-to-r from-[#4e0b12] via-[#6b1420] to-[#984a08] px-4 py-4 text-white sm:px-6 sm:py-5">
+            <div className="relative bg-gradient-to-r from-[#8f0a1f] via-[#c8102e] to-[#984a08] px-4 py-4 text-white sm:px-6 sm:py-5">
               <div className="pr-11">
                 <h2
                   id="wa-contact-title"
-                  className="font-display-serif text-[20px] font-bold leading-tight tracking-tight text-[#e5bc5b] sm:text-[24px]"
+                  className="font-display-serif text-[20px] font-bold leading-tight tracking-tight text-[#facc15] sm:text-[24px]"
                 >
                   Hubungi Radena Digital
                 </h2>
-                <p className="mt-1 inline-flex items-center gap-1.5 text-xs font-medium text-[#f5e8da]/90">
+                <p className="mt-1 inline-flex items-center gap-1.5 text-xs font-medium text-[#e8f0fc]/90">
                   <MessageCircle className="h-3.5 w-3.5 shrink-0 text-[#4ade80]" />
                   <span>Online · Fast Response</span>
                 </p>
@@ -192,12 +192,12 @@ export function FloatingWhatsAppContact({
 
             {/* Form Body */}
             <form onSubmit={handleSubmit} noValidate className="grid gap-3.5 px-4 py-4 sm:gap-4 sm:px-6 sm:py-5">
-              <p className="text-[13px] leading-relaxed text-[#475569] dark:text-[#cbb7ba]">
+              <p className="text-[13px] leading-relaxed text-[#475569] dark:text-[#a3bad8]">
                 Lengkapi data singkat berikut untuk terhubung langsung via WhatsApp.
               </p>
 
               <div className="grid gap-3.5 sm:grid-cols-2">
-                <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                   <span>
                     Nama Lengkap <span className="text-[#dc2626] dark:text-rose-400">*</span>
                   </span>
@@ -212,11 +212,11 @@ export function FloatingWhatsAppContact({
                       if (preparedWaUrl) setPreparedWaUrl('');
                     }}
                     placeholder="Contoh: Budi Santoso"
-                    className="h-10 w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[13px] font-medium text-[#2d0a10] placeholder:text-[#94a3b8] focus:border-[#c9961a] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#28181c]"
+                    className="h-10 w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[13px] font-medium text-[#0b1f3f] placeholder:text-[#94a3b8] focus:border-[#ca8a04] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#28181c]"
                   />
                 </label>
 
-                <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                   <span>
                     No. HP / WA <span className="text-[#dc2626] dark:text-rose-400">*</span>
                   </span>
@@ -231,11 +231,11 @@ export function FloatingWhatsAppContact({
                       if (preparedWaUrl) setPreparedWaUrl('');
                     }}
                     placeholder="0812xxxx"
-                    className="h-10 w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[13px] font-medium text-[#2d0a10] placeholder:text-[#94a3b8] focus:border-[#c9961a] focus:bg-white focus:outline-none tabular-nums dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#28181c]"
+                    className="h-10 w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[13px] font-medium text-[#0b1f3f] placeholder:text-[#94a3b8] focus:border-[#ca8a04] focus:bg-white focus:outline-none tabular-nums dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#28181c]"
                   />
                 </label>
 
-                <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                   <span>
                     Asal / Kota <span className="text-[#dc2626] dark:text-rose-400">*</span>
                   </span>
@@ -250,14 +250,14 @@ export function FloatingWhatsAppContact({
                       if (preparedWaUrl) setPreparedWaUrl('');
                     }}
                     placeholder="Contoh: Bogor"
-                    className="h-10 w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[13px] font-medium text-[#2d0a10] placeholder:text-[#94a3b8] focus:border-[#c9961a] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#28181c]"
+                    className="h-10 w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[13px] font-medium text-[#0b1f3f] placeholder:text-[#94a3b8] focus:border-[#ca8a04] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#28181c]"
                   />
                 </label>
 
-                <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+                <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                   <span>
                     Email{' '}
-                    <span className="font-medium text-[#64748b] dark:text-[#9c8488]">
+                    <span className="font-medium text-[#64748b] dark:text-[#6f86a6]">
                       (Opsional)
                     </span>
                   </span>
@@ -271,12 +271,12 @@ export function FloatingWhatsAppContact({
                       if (preparedWaUrl) setPreparedWaUrl('');
                     }}
                     placeholder="nama@email.com"
-                    className="h-10 w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[13px] font-medium text-[#2d0a10] placeholder:text-[#94a3b8] focus:border-[#c9961a] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#28181c]"
+                    className="h-10 w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[13px] font-medium text-[#0b1f3f] placeholder:text-[#94a3b8] focus:border-[#ca8a04] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#28181c]"
                   />
                 </label>
               </div>
 
-              <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+              <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                 <span>
                   Jenis Keperluan <span className="text-[#dc2626] dark:text-rose-400">*</span>
                 </span>
@@ -287,7 +287,7 @@ export function FloatingWhatsAppContact({
                       setNeedType(e.target.value);
                       if (preparedWaUrl) setPreparedWaUrl('');
                     }}
-                    className="h-11 w-full appearance-none rounded-full border-2 border-[#b48a12] bg-white pr-10 pl-4 text-[13px] font-semibold text-[#2d0a10] focus:border-[#8f6a08] focus:outline-none dark:border-[#e5bc5b]/70 dark:bg-[#231519] dark:text-[#f5ece2] dark:focus:border-[#e5bc5b]"
+                    className="h-11 w-full appearance-none rounded-full border-2 border-[#b48a12] bg-white pr-10 pl-4 text-[13px] font-semibold text-[#0b1f3f] focus:border-[#8f6a08] focus:outline-none dark:border-[#facc15]/70 dark:bg-[#132b54] dark:text-[#edf3fc] dark:focus:border-[#facc15]"
                   >
                     {KEPERLUAN_OPTIONS.map((option) => (
                       <option key={option} value={option}>
@@ -297,12 +297,12 @@ export function FloatingWhatsAppContact({
                   </select>
                   <ChevronDown
                     aria-hidden="true"
-                    className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-[#4e0b12] dark:text-[#e5bc5b]"
+                    className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-[#8f0a1f] dark:text-[#facc15]"
                   />
                 </div>
               </label>
 
-              <label className="grid gap-1.5 text-xs font-bold text-[#2d0a10] dark:text-[#f5ece2]">
+              <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
                 <span>
                   Isi Pesan / Keperluan <span className="text-[#dc2626] dark:text-rose-400">*</span>
                 </span>
@@ -317,14 +317,14 @@ export function FloatingWhatsAppContact({
                     if (preparedWaUrl) setPreparedWaUrl('');
                   }}
                   placeholder="Tuliskan pertanyaan, konsultasi, atau kebutuhan digital Anda..."
-                  className="w-full resize-y rounded-xl border border-[#e2e8f0] bg-[#f8fafc] p-3.5 text-[13px] font-medium leading-relaxed text-[#2d0a10] placeholder:text-[#94a3b8] focus:border-[#c9961a] focus:bg-white focus:outline-none dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#f5ece2] dark:placeholder:text-[#9c8488] dark:focus:border-[#e5bc5b] dark:focus:bg-[#28181c]"
+                  className="w-full resize-y rounded-xl border border-[#e2e8f0] bg-[#f8fafc] p-3.5 text-[13px] font-medium leading-relaxed text-[#0b1f3f] placeholder:text-[#94a3b8] focus:border-[#ca8a04] focus:bg-white focus:outline-none dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:placeholder:text-[#6f86a6] dark:focus:border-[#facc15] dark:focus:bg-[#28181c]"
                 />
               </label>
 
               {error && (
                 <div
                   role="alert"
-                  className="rounded-xl border border-[#f0c7d0] bg-[#fff0f2] px-3.5 py-2.5 text-xs font-semibold text-[#932e4c] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
+                  className="rounded-xl border border-[#f7b4be] bg-[#feecef] px-3.5 py-2.5 text-xs font-semibold text-[#c8102e] dark:border-rose-800 dark:bg-rose-950/50 dark:text-rose-200"
                 >
                   {error}
                 </div>
@@ -353,7 +353,7 @@ export function FloatingWhatsAppContact({
 
               <button
                 type="submit"
-                className="mt-1 inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#f4b41a] px-6 text-sm font-extrabold text-[#2d0a10] shadow-sm transition-colors duration-150 hover:bg-[#e1a20e] whitespace-nowrap"
+                className="mt-1 inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#f4b41a] px-6 text-sm font-extrabold text-[#0b1f3f] shadow-sm transition-colors duration-150 hover:bg-[#e1a20e] whitespace-nowrap"
               >
                 <span>Kirim ke WhatsApp</span>
                 <Send className="h-4 w-4" />
