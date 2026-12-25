@@ -11,6 +11,7 @@ import {
   Crown,
   Download,
   ExternalLink,
+  FileCode2,
   FolderPlus,
   Image as ImageIcon,
   KeyRound,
@@ -137,11 +138,86 @@ export function AdminView({
   } | null>(null);
 
   const [adminTab, setAdminTab] = useState<
-    'course' | 'ecourse' | 'users' | 'consultations' | 'members' | 'promo'
+    'course' | 'ecourse' | 'users' | 'consultations' | 'members' | 'promo' | 'export'
   >('course');
   const [copiedPromoId, setCopiedPromoId] = useState<string | null>(null);
   const [downloadingPromoId, setDownloadingPromoId] = useState<string | null>(null);
   const promoImgRefs = React.useRef<Record<string, HTMLImageElement | null>>({});
+  const [exportInfo, setExportInfo] = useState<{
+    exists: boolean;
+    fileName: string;
+    sizeBytes: number;
+    updatedAt: string | null;
+  } | null>(null);
+  const [exportInfoLoading, setExportInfoLoading] = useState(false);
+  const [exportDownloading, setExportDownloading] = useState(false);
+  const [exportError, setExportError] = useState('');
+
+  const loadExportInfo = React.useCallback(async () => {
+    if (!firebaseUser || !isAdmin) return;
+    setExportInfoLoading(true);
+    setExportError('');
+    try {
+      const token = await firebaseUser.getIdToken();
+      const res = await fetch('/api/admin/export-html/info', {
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      if (!res.ok) {
+        const body = (await res.json().catch(() => null)) as { message?: string } | null;
+        throw new Error(body?.message || 'Gagal memuat informasi file HTML.');
+      }
+      const data = (await res.json()) as {
+        exists: boolean;
+        fileName: string;
+        sizeBytes: number;
+        updatedAt: string | null;
+      };
+      setExportInfo(data);
+    } catch (err) {
+      setExportError(err instanceof Error ? err.message : 'Gagal memuat informasi file HTML.');
+    } finally {
+      setExportInfoLoading(false);
+    }
+  }, [firebaseUser, isAdmin]);
+
+  React.useEffect(() => {
+    if (adminTab === 'export' && isAdmin && firebaseUser) {
+      void loadExportInfo();
+    }
+  }, [adminTab, isAdmin, firebaseUser, loadExportInfo]);
+
+  async function handleDownloadSingleHtml() {
+    if (!firebaseUser) return;
+    setExportDownloading(true);
+    setExportError('');
+    try {
+      const token = await firebaseUser.getIdToken();
+      const res = await fetch('/api/admin/export-html', {
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      if (!res.ok) {
+        const body = (await res.json().catch(() => null)) as { message?: string } | null;
+        throw new Error(body?.message || 'Gagal mengunduh file HTML tunggal.');
+      }
+      const blob = await res.blob();
+      const objectUrl = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = objectUrl;
+      link.download = exportInfo?.fileName || 'mesin-digital-web.html';
+      link.style.display = 'none';
+      document.body.appendChild(link);
+      link.click();
+      setTimeout(() => {
+        document.body.removeChild(link);
+        URL.revokeObjectURL(objectUrl);
+      }, 2000);
+      onNotify(`File ${exportInfo?.fileName || 'mesin-digital-web.html'} berhasil diunduh.`);
+    } catch (err) {
+      setExportError(err instanceof Error ? err.message : 'Gagal mengunduh file HTML tunggal.');
+    } finally {
+      setExportDownloading(false);
+    }
+  }
 
   // Interactive Course Form
   const [courseTitle, setCourseTitle] = useState('');
@@ -1233,6 +1309,20 @@ export function AdminView({
         >
           <ImageIcon className="h-4 w-4" />
           Promo Medsos (6)
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={adminTab === 'export'}
+          onClick={() => setAdminTab('export')}
+          className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
+            adminTab === 'export'
+              ? 'bg-[#6b1420] text-white'
+              : 'text-[#6e5357] hover:bg-[#fbf8f3] dark:text-[#cbb7ba] dark:hover:bg-[#231519]'
+          }`}
+        >
+          <FileCode2 className="h-4 w-4" />
+          Unduh HTML (1 File)
         </button>
       </div>
 
@@ -2730,6 +2820,101 @@ export function AdminView({
                 ))}
               </div>
             )}
+          </div>
+        </div>
+      ) : adminTab === 'export' ? (
+        <div className="grid gap-6">
+          <div className="rounded-2xl border border-[#eae0d0] bg-white p-6 dark:border-[#3b2328] dark:bg-[#1b1114]">
+            <div className="flex flex-wrap items-start justify-between gap-4">
+              <div className="max-w-2xl">
+                <h2 className="text-lg font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  Unduh Web 1 File HTML (Standalone)
+                </h2>
+                <p className="mt-1 text-xs leading-relaxed text-[#6e5357] dark:text-[#cbb7ba]">
+                  Seluruh tampilan web Mesin Digital (HTML, CSS, JavaScript, ikon, gambar, 1.420+ katalog, 427 Prompt AI, dan 68 Hook konten) dikemas menjadi 1 file HTML mandiri khusus Admin untuk backup atau dibuka langsung di browser.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => void loadExportInfo()}
+                disabled={exportInfoLoading}
+                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#eae0d0] bg-[#fbf8f3] px-3 text-xs font-bold text-[#6b1420] transition-colors hover:bg-[#f3ebde] disabled:opacity-60 dark:border-[#3b2328] dark:bg-[#231519] dark:text-[#e5bc5b] dark:hover:bg-[#2e1c21]"
+              >
+                <RefreshCw className={`h-3.5 w-3.5 ${exportInfoLoading ? 'animate-spin' : ''}`} />
+                Perbarui Info
+              </button>
+            </div>
+
+            {exportError && (
+              <div className="mt-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-xs font-semibold text-red-700 dark:border-red-900/50 dark:bg-red-950/30 dark:text-red-300">
+                {exportError}
+              </div>
+            )}
+
+            <div className="mt-5 grid gap-4 sm:grid-cols-3">
+              <div className="rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-4 dark:border-[#3b2328] dark:bg-[#231519]">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#6e5357] dark:text-[#cbb7ba]">
+                  Nama File
+                </p>
+                <p className="mt-1 text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2] break-all">
+                  {exportInfo?.fileName ?? 'mesin-digital-web.html'}
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-4 dark:border-[#3b2328] dark:bg-[#231519]">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#6e5357] dark:text-[#cbb7ba]">
+                  Ukuran File
+                </p>
+                <p className="mt-1 text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  {exportInfoLoading
+                    ? 'Memuat...'
+                    : exportInfo?.exists
+                      ? `${(exportInfo.sizeBytes / (1024 * 1024)).toFixed(2)} MB`
+                      : 'Belum tersedia'}
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#eae0d0] bg-[#fbf8f3] p-4 dark:border-[#3b2328] dark:bg-[#231519]">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#6e5357] dark:text-[#cbb7ba]">
+                  Pembaruan Terakhir
+                </p>
+                <p className="mt-1 text-sm font-extrabold text-[#2d0a10] dark:text-[#f5ece2]">
+                  {exportInfoLoading
+                    ? 'Memuat...'
+                    : exportInfo?.updatedAt
+                      ? new Date(exportInfo.updatedAt).toLocaleString('id-ID', {
+                          dateStyle: 'medium',
+                          timeStyle: 'short',
+                        })
+                      : '-'}
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <button
+                type="button"
+                disabled={exportDownloading || exportInfoLoading || !exportInfo?.exists}
+                onClick={() => void handleDownloadSingleHtml()}
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-[#6b1420] px-5 text-xs font-bold text-white shadow-xs transition-colors hover:bg-[#510d16] disabled:cursor-not-allowed disabled:opacity-60"
+              >
+                <Download className="h-4 w-4 text-[#e3bc55]" />
+                {exportDownloading ? 'Menyiapkan unduhan...' : 'Unduh 1 File HTML Web'}
+              </button>
+              <span className="text-[11px] font-medium text-[#6e5357] dark:text-[#cbb7ba]">
+                Dilindungi akses Admin — file tidak dapat diunduh dari tautan publik.
+              </span>
+            </div>
+
+            <div className="mt-5 rounded-xl border border-[#e3cc98] bg-[#fbf8f3] p-4 text-xs leading-relaxed text-[#4d2c31] dark:border-[#5b4322] dark:bg-[#231a12] dark:text-[#e5d8c5]">
+              <p className="font-bold text-[#6b1420] dark:text-[#e5bc5b]">Catatan Penggunaan</p>
+              <ul className="mt-1.5 list-disc space-y-1 pl-4">
+                <li>
+                  File dapat dibuka langsung di browser (Chrome/Edge/Safari) dari komputer atau HP sebagai backup tampilan penuh.
+                </li>
+                <li>
+                  Fitur yang terhubung ke server/database (login Google, simpan data pengguna, sinkronisasi Firestore) tetap memerlukan koneksi internet dan domain resmi aplikasi.
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       ) : (

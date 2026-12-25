@@ -105,6 +105,9 @@ const PATH_BY_TAB: Record<NavTab, string> = {
 };
 
 function getInitialTab(): NavTab {
+  if (typeof window === 'undefined' || window.location.protocol === 'file:') {
+    return 'intro';
+  }
   const path = window.location.pathname.replace(/\/+$/, '');
   if (path === '/produk-digital') return 'products';
   if (path === '/pustaka-prompt') return 'prompts';
@@ -342,8 +345,15 @@ export default function App() {
     const queryStr = params.toString();
     const targetUrl = queryStr ? `${basePath}?${queryStr}` : basePath;
 
-    if (`${window.location.pathname}${window.location.search}` !== targetUrl) {
-      window.history.pushState({ tab, section: nextSection, sub: nextSub }, '', targetUrl);
+    if (
+      window.location.protocol !== 'file:' &&
+      `${window.location.pathname}${window.location.search}` !== targetUrl
+    ) {
+      try {
+        window.history.pushState({ tab, section: nextSection, sub: nextSub }, '', targetUrl);
+      } catch {
+        // Ignore history errors on restricted origins
+      }
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -364,12 +374,19 @@ export default function App() {
     const queryStr = params.toString();
     const targetUrl = queryStr ? `/produk-digital?${queryStr}` : '/produk-digital';
 
-    if (`${window.location.pathname}${window.location.search}` !== targetUrl) {
-      window.history.pushState(
-        { tab: 'products', section: sectionId, sub: cleanSub },
-        '',
-        targetUrl
-      );
+    if (
+      window.location.protocol !== 'file:' &&
+      `${window.location.pathname}${window.location.search}` !== targetUrl
+    ) {
+      try {
+        window.history.pushState(
+          { tab: 'products', section: sectionId, sub: cleanSub },
+          '',
+          targetUrl
+        );
+      } catch {
+        // Ignore history errors on restricted origins
+      }
     }
   }
 

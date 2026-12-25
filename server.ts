@@ -455,6 +455,113 @@ async function startServer() {
     });
   });
 
+  // Verify Firebase ID token for admin-only standalone HTML export
+  const SINGLE_HTML_FILENAME = 'mesin-digital-web.html';
+  const SINGLE_HTML_PATH = path.resolve(__dirname, 'private-exports', SINGLE_HTML_FILENAME);
+  const FIREBASE_ADMIN_EMAIL = 'rocky.sastradjumena@gmail.com';
+
+  function readFirebaseApiKey(): string | null {
+    try {
+      const cfgPath = path.resolve(__dirname, 'firebase-applet-config.json');
+      if (!fs.existsSync(cfgPath)) return null;
+      const parsed = JSON.parse(fs.readFileSync(cfgPath, 'utf8')) as { apiKey?: unknown };
+      return typeof parsed.apiKey === 'string' && parsed.apiKey.trim()
+        ? parsed.apiKey.trim()
+        : null;
+    } catch {
+      return null;
+    }
+  }
+
+  async function requireFirebaseAdminAuth(
+    req: Request,
+    res: Response,
+    next: NextFunction
+  ): Promise<void> {
+    const authHeader = req.headers.authorization;
+    if (!authHeader || !authHeader.startsWith('Bearer ')) {
+      res.status(401).json({ message: 'Silakan login sebagai Admin terlebih dahulu.' });
+      return;
+    }
+    const idToken = authHeader.slice('Bearer '.length).trim();
+    const apiKey = readFirebaseApiKey();
+    if (!idToken || !apiKey) {
+      res.status(401).json({ message: 'Verifikasi admin tidak tersedia.' });
+      return;
+    }
+
+    try {
+      const verifyRes = await fetch(
+        `https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=${encodeURIComponent(apiKey)}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ idToken }),
+        }
+      );
+      if (!verifyRes.ok) {
+        res.status(401).json({ message: 'Sesi login tidak valid. Silakan masuk kembali.' });
+        return;
+      }
+      const data = (await verifyRes.json()) as {
+        users?: Array<{ email?: string; emailVerified?: boolean }>;
+      };
+      const user = data.users?.[0];
+      const email = user?.email?.trim().toLowerCase() ?? '';
+      if (email !== FIREBASE_ADMIN_EMAIL || !user?.emailVerified) {
+        res.status(403).json({ message: 'Akses khusus Admin Mesin Digital.' });
+        return;
+      }
+      next();
+    } catch {
+      res.status(502).json({ message: 'Gagal memverifikasi sesi Admin.' });
+    }
+  }
+
+  app.get('/api/admin/export-html/info', requireFirebaseAdminAuth, (_req, res) => {
+    res.setHeader('Cache-Control', 'no-store');
+    if (!fs.existsSync(SINGLE_HTML_PATH)) {
+      res.json({
+        exists: false,
+        fileName: SINGLE_HTML_FILENAME,
+        sizeBytes: 0,
+        updatedAt: null,
+      });
+      return;
+    }
+    const stat = fs.statSync(SINGLE_HTML_PATH);
+    res.json({
+      exists: true,
+      fileName: SINGLE_HTML_FILENAME,
+      sizeBytes: stat.size,
+      updatedAt: stat.mtime.toISOString(),
+    });
+  });
+
+  app.get('/api/admin/export-html', requireFirebaseAdminAuth, (_req, res) => {
+    if (!fs.existsSync(SINGLE_HTML_PATH)) {
+      res.status(404).json({
+        message: 'File HTML tunggal belum dibuat. Jalankan npm run build:single terlebih dahulu.',
+      });
+      return;
+    }
+    const stat = fs.statSync(SINGLE_HTML_PATH);
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    res.setHeader('Content-Disposition', `attachment; filename="${SINGLE_HTML_FILENAME}"`);
+    res.setHeader('Content-Length', String(stat.size));
+    res.setHeader('Cache-Control', 'no-store');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    const stream = fs.createReadStream(SINGLE_HTML_PATH);
+    stream.on('error', () => {
+      if (!res.headersSent) {
+        res.status(500).json({ message: 'Gagal membaca file HTML tunggal.' });
+      } else {
+        res.end();
+      }
+    });
+    stream.pipe(res);
+  });
+
   // One-time bootstrap claim route when ADMIN_PASSCODE is unset and no hash exists
   app.post('/api/admin/setup', (req, res) => {
     if (process.env.ADMIN_PASSCODE?.trim()) {
