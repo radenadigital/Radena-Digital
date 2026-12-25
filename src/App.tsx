@@ -1368,19 +1368,19 @@ export default function App() {
 
           {/* Main Workspace */}
           <div className="lg:pl-[264px]">
-            {/* Slim Warm-Cream / Elegant Dark Utility Bar */}
-            <header className="sticky top-0 z-20 border-b border-[#c6d9f1] bg-[#f3f7fd]/95 backdrop-blur-xs dark:border-[#21447a] dark:bg-[#0b1c38]/95">
+            {/* Slim Cyclops Blue Utility Bar */}
+            <header className="sticky top-0 z-20 border-b border-[#16448c] bg-[#0b2e66]/95 text-white backdrop-blur-xs">
               <div className="flex h-[48px] items-center justify-between gap-2 px-3 sm:h-[50px] sm:gap-4 sm:px-6">
                 <div className="flex min-w-0 items-center gap-2 sm:gap-3">
                   <button
                     type="button"
                     onClick={() => setMobileMenuOpen(true)}
                     aria-label="Buka menu navigasi"
-                    className="inline-grid h-10 w-10 shrink-0 place-items-center rounded-lg text-[#c8102e] hover:bg-[#e0ebfa] lg:hidden dark:text-[#facc15] dark:hover:bg-[#17315e]"
+                    className="inline-grid h-10 w-10 shrink-0 place-items-center rounded-lg text-[#facc15] hover:bg-[#133b7a] lg:hidden"
                   >
                     <Menu className="h-5 w-5" />
                   </button>
-                  <span className="truncate text-xs font-bold tracking-wide text-[#c8102e] sm:text-[13px] dark:text-[#edf3fc]">
+                  <span className="truncate text-xs font-extrabold tracking-wide text-white sm:text-[13px]">
                     {topbarTitle}
                   </span>
                 </div>
@@ -1393,8 +1393,8 @@ export default function App() {
                     aria-label={mobileSearchOpen ? 'Tutup pencarian' : 'Cari di portal'}
                     className={`inline-grid h-9 w-9 shrink-0 place-items-center rounded-full border transition-colors lg:hidden ${
                       mobileSearchOpen || searchValue
-                        ? 'border-[#c8102e] bg-[#c8102e] text-[#facc15] dark:border-[#facc15]/45'
-                        : 'border-[#c6d9f1] bg-white text-[#c8102e] hover:bg-[#fef9c3] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#facc15]'
+                        ? 'border-[#facc15] bg-[#facc15] text-[#0b1f3f]'
+                        : 'border-[#facc15]/35 bg-[#071e44]/65 text-[#facc15] hover:bg-[#133b7a]'
                     }`}
                   >
                     {mobileSearchOpen ? (
@@ -1407,15 +1407,16 @@ export default function App() {
                   <ThemeToggleButton
                     theme={theme}
                     onToggle={toggleTheme}
+                    variant="header-dark"
                     compactOnMobile
                   />
 
                   <button
                     type="button"
                     onClick={() => navigateTo('intro')}
-                    className="hidden h-8 items-center gap-1.5 rounded-full border border-[#c6d9f1] bg-white px-3 text-[11.5px] font-bold text-[#c8102e] transition-colors hover:border-[#e6c656] hover:bg-[#fef9c3] sm:inline-flex whitespace-nowrap shrink-0 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-[#facc15]/45 dark:hover:bg-[#1b3664]"
+                    className="hidden h-8 items-center gap-1.5 rounded-full border border-[#facc15]/35 bg-[#071e44]/65 px-3 text-[11.5px] font-bold text-white transition-colors hover:border-[#facc15] hover:bg-[#133b7a] sm:inline-flex whitespace-nowrap shrink-0"
                   >
-                    <Home className="h-3.5 w-3.5 text-[#8a6100] dark:text-[#facc15]" />
+                    <Home className="h-3.5 w-3.5 text-[#facc15]" />
                     Beranda
                   </button>
 
@@ -1424,7 +1425,7 @@ export default function App() {
                       <button
                         type="button"
                         onClick={() => navigateTo('account')}
-                        className="flex h-9 items-center gap-2 rounded-full border border-[#c6d9f1] bg-white pl-1 pr-1 text-[11.5px] font-extrabold text-[#c8102e] transition-colors duration-150 hover:border-[#e6c656] hover:bg-[#fef9c3] whitespace-nowrap shrink-0 sm:h-8 sm:pr-2.5 dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-[#facc15]/45 dark:hover:bg-[#1b3664]"
+                        className="flex h-9 items-center gap-2 rounded-full border border-[#facc15]/35 bg-[#071e44]/65 pl-1 pr-1 text-[11.5px] font-extrabold text-white transition-colors duration-150 hover:border-[#facc15] hover:bg-[#133b7a] whitespace-nowrap shrink-0 sm:h-8 sm:pr-2.5"
                       >
                         {memberProfile.avatarDataUrl || member.avatarDataUrl ? (
                           <img
@@ -1447,7 +1448,7 @@ export default function App() {
                         onClick={handleLogout}
                         aria-label="Keluar dari akun"
                         title="Keluar"
-                        className="hidden h-8 items-center gap-1 rounded-full border border-[#c6d9f1] bg-white px-2.5 text-[11.5px] font-bold text-[#445978] transition-colors duration-150 hover:border-[#f7b4be] hover:bg-[#feecef] hover:text-[#c8102e] whitespace-nowrap shrink-0 sm:inline-flex dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#a3bad8] dark:hover:border-rose-700 dark:hover:bg-rose-950/50 dark:hover:text-rose-300"
+                        className="hidden h-8 items-center gap-1 rounded-full border border-[#facc15]/35 bg-[#071e44]/65 px-2.5 text-[11.5px] font-bold text-[#e2ecfa] transition-colors duration-150 hover:border-[#c8102e] hover:bg-[#c8102e] hover:text-white whitespace-nowrap shrink-0 sm:inline-flex"
                       >
                         <LogOut className="h-3.5 w-3.5" />
                         <span>Keluar</span>
@@ -1457,7 +1458,7 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => setAuthModalMode('login')}
-                      className="inline-flex h-9 items-center justify-center rounded-full bg-[#c8102e] px-3.5 text-[11.5px] font-extrabold text-[#facc15] shadow-xs transition-colors duration-150 hover:bg-[#9e0b22] whitespace-nowrap shrink-0 sm:h-8"
+                      className="inline-flex h-9 items-center justify-center rounded-full bg-[#facc15] px-3.5 text-[11.5px] font-extrabold text-[#0b1f3f] shadow-xs transition-colors duration-150 hover:bg-[#eab308] whitespace-nowrap shrink-0 sm:h-8"
                     >
                       Masuk
                     </button>
@@ -1466,8 +1467,8 @@ export default function App() {
               </div>
 
               {mobileSearchOpen && (
-                <div className="border-t border-[#c6d9f1] px-3 py-2 lg:hidden dark:border-[#21447a]">
-                  <div className="flex h-10 items-center gap-2 rounded-full border border-[#e6c656] bg-white px-3.5 focus-within:border-[#c8102e] dark:border-[#6e5508] dark:bg-[#132b54] dark:focus-within:border-[#facc15]">
+                <div className="border-t border-[#16448c] px-3 py-2 lg:hidden">
+                  <div className="flex h-10 items-center gap-2 rounded-full border border-[#facc15]/55 bg-white px-3.5 focus-within:border-[#facc15] dark:bg-[#071e44]">
                     <Search className="h-4 w-4 shrink-0 text-[#445978] dark:text-[#a3bad8]" />
                     <input
                       ref={mobileSearchInputRef}

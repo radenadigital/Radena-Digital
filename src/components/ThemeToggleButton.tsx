@@ -29,12 +29,12 @@ export function ThemeToggleButton({
         aria-pressed={isDark}
         aria-label={ariaLabel}
         title={ariaLabel}
-        className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-gold-400/35 bg-maroon-950/55 px-2.5 text-xs font-semibold text-gold-200 transition-colors hover:border-gold-300 hover:bg-maroon-800/80 hover:text-white whitespace-nowrap shrink-0"
+        className="inline-flex h-8 items-center gap-1.5 rounded-full border border-[#facc15]/35 bg-[#071e44]/65 px-3 text-[11.5px] font-bold text-[#facc15] transition-colors hover:border-[#facc15] hover:bg-[#133b7a] hover:text-white whitespace-nowrap shrink-0"
       >
         {isDark ? (
-          <Sun className="h-3.5 w-3.5 text-gold-300 shrink-0" aria-hidden="true" />
+          <Sun className="h-3.5 w-3.5 text-[#facc15] shrink-0" aria-hidden="true" />
         ) : (
-          <Moon className="h-3.5 w-3.5 text-gold-300 shrink-0" aria-hidden="true" />
+          <Moon className="h-3.5 w-3.5 text-[#facc15] shrink-0" aria-hidden="true" />
         )}
         <span className={compactOnMobile ? 'hidden sm:inline' : ''}>{nextLabel}</span>
       </button>
