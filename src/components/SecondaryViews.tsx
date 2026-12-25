@@ -56,26 +56,71 @@ export function MyLearningView({
     course.lessons.some((lesson) => completedLessons.has(lessonKey(course.id, lesson.id)))
   );
 
+  const completedCount = courses.reduce(
+    (sum, course) =>
+      sum +
+      course.lessons.filter((lesson) => completedLessons.has(lessonKey(course.id, lesson.id)))
+        .length,
+    0
+  );
+
   return (
-    <section className="grid gap-8">
-      <div>
-        <p className="text-xs font-bold tracking-wide text-[#8a6100] dark:text-[#facc15]">Ruang Anggota</p>
-        <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight text-[#0b1f3f] sm:text-4xl dark:text-[#edf3fc]">
-          Pembelajaran Saya
-        </h1>
-        <p className="mt-2 text-sm text-[#445978] dark:text-[#a3bad8]">
-          Pantau kelas yang sedang berjalan dan pelajaran yang sudah kamu selesaikan.
-        </p>
+    <section className="grid gap-5">
+      {/* Solid Cyclops Blue Hero Banner */}
+      <div className="relative overflow-hidden rounded-[18px] border border-[#16448c] bg-[#0b2e66] px-4 py-4 text-white shadow-sm sm:px-8 sm:py-6">
+        <div className="relative z-10 max-w-4xl">
+          <span className="inline-flex items-center rounded-full border border-[#facc15]/55 bg-[#071e44]/65 px-3 py-0.5 text-[10px] font-bold tracking-[0.14em] text-[#facc15] uppercase">
+            Ruang Anggota
+          </span>
+          <h1 className="font-display-serif mt-2.5 text-2xl font-bold leading-[1.12] tracking-tight text-white sm:text-3xl lg:text-[36px]">
+            Kelas Belajar <span className="text-[#facc15]">Saya.</span>
+          </h1>
+          <p className="mt-2 max-w-2xl text-xs leading-relaxed text-[#e2ecfa]/90 sm:text-[13px]">
+            Pantau kelas yang sedang berjalan dan pelajaran yang sudah kamu selesaikan.
+          </p>
+          {member && (
+            <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
+              <div className="flex flex-wrap items-center gap-6 sm:gap-9">
+                <div>
+                  <p className="font-display-serif text-xl font-bold leading-none text-[#facc15] tabular-nums sm:text-[24px]">
+                    {activeCourses.length}
+                  </p>
+                  <p className="mt-1 text-[10.5px] font-medium text-[#e2ecfa]/80">
+                    Kelas Aktif
+                  </p>
+                </div>
+                <div>
+                  <p className="font-display-serif text-xl font-bold leading-none text-[#facc15] tabular-nums sm:text-[24px]">
+                    {completedCount}
+                  </p>
+                  <p className="mt-1 text-[10.5px] font-medium text-[#e2ecfa]/80">
+                    Pelajaran Selesai
+                  </p>
+                </div>
+                <div>
+                  <p className="font-display-serif text-xl font-bold leading-none text-[#facc15] tabular-nums sm:text-[24px]">
+                    {courses.length}
+                  </p>
+                  <p className="mt-1 text-[10.5px] font-medium text-[#e2ecfa]/80">
+                    Total Kelas
+                  </p>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={onExploreCourses}
+                className="inline-flex h-10 items-center gap-2 rounded-full bg-[#facc15] px-5 text-xs font-extrabold text-[#0b1f3f] shadow-xs transition-colors duration-150 hover:bg-[#eab308] whitespace-nowrap"
+              >
+                Semua Kelas
+                <ArrowRight className="h-3.5 w-3.5" />
+              </button>
+            </div>
+          )}
+        </div>
       </div>
 
       {!member ? (
-        <div
-          className="grid overflow-hidden rounded-[20px] border border-[#facc15]/40 bg-[#c8102e] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch"
-          style={{
-            backgroundImage:
-              'radial-gradient(circle at 14% 16%, rgba(229, 188, 91, 0.34) 0%, rgba(114, 22, 29, 0.24) 42%, rgba(54, 7, 11, 0.96) 86%)',
-          }}
-        >
+        <div className="grid overflow-hidden rounded-[20px] border border-[#16448c] bg-[#0b2e66] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch">
           <div className="flex flex-col justify-between gap-6 p-7 sm:p-10">
             <div className="grid gap-3.5">
               <p className="text-xs font-bold tracking-wide text-[#facc15]">
@@ -120,25 +165,25 @@ export function MyLearningView({
                 onClick={onExploreCourses}
                 className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-[#facc15]/45 bg-white/10 px-5 text-xs font-bold text-white transition-colors duration-150 hover:bg-white/15 whitespace-nowrap shrink-0"
               >
-                Jelajahi Kelas
+                Semua Kelas
                 <ArrowRight className="h-3.5 w-3.5 text-[#facc15]" />
               </button>
             </div>
           </div>
 
-          <div className="relative min-h-[240px] bg-gradient-to-br from-[#c8102e] via-[#3d080e] to-[#230408] lg:min-h-full">
+          <div className="relative min-h-[240px] bg-[#071e44] lg:min-h-full">
             {!learningImgError ? (
               <>
                 <img
                   src={accountShowcaseImg}
-                  alt="Meja kerja ruang belajar digital bernuansa maroon dan emas"
+                  alt="Meja kerja ruang belajar digital"
                   referrerPolicy="no-referrer"
                   onError={() => setLearningImgError(true)}
                   className="h-full w-full object-cover"
                 />
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#2a060a]/70 via-transparent to-transparent lg:bg-gradient-to-r lg:from-[#430910]/60 lg:via-transparent lg:to-transparent"
+                  className="pointer-events-none absolute inset-0 bg-[#0b2e66]/45"
                 />
               </>
             ) : (
@@ -396,16 +441,10 @@ export function AccountView({
 
       {member ? (
         <div className="grid gap-6">
-          {/* Identity Header Card — Maroon & Gold */}
-          <div
-            className="flex flex-col gap-5 rounded-2xl border border-[#facc15]/35 bg-[#c8102e] p-6 text-white shadow-sm sm:flex-row sm:items-center"
-            style={{
-              backgroundImage:
-                'radial-gradient(circle at 88% 18%, rgba(229, 188, 91, 0.34) 0%, rgba(114, 22, 29, 0.32) 44%, rgba(56, 7, 12, 0.96) 88%)',
-            }}
-          >
+          {/* Identity Header Card — Cyclops Blue & Gold */}
+          <div className="flex flex-col gap-5 rounded-2xl border border-[#16448c] bg-[#0b2e66] p-6 text-white shadow-sm sm:flex-row sm:items-center">
             <div className="flex items-center gap-4">
-              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-[#facc15]/50 bg-[#3a070c]">
+              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-[#facc15]/50 bg-[#071e44]">
                 {avatarPreview ? (
                   <img
                     src={avatarPreview}
@@ -976,7 +1015,7 @@ export function AccountView({
                     onClick={onNavigateLearning}
                     className="inline-flex h-10 w-full items-center justify-between rounded-lg border border-[#cfe0f5] bg-[#eef4fc] px-3.5 text-xs font-bold text-[#0b1f3f] transition-colors hover:border-[#d5c3a7] hover:bg-[#f6eedf] whitespace-nowrap dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-[#6e5508] dark:hover:bg-[#17315e]"
                   >
-                    <span>Pembelajaran Saya</span>
+                    <span>Kelas Belajar Saya</span>
                     <ArrowRight className="h-3.5 w-3.5 text-[#c8102e] dark:text-[#facc15]" />
                   </button>
                   <button
@@ -993,13 +1032,7 @@ export function AccountView({
           </div>
         </div>
       ) : (
-        <div
-          className="grid overflow-hidden rounded-[20px] border border-[#facc15]/40 bg-[#c8102e] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch"
-          style={{
-            backgroundImage:
-              'radial-gradient(circle at 14% 16%, rgba(229, 188, 91, 0.34) 0%, rgba(114, 22, 29, 0.24) 42%, rgba(54, 7, 11, 0.96) 86%)',
-          }}
-        >
+        <div className="grid overflow-hidden rounded-[20px] border border-[#16448c] bg-[#0b2e66] text-white shadow-sm lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch">
           <div className="flex flex-col justify-between gap-6 p-7 sm:p-10">
             <div className="grid gap-3.5">
               <p className="text-xs font-bold tracking-wide text-[#facc15]">
@@ -1050,19 +1083,19 @@ export function AccountView({
             </div>
           </div>
 
-          <div className="relative min-h-[240px] bg-gradient-to-br from-[#c8102e] via-[#3d080e] to-[#230408] lg:min-h-full">
+          <div className="relative min-h-[240px] bg-[#071e44] lg:min-h-full">
             {!showcaseImgError ? (
               <>
                 <img
                   src={accountShowcaseImg}
-                  alt="Meja kerja kreator digital dengan nuansa maroon dan emas"
+                  alt="Meja kerja kreator digital"
                   referrerPolicy="no-referrer"
                   onError={() => setShowcaseImgError(true)}
                   className="h-full w-full object-cover"
                 />
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#2a060a]/70 via-transparent to-transparent lg:bg-gradient-to-r lg:from-[#430910]/60 lg:via-transparent lg:to-transparent"
+                  className="pointer-events-none absolute inset-0 bg-[#0b2e66]/45"
                 />
               </>
             ) : (

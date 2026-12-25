@@ -241,7 +241,7 @@ function resolveRouteSeoMeta(req: Request): {
 
   if (cleanPath === '/jelajahi-kelas') {
     return {
-      title: 'Jelajahi Kelas Video & Materi — Mesin Aset Digital',
+      title: 'Semua Kelas Video & Materi — Mesin Aset Digital',
       description:
         'Belajar desain visual, editing video, dan produktivitas digital lewat kelas terstruktur di portal Mesin Aset Digital.',
       canonicalPath: '/jelajahi-kelas',
@@ -272,7 +272,8 @@ function resolveRouteSeoMeta(req: Request): {
   if (
     cleanPath === '/admin' ||
     cleanPath === '/akun-saya' ||
-    cleanPath === '/pembelajaran-saya'
+    cleanPath === '/pembelajaran-saya' ||
+    cleanPath === '/ruang-kerja'
   ) {
     return {
       title: 'Portal Anggota — Mesin Aset Digital',
@@ -376,6 +377,7 @@ async function startServer() {
         'Disallow: /admin',
         'Disallow: /akun-saya',
         'Disallow: /pembelajaran-saya',
+        'Disallow: /ruang-kerja',
         '',
         `Sitemap: ${origin}/sitemap.xml`,
       ].join('\n')

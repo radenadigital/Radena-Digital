@@ -137,7 +137,7 @@ export const FAQS: Array<{ question: string; answer: string }> = [
   {
     question: 'Bagaimana cara mengakses materi kelas, video, dan menyimpan progres belajar?',
     answer:
-      'Buka menu Jelajahi Kelas lalu pilih kelas yang terbuka untuk akunmu. Kamu dapat membaca materi, menonton video tutorial, dan menekan tombol Tandai selesai di bawah setiap pelajaran. Progres belajar serta profil akun akan tersimpan dan dapat dipantau lewat menu Pembelajaran Saya.',
+      'Buka menu Semua Kelas lalu pilih kelas yang terbuka untuk akunmu. Kamu dapat membaca materi, menonton video tutorial, dan menekan tombol Tandai selesai di bawah setiap pelajaran. Progres belajar serta profil akun akan tersimpan dan dapat dipantau lewat menu Kelas Belajar Saya.',
   },
   {
     question: 'Bagaimana cara menjelajahi kategori dan membuka tautan Produk Digital?',

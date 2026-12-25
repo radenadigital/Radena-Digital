@@ -895,3 +895,142 @@ export async function deleteFirestoreConsultation(consultationId: string): Promi
   }
 }
 
+export type WorkspaceAppAccess = 'free' | 'full';
+
+export interface WorkspaceAppItem {
+  id: string;
+  title: string;
+  subtitle: string;
+  category: string;
+  url: string;
+  access: WorkspaceAppAccess;
+  createdBy: string;
+  createdAtMs: number;
+}
+
+export interface WorkspaceAppDraftInput {
+  title: string;
+  subtitle: string;
+  category: string;
+  url: string;
+  access: WorkspaceAppAccess;
+}
+
+export const WORKSPACE_CATEGORY_PRESETS = [
+  'Bisnis & Keuangan',
+  'Konten & Desain',
+  'Otomasi & AI',
+  'Produktivitas',
+  'Pemasaran & Sales',
+] as const;
+
+function sanitizeWorkspaceAppInput(input: WorkspaceAppDraftInput): {
+  title: string;
+  subtitle: string;
+  category: string;
+  url: string;
+  access: WorkspaceAppAccess;
+} {
+  const title = input.title.trim();
+  const subtitle = input.subtitle.trim();
+  const category = input.category.trim();
+  const url = input.url.trim();
+  const access: WorkspaceAppAccess = input.access === 'full' ? 'full' : 'free';
+
+  if (title.length < 2 || title.length > 80) {
+    throw new Error('Nama aplikasi harus 2–80 karakter.');
+  }
+  if (subtitle.length < 5 || subtitle.length > 160) {
+    throw new Error('Deskripsi singkat harus 5–160 karakter.');
+  }
+  if (category.length < 2 || category.length > 40) {
+    throw new Error('Kategori/sub-judul harus 2–40 karakter.');
+  }
+  if (url.length < 8 || url.length > 500 || !isSafeHttpUrl(url)) {
+    throw new Error('Link aplikasi wajib menggunakan URL http:// atau https:// yang valid.');
+  }
+  return { title, subtitle, category, url, access };
+}
+
+export async function fetchFirestoreWorkspaceApps(): Promise<WorkspaceAppItem[]> {
+  const path = 'workspaceApps';
+  try {
+    const q = query(collection(db, path), orderBy('createdAt', 'desc'), limit(100));
+    const snap = await getDocs(q);
+    return snap.docs.map((d) => {
+      const data = d.data() as Record<string, unknown>;
+      const ts = data.createdAt as { toMillis?: () => number } | undefined;
+      return {
+        id: typeof data.id === 'string' ? data.id : d.id,
+        title: typeof data.title === 'string' ? data.title : 'Aplikasi',
+        subtitle: typeof data.subtitle === 'string' ? data.subtitle : '',
+        category: typeof data.category === 'string' ? data.category : 'Umum',
+        url: typeof data.url === 'string' ? data.url : '',
+        access: data.access === 'full' ? 'full' : 'free',
+        createdBy: typeof data.createdBy === 'string' ? data.createdBy : '',
+        createdAtMs: typeof ts?.toMillis === 'function' ? ts.toMillis() : 0,
+      };
+    });
+  } catch (error) {
+    handleFirestoreError(error, OperationType.LIST, path);
+  }
+}
+
+export async function createFirestoreWorkspaceApp(
+  input: WorkspaceAppDraftInput,
+  uid: string
+): Promise<WorkspaceAppItem> {
+  const clean = sanitizeWorkspaceAppInput(input);
+  const id = `app-${slugifyId(clean.title)}`;
+  const path = `workspaceApps/${id}`;
+  try {
+    await setDoc(doc(db, 'workspaceApps', id), {
+      id,
+      ...clean,
+      createdBy: uid,
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp(),
+    });
+    return {
+      id,
+      ...clean,
+      createdBy: uid,
+      createdAtMs: Date.now(),
+    };
+  } catch (error) {
+    handleFirestoreError(error, OperationType.CREATE, path);
+  }
+}
+
+export async function updateFirestoreWorkspaceApp(
+  appId: string,
+  input: WorkspaceAppDraftInput
+): Promise<void> {
+  const cleanId = appId.trim();
+  if (!cleanId) {
+    throw new Error('ID aplikasi tidak valid.');
+  }
+  const clean = sanitizeWorkspaceAppInput(input);
+  const path = `workspaceApps/${cleanId}`;
+  try {
+    await updateDoc(doc(db, 'workspaceApps', cleanId), {
+      ...clean,
+      updatedAt: serverTimestamp(),
+    });
+  } catch (error) {
+    handleFirestoreError(error, OperationType.UPDATE, path);
+  }
+}
+
+export async function deleteFirestoreWorkspaceApp(appId: string): Promise<void> {
+  const cleanId = appId.trim();
+  if (!cleanId) {
+    throw new Error('ID aplikasi tidak valid.');
+  }
+  const path = `workspaceApps/${cleanId}`;
+  try {
+    await deleteDoc(doc(db, 'workspaceApps', cleanId));
+  } catch (error) {
+    handleFirestoreError(error, OperationType.DELETE, path);
+  }
+}

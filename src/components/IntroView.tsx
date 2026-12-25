@@ -1007,7 +1007,7 @@ export function IntroView({
                 }}
                 className="flex items-center justify-between rounded-lg px-3 py-2.5 text-left font-medium text-stone-200 hover:bg-maroon-800 hover:text-gold-300"
               >
-                <span>Jelajahi Kelas ({totalCoursesCount})</span>
+                <span>Semua Kelas ({totalCoursesCount})</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
 
@@ -1228,7 +1228,7 @@ export function IntroView({
                     className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-[#e6c656] bg-white px-5 py-2.5 text-sm font-bold text-[#c8102e] transition-colors hover:bg-[#fef9c3] dark:border-[#21447a] dark:bg-[#132b54] dark:text-[#edf3fc] dark:hover:border-gold-400/50 dark:hover:bg-[#183361] whitespace-nowrap shrink-0"
                   >
                     <Compass className="h-4 w-4 text-[#8a6100] dark:text-gold-400" aria-hidden="true" />
-                    <span>Jelajahi Kelas ({totalCoursesCount})</span>
+                    <span>Semua Kelas ({totalCoursesCount})</span>
                   </button>
 
                   {!member ? (
@@ -2487,7 +2487,7 @@ export function IntroView({
                     onClick={onEnterCourses}
                     className="transition-colors hover:text-gold-300"
                   >
-                    Jelajahi Kelas Interaktif
+                    Semua Kelas Interaktif
                   </button>
                 </li>
                 <li>

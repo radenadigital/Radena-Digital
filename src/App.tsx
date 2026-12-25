@@ -8,6 +8,7 @@ import { onAuthStateChanged, signOut, type User as FirebaseUser } from 'firebase
 import {
   AlertTriangle,
   ArrowRight,
+  Briefcase,
   ChevronDown,
   Coffee,
   Compass,
@@ -49,6 +50,7 @@ import {
   HelpView,
   MyLearningView,
 } from './components/SecondaryViews';
+import { WorkspaceView } from './components/WorkspaceView';
 import {
   CATALOG_ITEMS,
   CATALOG_SECTIONS,
@@ -63,6 +65,7 @@ import {
   fetchFirestoreCatalogItems,
   fetchFirestoreConsultations,
   fetchFirestoreCourses,
+  fetchFirestoreWorkspaceApps,
   fetchFullAccessMembers,
   fetchRegisteredUsers,
   loadCloudUserAccount,
@@ -70,6 +73,7 @@ import {
   type ConsultationLeadItem,
   type FullAccessMemberItem,
   type RegisteredUserItem,
+  type WorkspaceAppItem,
 } from './utils/firebaseContent';
 import {
   DEFAULT_MEMBER_PROFILE,
@@ -86,6 +90,7 @@ type NavTab =
   | 'hooks'
   | 'explore'
   | 'learning'
+  | 'workspace'
   | 'account'
   | 'help'
   | 'disclaimer'
@@ -98,6 +103,7 @@ const PATH_BY_TAB: Record<NavTab, string> = {
   hooks: '/bank-hook',
   explore: '/jelajahi-kelas',
   learning: '/pembelajaran-saya',
+  workspace: '/ruang-kerja',
   account: '/akun-saya',
   help: '/bantuan',
   disclaimer: '/disclaimer',
@@ -114,6 +120,7 @@ function getInitialTab(): NavTab {
   if (path === '/bank-hook') return 'hooks';
   if (path === '/jelajahi-kelas') return 'explore';
   if (path === '/pembelajaran-saya') return 'learning';
+  if (path === '/ruang-kerja') return 'workspace';
   if (path === '/akun-saya') return 'account';
   if (path === '/bantuan') return 'help';
   if (path === '/disclaimer') return 'disclaimer';
@@ -198,17 +205,32 @@ export default function App() {
   const [consultations, setConsultations] = useState<ConsultationLeadItem[]>([]);
   const [customCourses, setCustomCourses] = useState<CourseItem[]>([]);
   const [customCatalogItems, setCustomCatalogItems] = useState<CatalogResourceItem[]>([]);
+  const [workspaceApps, setWorkspaceApps] = useState<WorkspaceAppItem[]>([]);
+  const [pendingAdminTab, setPendingAdminTab] = useState<
+    'course' | 'ecourse' | 'users' | 'consultations' | 'members' | 'workspace' | 'promo' | 'export' | null
+  >(null);
 
   const hasFullAccess = isFirebaseAdmin || hasPaidFullAccess;
 
+  async function refreshWorkspaceApps() {
+    try {
+      const list = await fetchFirestoreWorkspaceApps();
+      setWorkspaceApps(list);
+    } catch {
+      // Ignore transient load error
+    }
+  }
+
   async function refreshCustomContent() {
     try {
-      const [coursesList, catalogList] = await Promise.all([
+      const [coursesList, catalogList, wsList] = await Promise.all([
         fetchFirestoreCourses(),
         fetchFirestoreCatalogItems(),
+        fetchFirestoreWorkspaceApps(),
       ]);
       setCustomCourses(coursesList);
       setCustomCatalogItems(catalogList);
+      setWorkspaceApps(wsList);
     } catch {
       // Ignore transient load error
     }
@@ -713,10 +735,12 @@ export default function App() {
         : activeTab === 'hooks'
           ? 'Bank Hook & Script'
           : activeTab === 'explore'
-          ? 'Jelajahi Kelas'
+          ? 'Semua Kelas'
           : activeTab === 'learning'
-            ? 'Pembelajaran Saya'
-            : activeTab === 'account'
+            ? 'Kelas Belajar Saya'
+            : activeTab === 'workspace'
+              ? 'Ruang Kerja'
+              : activeTab === 'account'
               ? 'Akun Saya'
               : activeTab === 'disclaimer'
                 ? 'Disclaimer'
@@ -806,14 +830,14 @@ export default function App() {
       applyPageSeo({
         title: activeCourse
           ? `${activeCourse.title} — Mesin Aset Digital`
-          : 'Jelajahi Kelas Video & Materi — Mesin Aset Digital',
+          : 'Semua Kelas Video & Materi — Mesin Aset Digital',
         description:
           activeCourse?.description ||
           'Belajar desain visual, editing video, dan produktivitas digital lewat kelas terstruktur di portal Mesin Aset Digital.',
         canonicalPath: '/jelajahi-kelas',
         breadcrumbs: [
           { name: 'Beranda', path: '/' },
-          { name: 'Jelajahi Kelas', path: '/jelajahi-kelas' },
+          { name: 'Semua Kelas', path: '/jelajahi-kelas' },
         ],
       });
       return;
@@ -912,11 +936,12 @@ export default function App() {
 
   const menuNav: Array<{ id: NavTab; label: string; icon: typeof Package }> = [
     { id: 'intro', label: 'Beranda', icon: Home },
-    { id: 'explore', label: 'Jelajahi Kelas', icon: Compass },
+    { id: 'explore', label: 'Semua Kelas', icon: Compass },
+    { id: 'learning', label: 'Kelas Belajar Saya', icon: GraduationCap },
     { id: 'products', label: 'Produk Digital', icon: Package },
     { id: 'prompts', label: 'Pustaka Prompt AI', icon: MessageSquareQuote },
     { id: 'hooks', label: 'Bank Hook & Script', icon: Megaphone },
-    { id: 'learning', label: 'Pembelajaran Saya', icon: GraduationCap },
+    { id: 'workspace', label: 'Ruang Kerja', icon: Briefcase },
   ];
 
   const secondaryNav: Array<{ id: NavTab; label: string; icon: typeof User }> = [
@@ -1594,6 +1619,22 @@ export default function App() {
             />
           )}
 
+          {activeTab === 'workspace' && (
+            <WorkspaceView
+              apps={workspaceApps}
+              hasFullAccess={hasFullAccess}
+              isSignedIn={Boolean(member)}
+              isAdmin={isFirebaseAdmin}
+              onLogin={() => setAuthModalMode('login')}
+              onManageInAdmin={() => {
+                setPendingAdminTab('workspace');
+                navigateTo('admin');
+              }}
+              onNavigateLearning={() => navigateTo('learning')}
+              onExploreProducts={() => navigateTo('products', null, null, 'all')}
+            />
+          )}
+
           {activeTab === 'account' && (
             <AccountView
               member={member}
@@ -1630,10 +1671,14 @@ export default function App() {
               registeredUsers={registeredUsers}
               fullAccessMembers={fullAccessMembers}
               consultations={consultations}
+              workspaceApps={workspaceApps}
+              initialAdminTab={pendingAdminTab}
+              onConsumeInitialTab={() => setPendingAdminTab(null)}
               onRefreshCustomContent={refreshCustomContent}
               onRefreshRegisteredUsers={refreshRegisteredUsers}
               onRefreshFullAccessMembers={refreshFullAccessMembers}
               onRefreshConsultations={refreshConsultations}
+              onRefreshWorkspaceApps={refreshWorkspaceApps}
               onOpenCourse={(courseId) => navigateTo('explore', courseId)}
               onOpenCatalogSection={(secId) =>
                 navigateTo('products', null, null, secId)
@@ -1695,6 +1740,7 @@ export default function App() {
                 className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 px-1 text-[10.5px] transition-colors ${
                   mobileMenuOpen ||
                   activeTab === 'learning' ||
+                  activeTab === 'workspace' ||
                   activeTab === 'account' ||
                   activeTab === 'help' ||
                   activeTab === 'disclaimer' ||

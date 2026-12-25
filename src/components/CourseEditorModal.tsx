@@ -237,7 +237,7 @@ export function CourseEditorModal({
       <form onSubmit={handleFormSubmit} className="flex max-h-[90dvh] flex-col">
         <div className="flex items-start justify-between gap-4 border-b border-[#cfe0f5] px-6 py-5 dark:border-[#21447a]">
           <div className="min-w-0">
-            <p className="text-xs font-bold text-[#8a6100] dark:text-[#facc15]">Jelajahi Kelas</p>
+            <p className="text-xs font-bold text-[#8a6100] dark:text-[#facc15]">Semua Kelas</p>
             <h2
               id="course-editor-title"
               className="mt-1 flex items-center gap-2 text-xl font-extrabold tracking-tight text-[#0b1f3f] dark:text-[#edf3fc]"

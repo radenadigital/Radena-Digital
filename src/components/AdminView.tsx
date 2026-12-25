@@ -3,6 +3,7 @@ import { signInWithPopup, signOut, type User as FirebaseUser } from 'firebase/au
 import {
   ArrowRight,
   BookPlus,
+  Briefcase,
   Check,
   CheckCircle2,
   ChevronDown,
@@ -54,10 +55,16 @@ import {
   updateFirestoreConsultationStatus,
   updateFirestoreCourse,
   updateRegisteredUserByAdmin,
+  WORKSPACE_CATEGORY_PRESETS,
+  createFirestoreWorkspaceApp,
+  deleteFirestoreWorkspaceApp,
+  updateFirestoreWorkspaceApp,
   type ConsultationLeadItem,
   type ConsultationStatus,
   type FullAccessMemberItem,
   type RegisteredUserItem,
+  type WorkspaceAppAccess,
+  type WorkspaceAppItem,
 } from '../utils/firebaseContent';
 import promoBannerImg from '../assets/promo/promo-mesin-digital-banner-16x9.jpg';
 import promoFeedImg from '../assets/promo/promo-mesin-digital-feed-1x1.jpg';
@@ -77,10 +84,14 @@ interface AdminViewProps {
   registeredUsers: RegisteredUserItem[];
   fullAccessMembers: FullAccessMemberItem[];
   consultations: ConsultationLeadItem[];
+  workspaceApps: WorkspaceAppItem[];
+  initialAdminTab?: 'course' | 'ecourse' | 'users' | 'consultations' | 'members' | 'workspace' | 'promo' | 'export' | null;
+  onConsumeInitialTab?: () => void;
   onRefreshCustomContent: () => Promise<void>;
   onRefreshRegisteredUsers: () => Promise<void>;
   onRefreshFullAccessMembers: () => Promise<void>;
   onRefreshConsultations: () => Promise<void>;
+  onRefreshWorkspaceApps: () => Promise<void>;
   onOpenCourse: (courseId: string) => void;
   onOpenCatalogSection: (sectionId: string) => void;
   onNotify: (msg: string) => void;
@@ -118,10 +129,14 @@ export function AdminView({
   registeredUsers,
   fullAccessMembers,
   consultations,
+  workspaceApps,
+  initialAdminTab = null,
+  onConsumeInitialTab,
   onRefreshCustomContent,
   onRefreshRegisteredUsers,
   onRefreshFullAccessMembers,
   onRefreshConsultations,
+  onRefreshWorkspaceApps,
   onOpenCourse,
   onOpenCatalogSection,
   onNotify,
@@ -138,8 +153,90 @@ export function AdminView({
   } | null>(null);
 
   const [adminTab, setAdminTab] = useState<
-    'course' | 'ecourse' | 'users' | 'consultations' | 'members' | 'promo' | 'export'
+    'course' | 'ecourse' | 'users' | 'consultations' | 'members' | 'workspace' | 'promo' | 'export'
   >('course');
+  const [wsEditingId, setWsEditingId] = useState<string | null>(null);
+  const [wsTitle, setWsTitle] = useState('');
+  const [wsCategory, setWsCategory] = useState<string>(WORKSPACE_CATEGORY_PRESETS[0]);
+  const [wsSubtitle, setWsSubtitle] = useState('');
+  const [wsUrl, setWsUrl] = useState('');
+  const [wsAccess, setWsAccess] = useState<WorkspaceAppAccess>('free');
+  const [wsBusy, setWsBusy] = useState(false);
+  const [wsError, setWsError] = useState('');
+  const [wsConfirmDeleteId, setWsConfirmDeleteId] = useState<string | null>(null);
+
+  React.useEffect(() => {
+    if (initialAdminTab) {
+      setAdminTab(initialAdminTab);
+      onConsumeInitialTab?.();
+    }
+  }, [initialAdminTab, onConsumeInitialTab]);
+
+  function resetWorkspaceForm() {
+    setWsEditingId(null);
+    setWsTitle('');
+    setWsCategory(WORKSPACE_CATEGORY_PRESETS[0]);
+    setWsSubtitle('');
+    setWsUrl('');
+    setWsAccess('free');
+    setWsError('');
+  }
+
+  function startEditWorkspaceApp(app: WorkspaceAppItem) {
+    setWsEditingId(app.id);
+    setWsTitle(app.title);
+    setWsCategory(app.category);
+    setWsSubtitle(app.subtitle);
+    setWsUrl(app.url);
+    setWsAccess(app.access);
+    setWsError('');
+  }
+
+  async function handleSaveWorkspaceApp(e: React.FormEvent) {
+    e.preventDefault();
+    if (!firebaseUser || !isAdmin) return;
+    setWsBusy(true);
+    setWsError('');
+    try {
+      const payload = {
+        title: wsTitle,
+        subtitle: wsSubtitle,
+        category: wsCategory,
+        url: wsUrl,
+        access: wsAccess,
+      };
+      if (wsEditingId) {
+        await updateFirestoreWorkspaceApp(wsEditingId, payload);
+        onNotify(`Aplikasi "${wsTitle.trim()}" berhasil diperbarui.`);
+      } else {
+        await createFirestoreWorkspaceApp(payload, firebaseUser.uid);
+        onNotify(`Aplikasi "${wsTitle.trim()}" berhasil ditambahkan ke Ruang Kerja.`);
+      }
+      resetWorkspaceForm();
+      await onRefreshWorkspaceApps();
+    } catch (err) {
+      setWsError(err instanceof Error ? err.message : 'Gagal menyimpan aplikasi Ruang Kerja.');
+    } finally {
+      setWsBusy(false);
+    }
+  }
+
+  async function handleDeleteWorkspaceApp(app: WorkspaceAppItem) {
+    if (!firebaseUser || !isAdmin) return;
+    setWsBusy(true);
+    setWsError('');
+    try {
+      await deleteFirestoreWorkspaceApp(app.id);
+      if (wsEditingId === app.id) resetWorkspaceForm();
+      setWsConfirmDeleteId(null);
+      await onRefreshWorkspaceApps();
+      onNotify(`Aplikasi "${app.title}" berhasil dihapus dari Ruang Kerja.`);
+    } catch (err) {
+      setWsError(err instanceof Error ? err.message : 'Gagal menghapus aplikasi.');
+    } finally {
+      setWsBusy(false);
+    }
+  }
   const [copiedPromoId, setCopiedPromoId] = useState<string | null>(null);
   const [downloadingPromoId, setDownloadingPromoId] = useState<string | null>(null);
   const promoImgRefs = React.useRef<Record<string, HTMLImageElement | null>>({});
@@ -542,7 +639,7 @@ export function AdminView({
       onNotify(
         isEditing
           ? `Kursus "${savedCourse.title}" berhasil diperbarui.`
-          : `Kursus "${savedCourse.title}" berhasil ditambahkan ke Jelajahi Kelas.`
+          : `Kursus "${savedCourse.title}" berhasil ditambahkan ke Semua Kelas.`
       );
     } catch (err) {
       setCourseError(
@@ -1299,6 +1396,20 @@ export function AdminView({
         <button
           type="button"
           role="tab"
+          aria-selected={adminTab === 'workspace'}
+          onClick={() => setAdminTab('workspace')}
+          className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
+            adminTab === 'workspace'
+              ? 'bg-[#c8102e] text-white'
+              : 'text-[#445978] hover:bg-[#eef4fc] dark:text-[#a3bad8] dark:hover:bg-[#132b54]'
+          }`}
+        >
+          <Briefcase className="h-4 w-4" />
+          Ruang Kerja ({workspaceApps.length})
+        </button>
+        <button
+          type="button"
+          role="tab"
           aria-selected={adminTab === 'promo'}
           onClick={() => setAdminTab('promo')}
           className={`inline-flex h-10 items-center gap-2 rounded-lg px-4 text-xs font-bold transition-colors whitespace-nowrap ${
@@ -1339,12 +1450,12 @@ export function AdminView({
                 <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
                   {editingCourseId
                     ? 'Edit Kursus'
-                    : 'Tambah Kursus Baru (Jelajahi Kelas)'}
+                    : 'Tambah Kursus Baru (Semua Kelas)'}
                 </h2>
                 <p className="mt-1 text-xs text-[#445978] dark:text-[#a3bad8]">
                   {editingCourseId
                     ? 'Perbarui judul, kategori, materi pelajaran, atau tautan YouTube kursus terpilih.'
-                    : 'Kursus yang disimpan langsung tampil di menu Jelajahi Kelas lengkap dengan pembaca materi dan pelacak progres.'}
+                    : 'Kursus yang disimpan langsung tampil di menu Semua Kelas lengkap dengan pembaca materi dan pelacak progres.'}
                 </p>
               </div>
               {editingCourseId && (
@@ -1702,7 +1813,7 @@ export function AdminView({
                   onClick={() => onOpenCourse(lastCreatedCourseId)}
                   className="inline-flex items-center gap-1 underline"
                 >
-                  Lihat di Jelajahi Kelas
+                  Lihat di Semua Kelas
                   <ArrowRight className="h-3.5 w-3.5" />
                 </button>
               </div>
@@ -1752,7 +1863,7 @@ export function AdminView({
             </div>
             {customCourses.length === 0 ? (
               <p className="text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
-                Belum ada kursus yang diinput. Kursus yang kamu tambahkan lewat formulir di samping akan langsung muncul di sini dan di halaman Jelajahi Kelas.
+                Belum ada kursus yang diinput. Kursus yang kamu tambahkan lewat formulir di samping akan langsung muncul di sini dan di halaman Semua Kelas.
               </p>
             ) : (
               <div className="grid gap-2.5">
@@ -2816,6 +2927,259 @@ export function AdminView({
                     >
                       <Trash2 className="h-3.5 w-3.5" />
                     </button>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+      ) : adminTab === 'workspace' ? (
+        <div className="grid gap-6 lg:grid-cols-[1.05fr_1.15fr] lg:items-start">
+          <form
+            onSubmit={handleSaveWorkspaceApp}
+            className="grid gap-4 rounded-2xl border border-[#cfe0f5] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]"
+          >
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
+                  {wsEditingId ? 'Edit Aplikasi Ruang Kerja' : 'Tambah Aplikasi Ruang Kerja'}
+                </h2>
+                <p className="mt-1 text-xs leading-relaxed text-[#445978] dark:text-[#a3bad8]">
+                  Setiap link akan tampil sebagai kartu launcher di menu Ruang Kerja dan dibuka di tab baru agar portal utama tetap ringan.
+                </p>
+              </div>
+              {wsEditingId && (
+                <button
+                  type="button"
+                  onClick={resetWorkspaceForm}
+                  className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#d4e2f4] px-2.5 text-[11px] font-bold text-[#445978] hover:bg-[#eef4fc] dark:border-[#2b528c] dark:text-[#a3bad8]"
+                >
+                  <X className="h-3.5 w-3.5" />
+                  Batal
+                </button>
+              )}
+            </div>
+
+            {wsError && (
+              <div className="rounded-xl border border-[#fecdd3] bg-[#fff1f2] px-3.5 py-2.5 text-xs font-semibold text-[#9f1239] dark:border-[#881337] dark:bg-[#3f0f1a] dark:text-[#fda4af]">
+                {wsError}
+              </div>
+            )}
+
+            <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
+              Nama Aplikasi
+              <input
+                type="text"
+                required
+                minLength={2}
+                maxLength={80}
+                value={wsTitle}
+                onChange={(e) => setWsTitle(e.target.value)}
+                placeholder="Contoh: Kalkulator HPP UMKM"
+                className="h-10 rounded-xl border border-[#d4e2f4] bg-[#f7fafe] px-3.5 text-xs font-medium text-[#0b1f3f] focus:border-[#0b2e66] focus:outline-none dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#edf3fc]"
+              />
+            </label>
+
+            <div className="grid gap-1.5">
+              <label className="text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
+                Kategori / Sub-judul
+              </label>
+              <input
+                type="text"
+                required
+                minLength={2}
+                maxLength={40}
+                value={wsCategory}
+                onChange={(e) => setWsCategory(e.target.value)}
+                placeholder="Contoh: Bisnis & Keuangan"
+                className="h-10 rounded-xl border border-[#d4e2f4] bg-[#f7fafe] px-3.5 text-xs font-medium text-[#0b1f3f] focus:border-[#0b2e66] focus:outline-none dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#edf3fc]"
+              />
+              <div className="flex flex-wrap gap-1.5 pt-0.5">
+                {WORKSPACE_CATEGORY_PRESETS.map((preset) => (
+                  <button
+                    key={preset}
+                    type="button"
+                    onClick={() => setWsCategory(preset)}
+                    className={`rounded-full px-2.5 py-1 text-[10.5px] font-bold transition-colors ${
+                      wsCategory === preset
+                        ? 'bg-[#0b2e66] text-[#facc15]'
+                        : 'border border-[#d4e2f4] bg-[#f7fafe] text-[#445978] hover:bg-[#eaf2fc] dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#a3bad8]'
+                    }`}
+                  >
+                    {preset}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
+              Deskripsi Singkat (1–2 baris)
+              <textarea
+                required
+                minLength={5}
+                maxLength={160}
+                rows={2}
+                value={wsSubtitle}
+                onChange={(e) => setWsSubtitle(e.target.value)}
+                placeholder="Hitung modal produksi, margin profit, dan harga jual produk dengan cepat."
+                className="rounded-xl border border-[#d4e2f4] bg-[#f7fafe] px-3.5 py-2.5 text-xs font-medium text-[#0b1f3f] focus:border-[#0b2e66] focus:outline-none dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#edf3fc]"
+              />
+            </label>
+
+            <label className="grid gap-1.5 text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
+              Link Aplikasi (https://)
+              <input
+                type="url"
+                required
+                maxLength={500}
+                value={wsUrl}
+                onChange={(e) => setWsUrl(e.target.value)}
+                placeholder="https://nama-aplikasi.web.app"
+                className="h-10 rounded-xl border border-[#d4e2f4] bg-[#f7fafe] px-3.5 text-xs font-medium text-[#0b1f3f] focus:border-[#0b2e66] focus:outline-none dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#edf3fc]"
+              />
+            </label>
+
+            <div className="grid gap-1.5">
+              <span className="text-xs font-bold text-[#0b1f3f] dark:text-[#edf3fc]">
+                Akses Kartu
+              </span>
+              <div className="grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  onClick={() => setWsAccess('free')}
+                  className={`h-10 rounded-xl border text-xs font-bold transition-colors ${
+                    wsAccess === 'free'
+                      ? 'border-[#0b2e66] bg-[#0b2e66] text-white'
+                      : 'border-[#d4e2f4] bg-[#f7fafe] text-[#445978] hover:bg-[#eaf2fc] dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#a3bad8]'
+                  }`}
+                >
+                  Gratis (Semua)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setWsAccess('full')}
+                  className={`inline-flex h-10 items-center justify-center gap-1.5 rounded-xl border text-xs font-bold transition-colors ${
+                    wsAccess === 'full'
+                      ? 'border-[#c8102e] bg-[#c8102e] text-white'
+                      : 'border-[#d4e2f4] bg-[#f7fafe] text-[#445978] hover:bg-[#eaf2fc] dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#a3bad8]'
+                  }`}
+                >
+                  <Crown className="h-3.5 w-3.5 text-[#facc15]" />
+                  Full Akses
+                </button>
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              disabled={wsBusy}
+              className="mt-1 inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-[#0b2e66] px-5 text-xs font-extrabold text-white shadow-xs transition-colors hover:bg-[#0d47a1] disabled:opacity-60"
+            >
+              <Plus className="h-4 w-4 text-[#facc15]" />
+              {wsBusy
+                ? 'Menyimpan...'
+                : wsEditingId
+                  ? 'Simpan Perubahan'
+                  : 'Tambah ke Ruang Kerja'}
+            </button>
+          </form>
+
+          <div className="grid gap-4 rounded-2xl border border-[#cfe0f5] bg-white p-6 dark:border-[#21447a] dark:bg-[#0e2244]">
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="text-lg font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
+                Daftar Aplikasi ({workspaceApps.length})
+              </h2>
+              <button
+                type="button"
+                onClick={onRefreshWorkspaceApps}
+                className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[#d4e2f4] px-3 text-[11px] font-bold text-[#0b2e66] hover:bg-[#eef4fc] dark:border-[#2b528c] dark:text-[#facc15]"
+              >
+                <RefreshCw className="h-3.5 w-3.5" />
+                Muat Ulang
+              </button>
+            </div>
+
+            {workspaceApps.length === 0 ? (
+              <div className="rounded-xl border border-dashed border-[#cfe0f5] bg-[#f7fafe] px-4 py-10 text-center text-xs text-[#445978] dark:border-[#2b528c] dark:bg-[#132b54] dark:text-[#a3bad8]">
+                Belum ada aplikasi ditambahkan. Isi formulir di samping untuk menampilkan kartu pertama di Ruang Kerja.
+              </div>
+            ) : (
+              <div className="grid gap-3">
+                {workspaceApps.map((app) => (
+                  <div
+                    key={app.id}
+                    className="grid gap-2.5 rounded-xl border border-[#d4e2f4] bg-[#f9fbff] p-4 dark:border-[#2b528c] dark:bg-[#132b54]"
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="text-[11px] font-bold text-[#8a6100] dark:text-[#facc15]">
+                            {app.category}
+                          </span>
+                          <span className="rounded-full bg-[#e6effb] px-2 py-0.5 text-[10px] font-bold text-[#0b2e66] dark:bg-[#0e2244] dark:text-[#c9d9ee]">
+                            {app.access === 'full' ? 'Full Akses' : 'Gratis'}
+                          </span>
+                        </div>
+                        <p className="mt-1 truncate text-sm font-extrabold text-[#0b1f3f] dark:text-[#edf3fc]">
+                          {app.title}
+                        </p>
+                        <p className="mt-0.5 text-xs text-[#445978] dark:text-[#a3bad8]">
+                          {app.subtitle}
+                        </p>
+                        <p className="mt-1 truncate text-[11px] font-medium text-[#5c7496] dark:text-[#8ea9ce]">
+                          {app.url}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-2 border-t border-[#e6eef8] pt-2.5 dark:border-[#1c3663]">
+                      <a
+                        href={getSafeHref(app.url)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#d4e2f4] bg-white px-2.5 text-[11px] font-bold text-[#0b2e66] hover:bg-[#eef4fc] dark:border-[#2b528c] dark:bg-[#0e2244] dark:text-[#facc15]"
+                      >
+                        <ExternalLink className="h-3 w-3" />
+                        Buka
+                      </a>
+                      <button
+                        type="button"
+                        onClick={() => startEditWorkspaceApp(app)}
+                        className="inline-flex h-8 items-center gap-1 rounded-lg border border-[#d4e2f4] bg-white px-2.5 text-[11px] font-bold text-[#0b1f3f] hover:bg-[#eef4fc] dark:border-[#2b528c] dark:bg-[#0e2244] dark:text-[#edf3fc]"
+                      >
+                        <Pencil className="h-3 w-3" />
+                        Edit
+                      </button>
+
+                      {wsConfirmDeleteId === app.id ? (
+                        <div className="ml-auto flex items-center gap-1.5">
+                          <button
+                            type="button"
+                            disabled={wsBusy}
+                            onClick={() => handleDeleteWorkspaceApp(app)}
+                            className="inline-flex h-8 items-center gap-1 rounded-lg bg-[#c8102e] px-2.5 text-[11px] font-bold text-white hover:bg-[#a80d26]"
+                          >
+                            Ya, Hapus
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => setWsConfirmDeleteId(null)}
+                            className="inline-flex h-8 items-center rounded-lg border border-[#d4e2f4] bg-white px-2.5 text-[11px] font-bold text-[#445978]"
+                          >
+                            Batal
+                          </button>
+                        </div>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => setWsConfirmDeleteId(app.id)}
+                          className="ml-auto inline-flex h-8 items-center gap-1 rounded-lg border border-[#fecdd3] bg-[#fff1f2] px-2.5 text-[11px] font-bold text-[#c8102e] hover:bg-[#ffe4e6] dark:border-[#881337] dark:bg-[#3f0f1a] dark:text-[#fda4af]"
+                        >
+                          <Trash2 className="h-3 w-3" />
+                          Hapus
+                        </button>
+                      )}
+                    </div>
                   </div>
                 ))}
               </div>

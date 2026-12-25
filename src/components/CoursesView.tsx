@@ -487,7 +487,7 @@ export function CoursesView({
       onNotify?.(
         courseEditorMode === 'edit'
           ? `Kelas "${savedCourse.title}" berhasil diperbarui.`
-          : `Kelas "${savedCourse.title}" berhasil ditambahkan ke Jelajahi Kelas.`
+          : `Kelas "${savedCourse.title}" berhasil ditambahkan ke Semua Kelas.`
       );
     } catch (err) {
       setCourseMutationError(
@@ -1046,19 +1046,19 @@ export function CoursesView({
   return (
     <div className="grid gap-8">
       {/* Editorial Hero */}
-      <section className="relative isolate flex min-h-[310px] flex-col justify-between overflow-hidden rounded-[20px] border border-[#16448c] bg-[#c8102e] p-7 text-white shadow-sm sm:p-10 lg:px-11 lg:py-10">
+      <section className="relative isolate flex min-h-[310px] flex-col justify-between overflow-hidden rounded-[20px] border border-[#16448c] bg-[#0b2e66] p-7 text-white shadow-sm sm:p-10 lg:px-11 lg:py-10">
         {!heroImgError && (
           <img
             src={HERO_IMAGE}
             alt="Suasana ruang belajar kreatif"
             referrerPolicy="no-referrer"
             onError={() => setHeroImgError(true)}
-            className="absolute inset-y-0 right-0 -z-20 h-full w-full object-cover opacity-45 sm:w-[58%] sm:opacity-90"
+            className="absolute inset-y-0 right-0 -z-20 h-full w-full object-cover opacity-35 sm:w-[58%] sm:opacity-40"
           />
         )}
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#8f0a1f] via-[#c8102e]/95 to-[#c8102e]/40"
+          className="absolute inset-0 -z-10 bg-[#0b2e66]/80"
         />
 
         <div className="max-w-lg">
@@ -1100,7 +1100,7 @@ export function CoursesView({
           <button
             type="button"
             onClick={() => onSelectCourse(featured.id)}
-            className="mt-6 grid w-fit gap-1 rounded-xl border border-[#facc15]/35 bg-[#2b070c]/80 px-4 py-3 text-left backdrop-blur-md transition-colors duration-150 hover:bg-[#a80d26]/90 sm:absolute sm:bottom-6 sm:right-6 sm:mt-0"
+            className="mt-6 grid w-fit gap-1 rounded-xl border border-[#facc15]/35 bg-[#071e44]/85 px-4 py-3 text-left backdrop-blur-md transition-colors duration-150 hover:bg-[#0d47a1]/90 sm:absolute sm:bottom-6 sm:right-6 sm:mt-0"
           >
             <span className="flex items-center gap-1.5 text-[11px] font-bold text-[#facc15]">
               <Sparkles className="h-3.5 w-3.5" />

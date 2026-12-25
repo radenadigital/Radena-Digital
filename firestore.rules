@@ -241,6 +241,40 @@ service cloud.firestore {
       && data.updatedAt is timestamp;
     }
 
+    function isValidWorkspaceApp(data) {
+      return data.keys().hasAll([
+        'id',
+        'title',
+        'subtitle',
+        'category',
+        'url',
+        'access',
+        'createdBy',
+        'createdAt',
+        'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'id',
+        'title',
+        'subtitle',
+        'category',
+        'url',
+        'access',
+        'createdBy',
+        'createdAt',
+        'updatedAt'
+      ])
+      && isValidId(data.id)
+      && data.title is string && data.title.size() >= 2 && data.title.size() <= 80
+      && data.subtitle is string && data.subtitle.size() >= 5 && data.subtitle.size() <= 160
+      && data.category is string && data.category.size() >= 2 && data.category.size() <= 40
+      && data.url is string && data.url.size() >= 8 && data.url.size() <= 500 && data.url.matches('^https?://.+')
+      && data.access in ['free', 'full']
+      && data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
     // 4. Collection Rules
     match /courses/{courseId} {
       allow get: if isValidId(courseId);
@@ -401,6 +435,34 @@ service cloud.firestore {
           'updatedAt'
         ]);
       allow delete: if isAdmin() && isValidId(consultationId);
+    }
+
+    match /workspaceApps/{appId} {
+      allow get: if isValidId(appId);
+      allow list: if true;
+      allow create: if isAdmin()
+        && isValidId(appId)
+        && isValidWorkspaceApp(incoming())
+        && incoming().id == appId
+        && incoming().createdBy == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isAdmin()
+        && isValidId(appId)
+        && isValidWorkspaceApp(incoming())
+        && incoming().id == existing().id
+        && incoming().createdBy == existing().createdBy
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title',
+          'subtitle',
+          'category',
+          'url',
+          'access',
+          'updatedAt'
+        ]);
+      allow delete: if isAdmin() && isValidId(appId);
     }
   }
 }
